@@ -1,13 +1,30 @@
 {
-  "fetchedAt": "2026-11-24T23:26:06.889Z",
+  "fetchedAt": "2026-11-28T20:05:05.440Z",
   "repos": {
     "Latheport": {
       "description": "Convert, compress, edit or extract any file. Drop it in, pick a format, done. Was ConvertAll.",
       "url": "https://github.com/puretechteam/Latheport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-12T15:46:43Z",
+      "pushedAt": "2026-11-27T04:00:37Z",
       "releases": [
+        {
+          "tag": "v1.5.2",
+          "name": "Latheport 1.5.2",
+          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.5.2",
+          "publishedAt": "2026-11-26T20:44:27Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "**Download:** `Latheport-1.5.2-windows.zip` below. Unzip it and run `Latheport\\Latheport.exe`. Nothing to install. Keep `Latheport.exe` next to its `_internal` folder. Already on 1.5.0 or 1.5.1? Use *Update now* in the window.\n\n### 2026-11-26: Latheport 1.5.2, safer pages from notebooks and saved web pages\n\nA security update: everyone on 1.5.1 should take it.\n\n- **Safer pages from notebooks and saved web pages**: a Jupyter notebook or an .mht web archive turned into HTML (or PDF) now loses its scripts, event handlers, frames, plugins, refreshes and pictures or styles from the web, as mail already did, so opening the result runs nothing and contacts no server. Tables, text, the file's own pictures and its own styles stay. A 400-cell notebook converts in 0.20 s instead of 0.16 s; a saved page of 2,000 paragraphs in 0.21 s instead of 0.02 s.\n",
+          "assets": [
+            {
+              "name": "Latheport-1.5.2-windows.zip",
+              "size": 79517232,
+              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.5.2/Latheport-1.5.2-windows.zip",
+              "digest": "sha256:7a6b518ce0bfa1669a4badced5a0a7afcebef9fd870b5ffb6647d7777ca939f2"
+            }
+          ]
+        },
         {
           "tag": "v1.5.1",
           "name": "Latheport 1.5.1",
@@ -112,13 +129,124 @@
         }
       ],
       "tags": [
+        "v1.5.2",
         "v1.5.1",
         "v1.5.0",
         "v1.4.0",
         "v1.3.0",
         "v1.2.0",
         "v1.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 13,
+          "title": "Turning a folder into a comic copies every page first; hard-link them when the drive allows",
+          "url": "https://github.com/puretechteam/Latheport/issues/13",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T22:03:43Z",
+          "assigned": false
+        },
+        {
+          "number": 10,
+          "title": "Text from pictures (OCR): two-column pages are read straight across both columns",
+          "url": "https://github.com/puretechteam/Latheport/issues/10",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:53Z",
+          "assigned": false
+        },
+        {
+          "number": 8,
+          "title": "Jupyter notebooks: pictures pasted into Markdown cells come out as broken images",
+          "url": "https://github.com/puretechteam/Latheport/issues/8",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:44Z",
+          "assigned": false
+        },
+        {
+          "number": 7,
+          "title": "Outlook .msg files whose formatted body is only in compressed RTF lose their formatting",
+          "url": "https://github.com/puretechteam/Latheport/issues/7",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:39Z",
+          "assigned": false
+        },
+        {
+          "number": 6,
+          "title": "Email in other character sets: .eml and .mht stop with \"unknown encoding\", and .msg ignores its code page",
+          "url": "https://github.com/puretechteam/Latheport/issues/6",
+          "labels": [
+            "bug"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:35Z",
+          "assigned": false
+        },
+        {
+          "number": 5,
+          "title": "Calendars lose excluded dates, attendee addresses and categories on the way to CSV or JSON and back",
+          "url": "https://github.com/puretechteam/Latheport/issues/5",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:31Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Google and Outlook contact CSVs: addresses, phone types and newer Google columns end up in the note",
+          "url": "https://github.com/puretechteam/Latheport/issues/3",
+          "labels": [
+            "bug",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:22Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "GeoJSON areas gain a duplicate corner on every conversion, and route descriptions are dropped",
+          "url": "https://github.com/puretechteam/Latheport/issues/2",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:17Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "KML and KMZ lose every time: waypoint times aren't read back and track times aren't written",
+          "url": "https://github.com/puretechteam/Latheport/issues/1",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-26T19:45:13Z",
+          "assigned": false
+        }
+      ],
+      "contributing": "https://github.com/puretechteam/Latheport/blob/main/CONTRIBUTING.md"
     },
     "framekeep": {
       "description": "Simple, low power, low (but readable) resolution, non-invasive screen recorder for all  the moments you wish you had saved.",
@@ -270,7 +398,33 @@
         "ffmpeg-9.0.2-fk4",
         "ffmpeg-9.0.2-fk3",
         "ffmpeg-9.0.2-fk2"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 2,
+          "title": "Choose which display's recording holds the desktop audio",
+          "url": "https://github.com/puretechteam/framekeep/issues/2",
+          "labels": [
+            "enhancement"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:15Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Run the tests on every push and pull request",
+          "url": "https://github.com/puretechteam/framekeep/issues/1",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:11Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "childlock": {
       "description": "Lock your keyboard and mouse with one shortcut so kids can mash keys without anything happening. Type a secret word to unlock. Windows 10/11.",
@@ -335,7 +489,45 @@
         "v0.3.0",
         "v0.2.0",
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 3,
+          "title": "Add `--help` and report unknown command-line options",
+          "url": "https://github.com/puretechteam/childlock/issues/3",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:46Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Check whether 3- and 4-finger touchpad gestures get through while locked",
+          "url": "https://github.com/puretechteam/childlock/issues/2",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:42Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Block touchscreen and pen input while locked",
+          "url": "https://github.com/puretechteam/childlock/issues/1",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:36Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "bible-widget": {
       "description": "A Bible verse widget for the Windows desktop: 34 free translations in 27 languages, with Find, Favorites, Save as Image and in-app updates. No install needed.",
@@ -370,7 +562,56 @@
       ],
       "tags": [
         "v2.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 4,
+          "title": "Build the standalone download with Python 3.14",
+          "url": "https://github.com/puretechteam/bible-widget/issues/4",
+          "labels": [
+            "enhancement"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:05Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Run the test suite on GitHub Actions",
+          "url": "https://github.com/puretechteam/bible-widget/issues/3",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:00Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Review the machine-translated menu text in your language",
+          "url": "https://github.com/puretechteam/bible-widget/issues/2",
+          "labels": [
+            "help wanted",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:56Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Help find a free Chinese, Korean or Romanian Bible",
+          "url": "https://github.com/puretechteam/bible-widget/issues/1",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:51Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "project-faraday": {
       "description": "A secure, offline-first password vault for storing credentials and cryptocurrency addresses. Built with Python, featuring both command-line and graphical interfaces.",
@@ -421,7 +662,58 @@
         "v3.0.0",
         "v2.0.0",
         "stable-1.0.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 4,
+          "title": "Tidy up outdated and duplicated lines in the README and `--help`",
+          "url": "https://github.com/puretechteam/project-faraday/issues/4",
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:24Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Run the tests on GitHub Actions (Windows, Linux and macOS)",
+          "url": "https://github.com/puretechteam/project-faraday/issues/3",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:19Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Add every entry type from the command line",
+          "url": "https://github.com/puretechteam/project-faraday/issues/2",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:15Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "`faraday get` and `faraday list` show only crypto and credential fields",
+          "url": "https://github.com/puretechteam/project-faraday/issues/1",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:45:10Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "Locast": {
       "description": "Local-first watch-together media sharing with pre-downloaded playback.",
@@ -430,7 +722,46 @@
       "license": "MIT",
       "pushedAt": "2026-11-23T00:41:39Z",
       "releases": [],
-      "tags": []
+      "tags": [],
+      "issues": [
+        {
+          "number": 26,
+          "title": "Support Postgres for the signaling server's database",
+          "url": "https://github.com/puretechteam/Locast/issues/26",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:31Z",
+          "assigned": false
+        },
+        {
+          "number": 25,
+          "title": "Write a deployment guide for the signaling server",
+          "url": "https://github.com/puretechteam/Locast/issues/25",
+          "labels": [
+            "documentation",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:26Z",
+          "assigned": false
+        },
+        {
+          "number": 24,
+          "title": "README says \"pre-implementation\" and links to documents that aren't in the repository",
+          "url": "https://github.com/puretechteam/Locast/issues/24",
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:21Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "packport": {
       "description": "Read RAR, 7z, ZIP, CAB, WIM, ISO, UDF, disk images and more, and write RAR, WIM, .Z and CPIO, in pure Python. No 7-Zip, no dependencies.",
@@ -552,7 +883,82 @@
         "v0.3.0",
         "v0.2.1",
         "v0.2.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 6,
+          "title": "Run the test suite against the macOS and ARM Linux packport-native wheels",
+          "url": "https://github.com/puretechteam/packport/issues/6",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:15Z",
+          "assigned": false
+        },
+        {
+          "number": 5,
+          "title": "Read exFAT partitions in disk images",
+          "url": "https://github.com/puretechteam/packport/issues/5",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:11Z",
+          "assigned": false
+        },
+        {
+          "number": 4,
+          "title": "Read ZIP's Reduce and PKWARE DCL Implode methods",
+          "url": "https://github.com/puretechteam/packport/issues/4",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:06Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Read LZFSE and LZVN compression (ULFO DMGs and macOS-compressed files)",
+          "url": "https://github.com/puretechteam/packport/issues/3",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:02Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Read spanned WIM sets (.swm)",
+          "url": "https://github.com/puretechteam/packport/issues/2",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:57Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Read LZO-compressed squashfs images",
+          "url": "https://github.com/puretechteam/packport/issues/1",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:52Z",
+          "assigned": false
+        }
+      ],
+      "contributing": "https://github.com/puretechteam/packport/blob/main/CONTRIBUTING.md"
     },
     "bookport": {
       "description": "Read and write ebooks in every common and rare format, in pure Python. No Calibre, no dependencies.",
@@ -637,14 +1043,77 @@
         "v0.3.0",
         "v0.2.0",
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 5,
+          "title": "Run the test suite against the macOS and ARM Linux bookport-native wheels",
+          "url": "https://github.com/puretechteam/bookport/issues/5",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:38Z",
+          "assigned": false
+        },
+        {
+          "number": 4,
+          "title": "Support `literalinclude`'s `:pyobject:` option in reStructuredText",
+          "url": "https://github.com/puretechteam/bookport/issues/4",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:33Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Read CCITT Group 3 (one-dimensional and mixed) pictures in PDFs",
+          "url": "https://github.com/puretechteam/bookport/issues/3",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:28Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Read JPEG 2000 pictures in PDFs when Pillow is installed",
+          "url": "https://github.com/puretechteam/bookport/issues/2",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:24Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Read JBIG2 pictures in PDFs",
+          "url": "https://github.com/puretechteam/bookport/issues/1",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:19Z",
+          "assigned": false
+        }
+      ],
+      "contributing": "https://github.com/puretechteam/bookport/blob/main/CONTRIBUTING.md"
     },
     "pixport": {
       "description": "Camera RAW, GIMP XCF, OpenEXR, Radiance HDR and JPEG XL in Python with NumPy. No ImageMagick, no LibRaw.",
       "url": "https://github.com/puretechteam/pixport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-12T08:17:59Z",
+      "pushedAt": "2026-11-27T16:36:58Z",
       "releases": [
         {
           "tag": "v0.2.0",
@@ -720,7 +1189,58 @@
       "tags": [
         "v0.2.0",
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 6,
+          "title": "Run the test suite against the macOS and ARM Linux pixport-native wheels",
+          "url": "https://github.com/puretechteam/pixport/issues/6",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:14Z",
+          "assigned": false
+        },
+        {
+          "number": 4,
+          "title": "Read Fujifilm's lossy compressed RAF",
+          "url": "https://github.com/puretechteam/pixport/issues/4",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:05Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Read JPEG XL compressed and lossy JPEG DNG files",
+          "url": "https://github.com/puretechteam/pixport/issues/2",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:41:56Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Read Nikon's small NEF (sRAW) files",
+          "url": "https://github.com/puretechteam/pixport/issues/1",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:41:51Z",
+          "assigned": false
+        }
+      ],
+      "contributing": "https://github.com/puretechteam/pixport/blob/main/CONTRIBUTING.md"
     },
     "meshport": {
       "description": "Read and write FBX, glTF, 3DS, USD, Alembic and OBJ, and read .blend files, in pure Python. No SDK, no 3D app.",
@@ -735,7 +1255,33 @@
         "v0.4.0",
         "v0.3.0",
         "v0.2.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 2,
+          "title": "Blend every FBX animation layer instead of using only the first",
+          "url": "https://github.com/puretechteam/meshport/issues/2",
+          "labels": [
+            "enhancement"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:47Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Decode glTF files compressed with EXT_meshopt_compression",
+          "url": "https://github.com/puretechteam/meshport/issues/1",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:42:43Z",
+          "assigned": false
+        }
+      ],
+      "contributing": "https://github.com/puretechteam/meshport/blob/main/CONTRIBUTING.md"
     },
     "puretech-tray": {
       "description": "Native Windows tray icon for Python in pure ctypes: menus, dark mode, toast notifications with buttons. Zero dependencies.",
@@ -746,7 +1292,57 @@
       "releases": [],
       "tags": [
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 4,
+          "title": "Test on Windows 10 and report what works",
+          "url": "https://github.com/puretechteam/puretech-tray/issues/4",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:50Z",
+          "assigned": false
+        },
+        {
+          "number": 3,
+          "title": "Run the tests on GitHub Actions",
+          "url": "https://github.com/puretechteam/puretech-tray/issues/3",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:45Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Document the `puretech_tray` logger in the README",
+          "url": "https://github.com/puretechteam/puretech-tray/issues/2",
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:40Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Accept an .ico file as the tray icon",
+          "url": "https://github.com/puretechteam/puretech-tray/issues/1",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:35Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "puretech-tray-dotnet": {
       "description": "Native Windows tray icon for .NET with zero dependencies: menus, dark mode, toast notifications with buttons. Trimming and Native AOT safe.",
@@ -757,7 +1353,45 @@
       "releases": [],
       "tags": [
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 3,
+          "title": "Test on Windows 10 and report what works",
+          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/3",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:05Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Build and test on GitHub Actions",
+          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/2",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:44:00Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Publish PureTech.Tray as a NuGet package",
+          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/1",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:55Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     },
     "puretech-player": {
       "description": "Plays chunked recordings as one timeline: FFmpeg decoders, WASAPI sound, Direct3D 11 drawing in a Tk frame.",
@@ -771,10 +1405,231 @@
         "v0.1.2",
         "v0.1.1",
         "v0.1.0"
-      ]
+      ],
+      "issues": [
+        {
+          "number": 3,
+          "title": "Chunk times are read as local time, so footage after a daylight saving change lands an hour off",
+          "url": "https://github.com/puretechteam/puretech-player/issues/3",
+          "labels": [
+            "bug",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:30Z",
+          "assigned": false
+        },
+        {
+          "number": 2,
+          "title": "Find .ts, .m2ts, .avi and .flv chunks in recording folders",
+          "url": "https://github.com/puretechteam/puretech-player/issues/2",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:25Z",
+          "assigned": false
+        },
+        {
+          "number": 1,
+          "title": "Run the tests on GitHub Actions",
+          "url": "https://github.com/puretechteam/puretech-player/issues/1",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-11-25T13:43:20Z",
+          "assigned": false
+        }
+      ],
+      "contributing": null
     }
   },
   "pulls": [
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 799,
+      "title": "test(effects): cover strip_http_scheme, request_path and glob_match",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/799",
+      "mergedAt": "2026-11-28T07:25:11Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 798,
+      "title": "test(http): cover percent_encode, infer_mime and escape_param",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/798",
+      "mergedAt": "2026-11-28T07:24:48Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 136,
+      "title": "docs: add npm test and the play page check to the PR template",
+      "url": "https://github.com/erkamyaman/rea-games/pull/136",
+      "mergedAt": "2026-11-28T07:35:04Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 797,
+      "title": "test(codegen): cover camel_case, indent and dedent",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/797",
+      "mergedAt": "2026-11-28T07:23:52Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 796,
+      "title": "test(harness): cover intify and split_keyword_only",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/796",
+      "mergedAt": "2026-11-28T07:23:30Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 795,
+      "title": "test(php): cover project_types",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/795",
+      "mergedAt": "2026-11-28T07:23:08Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 794,
+      "title": "test(csharp): cover harness sources",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/794",
+      "mergedAt": "2026-11-28T07:22:44Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 793,
+      "title": "test(powershell): cover harness files",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/793",
+      "mergedAt": "2026-11-28T07:22:22Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 792,
+      "title": "test(powershell): cover local_path",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/792",
+      "mergedAt": "2026-11-28T07:22:00Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 106,
+      "title": "fix(cli): print usage and exit 2 when new has no game name",
+      "url": "https://github.com/erkamyaman/rea-games/pull/106",
+      "mergedAt": "2026-11-27T18:32:19Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 132,
+      "title": "fix(rules): remote-script reads sudo flags and bash -c \"$(curl ...)\"",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/132",
+      "mergedAt": "2026-11-26T08:51:46Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 155,
+      "title": "fix(detect): flag Flutter text painted with a gradient shader in gradient-text (#147)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/155",
+      "mergedAt": "2026-11-26T08:49:38Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 154,
+      "title": "fix(detect): skip package names and identifiers in buzzword-copy (#140)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/154",
+      "mergedAt": "2026-11-26T08:49:18Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 153,
+      "title": "fix(detect): read the value of submit and button inputs in vague-button (#145)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/153",
+      "mergedAt": "2026-11-26T08:48:59Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 152,
+      "title": "fix(detect): match every style of the hamburger icon in drawer-nav (#146)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/152",
+      "mergedAt": "2026-11-26T08:48:39Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 151,
+      "title": "fix(detect): read Tailwind arbitrary hex stops in slop-gradient (#143)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/151",
+      "mergedAt": "2026-11-26T08:48:20Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 150,
+      "title": "fix(detect): flag lowercase onclick in clickable-div (#141)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/150",
+      "mergedAt": "2026-11-26T08:48:04Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 130,
+      "title": "feat(secrets): detect Linear and Postman API keys",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/130",
+      "mergedAt": "2026-11-26T08:49:37Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 129,
+      "title": "fix(config): weak-tls-version reads the signs on Apache SSLProtocol",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/129",
+      "mergedAt": "2026-11-26T08:48:47Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 128,
+      "title": "fix(deps): read lockfiles over 2 MB for the dependency check",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/128",
+      "mergedAt": "2026-11-26T08:47:31Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 41,
+      "title": "feat: add paddles, a two-paddle ball game (javascript-pong, MIT)",
+      "url": "https://github.com/erkamyaman/rea-games/pull/41",
+      "mergedAt": "2026-11-25T15:19:44Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 40,
+      "title": "fix(verify): a failing build no longer stops verify all",
+      "url": "https://github.com/erkamyaman/rea-games/pull/40",
+      "mergedAt": "2026-11-25T15:13:41Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 39,
+      "title": "feat: add bricks, a brick-breaking game (javascript-breakout, MIT)",
+      "url": "https://github.com/erkamyaman/rea-games/pull/39",
+      "mergedAt": "2026-11-25T15:17:44Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 38,
+      "title": "test: unit tests for lib/compare.mjs and lib/rng.mjs",
+      "url": "https://github.com/erkamyaman/rea-games/pull/38",
+      "mergedAt": "2026-11-25T15:12:19Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 37,
+      "title": "ci: fix the Godot checksum check so verify all runs",
+      "url": "https://github.com/erkamyaman/rea-games/pull/37",
+      "mergedAt": "2026-11-25T12:11:16Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 456,
+      "title": "docs: list what each language's types become in port.rs",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/456",
+      "mergedAt": "2026-11-25T06:44:30Z"
+    },
     {
       "repo": "erkamyaman/rust-anything",
       "number": 420,

@@ -24,6 +24,8 @@ import {
   upstreamProjects,
   upstreamPulls,
   versionFromTag,
+  isStarter,
+  openIssues,
 } from '../src/lib/data.ts';
 import type { Release, Snapshot } from '../src/lib/data.ts';
 import { ledger, measures, parts, products } from '../src/data/products.ts';
@@ -364,9 +366,9 @@ test('a video counts its poster, and the video itself only when it is not preloa
 
 // ---- posts from X
 
-const oembed = (p: string, author = 'https://x.com/puretechteam') => ({
+const oembed = (p: string, author = 'https://x.com/crisptechdev') => ({
   author_url: author,
-  html: `<blockquote class="twitter-tweet" data-dnt="true">${p}&mdash; Pure Tech (@puretechteam) <a href="https://x.com/puretechteam/status/1">November 15, 2026</a></blockquote>\n`,
+  html: `<blockquote class="twitter-tweet" data-dnt="true">${p}&mdash; Crisp Tech (@crisptechdev) <a href="https://x.com/crisptechdev/status/1">November 15, 2026</a></blockquote>\n`,
 });
 
 test('postFromOembed keeps the words and paragraphs, drops the media link and spaces a glued link', () => {
@@ -406,9 +408,9 @@ test('postedAtFromId reads the time out of an X post ID', () => {
 });
 
 test('only posts by the account count as its own', () => {
-  assert.equal(isOwnPost({ author_url: 'https://x.com/puretechteam' }, X_HANDLE), true);
-  assert.equal(isOwnPost({ author_url: 'https://twitter.com/PureTechTeam' }, X_HANDLE), true);
-  assert.equal(isOwnPost({ author_url: 'https://x.com/puretechteamfan' }, X_HANDLE), false);
+  assert.equal(isOwnPost({ author_url: 'https://x.com/crisptechdev' }, X_HANDLE), true);
+  assert.equal(isOwnPost({ author_url: 'https://twitter.com/CrispTechDev' }, X_HANDLE), true);
+  assert.equal(isOwnPost({ author_url: 'https://x.com/crisptechdevfan' }, X_HANDLE), false);
   assert.throws(() => postFromOembed({ html: '<blockquote></blockquote>' }), /no post text/);
 });
 
@@ -436,7 +438,7 @@ test('outside links open in a new tab, and internal links, downloads and set tar
     '<a href="https://puretechteam.github.io/about/">About</a>',
     '<a class="btn" href="https://github.com/puretechteam/childlock/releases/download/v0.3.0/ChildLock.exe" data-dl>Download</a>',
     '<a href="https://example.test/file.zip" download>File</a>',
-    '<a href="https://x.com/puretechteam" target="_self">X</a>',
+    '<a href="https://x.com/crisptechdev" target="_self">X</a>',
     '</body>',
   ].join('');
   const out = markOutsideLinks(html, 'puretechteam.github.io');
@@ -476,4 +478,26 @@ test('a worse figure is spotted in both directions, with its change', () => {
   assert.equal(isWorse(34, 27, 'higher'), true);
   assert.equal(changePercent(392.7, 421.4), 7);
   assert.equal(changePercent(0, 5), 0);
+});
+
+test('open issues put starter issues first, then the newest, across repositories', () => {
+  const issue = (number: number, createdAt: string, labels: string[] = []) => ({
+    number, title: `#${number}`, url: `u${number}`, labels, comments: 0, createdAt, assigned: false,
+  });
+  const repo = (issues?: ReturnType<typeof issue>[]) => ({
+    description: null, url: '', language: null, license: null, pushedAt: '', releases: [], issues,
+  });
+  const snap = {
+    fetchedAt: '2026-11-28T00:00:00Z',
+    pulls: [],
+    repos: {
+      a: repo([issue(1, '2026-11-01T00:00:00Z'), issue(2, '2026-11-20T00:00:00Z', ['good first issue'])]),
+      b: repo([issue(3, '2026-11-25T00:00:00Z'), issue(4, '2026-11-02T00:00:00Z', ['Help Wanted'])]),
+      c: repo(),
+    },
+  };
+  assert.deepEqual(openIssues(snap, ['a', 'b', 'c']).map((i) => `${i.repo}#${i.number}`), ['a#2', 'b#4', 'b#3', 'a#1']);
+  assert.deepEqual(openIssues(snap, ['b']).map((i) => i.number), [4, 3]);
+  assert.equal(isStarter(issue(5, '', ['bug'])), false);
+  assert.equal(isStarter(issue(6, '', ['bug', 'good first issue'])), true);
 });

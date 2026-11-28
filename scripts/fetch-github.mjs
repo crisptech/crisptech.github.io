@@ -10,7 +10,7 @@ import { cleanBody } from './clean.mjs';
 const API = 'https://api.github.com';
 const headers = {
   Accept: 'application/vnd.github+json',
-  'User-Agent': 'puretech-website-build',
+  'User-Agent': 'crisptech-website-build',
   ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
 };
 
@@ -18,6 +18,18 @@ async function get(path) {
   const res = await fetch(`${API}${path}`, { headers });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${path}`);
   return res.json();
+}
+
+function slimIssue(i) {
+  return {
+    number: i.number,
+    title: i.title,
+    url: i.html_url,
+    labels: (i.labels ?? []).map((l) => (typeof l === 'string' ? l : l.name)),
+    comments: i.comments,
+    createdAt: i.created_at,
+    assigned: (i.assignees ?? []).length > 0,
+  };
 }
 
 function slimRelease(r) {
@@ -41,10 +53,13 @@ function slimRelease(r) {
 const repos = {};
 for (const repo of ROSTER_REPOS) {
   // Tags are read too: some libraries are versioned with a tag and no GitHub release.
-  const [info, releases, tags] = await Promise.all([
+  // Open issues feed the Contribute page; the issues list also returns pull requests, which are dropped.
+  const [info, releases, tags, issues, community] = await Promise.all([
     get(`/repos/${OWNER}/${repo}`),
     get(`/repos/${OWNER}/${repo}/releases?per_page=30`),
     get(`/repos/${OWNER}/${repo}/tags?per_page=100`),
+    get(`/repos/${OWNER}/${repo}/issues?state=open&per_page=100`),
+    get(`/repos/${OWNER}/${repo}/community/profile`).catch(() => null),
   ]);
   repos[repo] = {
     description: info.description,
@@ -54,8 +69,10 @@ for (const repo of ROSTER_REPOS) {
     pushedAt: info.pushed_at,
     releases: releases.map(slimRelease),
     tags: tags.map((t) => t.name),
+    issues: issues.filter((i) => !i.pull_request).map(slimIssue),
+    contributing: community?.files?.contributing?.html_url ?? null,
   };
-  console.log(`${repo}: ${releases.length} releases, ${tags.length} tags`);
+  console.log(`${repo}: ${releases.length} releases, ${tags.length} tags, ${repos[repo].issues.length} open issues`);
 }
 
 // Search returns 100 a page and at most 1,000 in all, so read pages until one comes back short.

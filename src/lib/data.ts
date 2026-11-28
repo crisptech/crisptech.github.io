@@ -28,6 +28,25 @@ export interface RepoSnapshot {
   releases: Release[];
   /** Every git tag on the repository. Some libraries are versioned by tag alone, with no release. */
   tags?: string[];
+  /** Open issues (pull requests left out), for the Contribute page. */
+  issues?: Issue[];
+  /** The repository's CONTRIBUTING file on GitHub, if it has one. */
+  contributing?: string | null;
+}
+
+export interface Issue {
+  number: number;
+  title: string;
+  url: string;
+  labels: string[];
+  comments: number;
+  createdAt: string;
+  /** Someone is assigned, so it is probably taken. */
+  assigned: boolean;
+}
+
+export interface OpenIssue extends Issue {
+  repo: string;
 }
 
 export interface Pull {
@@ -118,7 +137,19 @@ export function sha256Of(asset: Asset | null): string | null {
   return m ? m[1] : null;
 }
 
-/** Only pull requests that were merged into a repository Pure Tech does not own. */
+/** An issue labelled as a good place to start: "good first issue" or "help wanted". */
+export function isStarter(issue: Issue): boolean {
+  return issue.labels.some((l) => /good first issue|help wanted/i.test(l));
+}
+
+/** Open issues on the listed repositories: starter issues first, then the newest. */
+export function openIssues(snapshot: Snapshot, repos: string[]): OpenIssue[] {
+  return repos
+    .flatMap((repo) => (snapshot.repos[repo]?.issues ?? []).map((issue) => ({ ...issue, repo })))
+    .sort((a, b) => Number(isStarter(b)) - Number(isStarter(a)) || b.createdAt.localeCompare(a.createdAt));
+}
+
+/** Only pull requests that were merged into a repository Crisp Tech does not own. */
 export function upstreamPulls(pulls: Pull[], owner: string): Pull[] {
   const own = `${owner.toLowerCase()}/`;
   return pulls

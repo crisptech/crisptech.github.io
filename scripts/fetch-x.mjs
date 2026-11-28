@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { X_HANDLE, X_POSTS } from '../src/data/x.mjs';
 import { isOwnPost, postFromOembed, postedAtFromId, shortLinks } from './x-oembed.mjs';
 
-const headers = { 'User-Agent': 'puretech-website-build' };
+const headers = { 'User-Agent': 'crisptech-website-build' };
 
 /** Replaces each t.co link with the address it leads to, so visitors are not sent through X to get there. */
 async function expandLinks(text) {

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.6.0 (2026-11-28)
+
+- Changed: Pure Tech is now Crisp Tech. The site moves to crisptech.dev; the old puretechteam.github.io address
+  forwards there. The mark is the old P mirrored, so it reads C and T, in the top bar, the favicon, the load-up
+  animation (now five offcuts, one for the gap between the C and the stem) and the link preview cards.
+- New: a Contribute page (`/contribute/`, in the menu) lists every open issue on the software and libraries,
+  grouped by project, with good first issues marked and links to each project's contributing guide, plus how to
+  send a change. Today: 52 open issues, 48 of them good first issues, across 13 projects. The list is read from
+  GitHub with the rest of the site's data at every build.
+- Fixed: posts from X are read from @crisptechdev, the account's new name. With the old name, the next daily build
+  would have dropped all 9 posts.
+- 62 tests (was 61).
+
 ## 0.5.0 (2026-11-24)
 
 - Changed: merged upstream pull requests are shown by project instead of one long list, so the pages grow with

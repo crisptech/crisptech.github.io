@@ -172,6 +172,6 @@ export function resultText(r: ScanResult, extra: string[] = []): string {
   for (const g of r.groups) lines.push(`${g.label}: ${formatBytes(g.bytes)} (${percent(g.bytes, r.total)})`);
   if (r.engine === 'WebView2') lines.push('Uses the WebView2 that comes with Windows; no browser of its own.');
   lines.push(...extra);
-  lines.push('Measured with puretechteam.github.io. Nothing was uploaded.');
+  lines.push('Measured with crisptech.dev. Nothing was uploaded.');
   return lines.join('\n');
 }

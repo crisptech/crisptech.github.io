@@ -14,9 +14,9 @@ interface Props {
   card?: string;
   cardAlt?: string;
 }
-const { title, description, card = '/cards/home.png', cardAlt = 'Pure Tech: Nothing extra. Independent software for Windows.' } =
+const { title, description, card = '/cards/home.png', cardAlt = 'Crisp Tech: Nothing extra. Independent software for Windows.' } =
   Astro.props;
-const fullTitle = title === 'Pure Tech' ? title : `${title} · Pure Tech`;
+const fullTitle = title === 'Crisp Tech' ? title : `${title} · Crisp Tech`;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : null;
 const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
 ---
@@ -31,7 +31,7 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Pure Tech" />
+    <meta property="og:site_name" content="Crisp Tech" />
     <meta property="og:image" content={cardUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -43,7 +43,7 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
     <meta name="theme-color" content="#f4f6f5" media="(prefers-color-scheme: light)" />
     {canonical && <link rel="canonical" href={canonical} />}
     {canonical && <meta property="og:url" content={canonical} />}
-    <link rel="alternate" type="application/rss+xml" title="Pure Tech releases" href="/updates.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Crisp Tech releases" href="/updates.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href={archivo} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={martian} as="font" type="font/woff2" crossorigin />

@@ -9,12 +9,15 @@
 // switched on, it does not appear at all.
 // To watch it again while testing, add ?intro to any address.
 //
-// The four offcuts and the mark together fill the block exactly
-// (the box 378,311 to 896,774 in the mark's own coordinates).
+// The five offcuts and the mark together fill the block exactly
+// (the box 378,311 to 896,774 in the mark's own coordinates). The art is drawn in the old
+// Pure Tech P's coordinates and mirrored by one group transform, which makes the C and T.
+// The fifth offcut is the gap between the C's lower arm and the stem.
 ---
 
 <div class="intro" aria-hidden="true">
   <svg class="intro-art" viewBox="298 231 678 623" focusable="false">
+    <g transform="translate(1274 0) scale(-1 1)">
     <g class="intro-offcuts">
       <path style="--dx:150px;--dy:-150px;--r:10deg;--d:200ms" d="M758.5 311H896V448.5A137.5 137.5 0 0 0 758.5 311Z"></path>
       <path style="--dx:-170px;--dy:150px;--r:-7deg;--d:290ms" d="M378 311L466 393L491 422V774H378Z"></path>
@@ -24,18 +27,19 @@
       <path
         style="--dx:-70px;--dy:48px;--r:-5deg;--d:470ms"
         d="M466 393L759.5 389A56.5 56.5 0 0 1 759.5 502H675L500 621C530 580 575 535 620 494L491 422Z"></path>
+      <path style="--dx:-60px;--dy:110px;--r:6deg;--d:560ms" d="M500 621L675 502H674L594 586H588V621Z"></path>
     </g>
     <g class="intro-color">
       <path
         fill="url(#pt-band)"
-        d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H552L675 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"
+        d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H594L674 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"
       ></path>
-      <path fill="#0A6DB3" d="M500 621L552 586H588V621Z"></path>
       <path fill="url(#pt-stem)" d="M491 422L620 494C575 535 530 580 500 621H588V698L491 774Z"></path>
     </g>
     <g class="intro-raw">
-      <path d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H552L675 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"></path>
-      <path d="M491 422L620 494C575 535 530 580 500 621L552 586H588V698L491 774Z"></path>
+      <path d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H594L674 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"></path>
+      <path d="M491 422L620 494C575 535 530 580 500 621H588V698L491 774Z"></path>
+    </g>
     </g>
   </svg>
 </div>

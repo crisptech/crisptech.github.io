@@ -1,0 +1,137 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Section from '../components/Section.astro';
+import snapshotJson from '../data/snapshot.json';
+import { ROSTER_REPOS } from '../data/roster.mjs';
+import { products } from '../data/products.ts';
+import { libraries } from '../data/libraries.ts';
+import { external } from '../data/nav.ts';
+import type { OpenIssue, Snapshot } from '../lib/data.ts';
+import { formatDate, isStarter, openIssues } from '../lib/data.ts';
+
+const snapshot = snapshotJson as Snapshot;
+const names = new Map<string, string>([...products, ...libraries].map((p) => [p.repo, p.name]));
+const nameOf = (repo: string) => names.get(repo) ?? repo;
+
+const issues = openIssues(snapshot, ROSTER_REPOS);
+const starters = issues.filter(isStarter);
+const byRepo = ROSTER_REPOS.map((repo) => ({
+  repo,
+  url: snapshot.repos[repo]?.url ?? '',
+  contributing: snapshot.repos[repo]?.contributing ?? null,
+  issues: issues.filter((i) => i.repo === repo),
+  starters: issues.filter((i) => i.repo === repo && isStarter(i)).length,
+})).filter((r) => r.issues.length > 0);
+const discord = external.find((e) => e.label === 'Discord')?.href;
+
+const meta = (i: OpenIssue) =>
+  [
+    isStarter(i) ? 'good first issue' : null,
+    i.assigned ? 'taken' : null,
+    i.comments ? `${i.comments} comment${i.comments === 1 ? '' : 's'}` : null,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+---
+
+<Base
+  title="Contribute"
+  description="Open issues across Crisp Tech's software and libraries, and how to send a change. First-time contributors are welcome."
+>
+  <PageHead title="Contribute">
+    Everything here is open source, and help is welcome. Pick an open issue, say in a comment that you are taking it,
+    and send a pull request. Issues marked good first issue are small and fully described, so they are a good place
+    for a first contribution.
+  </PageHead>
+
+  <div class="wrap up-stats">
+    <p><b class="display">{issues.length}</b><span class="mono muted">open issues</span></p>
+    <p><b class="display">{starters.length}</b><span class="mono muted">good first issues</span></p>
+    <p><b class="display">{byRepo.length}</b><span class="mono muted">projects</span></p>
+  </div>
+
+  <Section num="01" title="Open issues" id="issues">
+    {
+      byRepo.map((r) => (
+        <details class="issue-project" id={r.repo.toLowerCase()}>
+          <summary class="mono issue-row">
+            <span class="pull-repo">{nameOf(r.repo)}</span>{' '}
+            <span class="muted">
+              {r.issues.length} open{r.starters ? `, ${r.starters} good first` : ''}
+            </span>
+          </summary>
+          <ul class="plain-list">
+            {r.issues.map((i) => (
+              <li class="pull">
+                <span class="mono muted">#{i.number}</span>
+                <a href={i.url}>{i.title}</a>
+                <span class="mono muted">{meta(i)}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="mono muted up-note">
+            <a class="link" href={`${r.url}/issues`}>All issues on GitHub</a>
+            {r.contributing && (
+              <>
+                {' · '}
+                <a class="link" href={r.contributing}>How to contribute</a>
+              </>
+            )}
+          </p>
+        </details>
+      ))
+    }
+    <p class="mono muted up-note">Open a project to see its issues.</p>
+  </Section>
+
+  <Section num="02" title="How to send a change" id="how">
+    <ol class="stack">
+      <li>Comment on the issue that you are taking it, so two people do not do the same work.</li>
+      <li>Fork the repository, make a branch, and make the change. If the repository has a contributing guide, it says how to run its tests.</li>
+      <li>Open a pull request that names the issue (for example "Fixes #12") and says how you checked it.</li>
+      <li>
+        On your first pull request, GitHub waits for a maintainer to approve the automatic checks before they run.
+        That is normal and happens quickly.
+      </li>
+      {discord && <li>Questions? Ask on <a class="link" href={discord}>Discord</a>.</li>}
+    </ol>
+    <p class="mono muted up-note">Issues checked against GitHub on {formatDate(snapshot.fetchedAt)}.</p>
+  </Section>
+</Base>
+
+<style>
+  .issue-project {
+    border-top: 1px solid var(--line);
+  }
+  .issue-project:last-of-type {
+    border-bottom: 1px solid var(--line);
+  }
+  .issue-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.8rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .issue-row::-webkit-details-marker {
+    display: none;
+  }
+  .issue-row::after {
+    content: '+';
+    color: var(--mist);
+  }
+  .issue-project[open] > .issue-row::after {
+    content: '−';
+  }
+  .issue-row:hover .pull-repo {
+    text-decoration: underline;
+  }
+  .issue-row .muted {
+    margin-left: auto;
+  }
+  .issue-project > ul {
+    margin-bottom: 1rem;
+  }
+</style>

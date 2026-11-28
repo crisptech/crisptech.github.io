@@ -33,9 +33,9 @@ export const GET: APIRoute = ({ site }) => {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Pure Tech releases</title>
+    <title>Crisp Tech releases</title>
     <link>${esc(home)}</link>
-    <description>Every release of Pure Tech software and libraries.</description>
+    <description>Every release of Crisp Tech software and libraries.</description>
     <language>en</language>
 ${items}
   </channel>

@@ -152,7 +152,7 @@ test('appscan: a program with nothing extra is 100% the program', () => {
   assert.equal(percent(r.groups[0].bytes, r.total), '100%');
   assert.equal(
     resultText(r),
-    'ChildLock: 421 KB in 1 file\nThe program itself: 421 KB (100%)\nMeasured with puretechteam.github.io. Nothing was uploaded.',
+    'ChildLock: 421 KB in 1 file\nThe program itself: 421 KB (100%)\nMeasured with crisptech.dev. Nothing was uploaded.',
   );
 });
 

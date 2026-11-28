@@ -8,7 +8,7 @@ export interface Library {
   install: string;
   language: string;
   license: string;
-  /** Which Pure Tech program is built on it, where its README or release notes say so. */
+  /** Which Crisp Tech program is built on it, where its README or release notes say so. */
   usedIn?: { name: string; href: string };
 }
 

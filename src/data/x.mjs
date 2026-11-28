@@ -3,7 +3,7 @@
 // The build copies each post's text into the site, so visitors load nothing from X.
 // A post deleted on X drops off the site at the next build.
 
-export const X_HANDLE = 'puretechteam';
+export const X_HANDLE = 'crisptechdev';
 
 export const X_POSTS = [
   '2124826384996659655',

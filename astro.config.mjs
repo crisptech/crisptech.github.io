@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 
 // The address the site is published at. Change this one line if it moves to its own domain.
 export default defineConfig({
-  site: 'https://puretechteam.github.io',
+  site: 'https://crisptech.dev',
   trailingSlash: 'always',
   build: { format: 'directory' },
   // A page's own styles are inlined up to 10 KB, which saves the home page a blocking request (its styles are 9.1 KB

@@ -35,11 +35,10 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const MARK = `<svg viewBox="370 303 534 479" aria-hidden="true"><defs>
 <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="378" y1="311" x2="896" y2="586"><stop offset="0" stop-color="#0066FA"/><stop offset=".45" stop-color="#0092F2"/><stop offset=".75" stop-color="#0DBFE1"/><stop offset="1" stop-color="#20E090"/></linearGradient>
 <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="491" y1="422" x2="560" y2="774"><stop offset="0" stop-color="#0A84FF"/><stop offset=".6" stop-color="#0090DC"/><stop offset="1" stop-color="#18D9A8"/></linearGradient></defs>
-<path fill="url(#b)" d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H552L675 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"/>
+<g transform="translate(1274 0) scale(-1 1)"><path fill="url(#b)" d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H594L674 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"/>
 <path fill="#02131c" opacity=".5" d="M766 389C800 392 846 426 861 470L815 462C818 428 801 396 766 389Z"/>
-<path fill="#0A6DB3" d="M500 621L552 586H588V621Z"/>
-<path fill="url(#s)" d="M491 422L620 494C575 535 530 580 500 621H588V698L491 774Z"/></svg>`;
-const FLAT = `<svg viewBox="370 303 534 479" aria-hidden="true" fill="currentColor"><path d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H552L675 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"/><path d="M491 422L620 494C575 535 530 580 500 621L552 586H588V698L491 774Z"/></svg>`;
+<path fill="url(#s)" d="M491 422L620 494C575 535 530 580 500 621H588V698L491 774Z"/></g></svg>`;
+const FLAT = `<svg viewBox="370 303 534 479" aria-hidden="true" fill="currentColor"><g transform="translate(1274 0) scale(-1 1)"><path d="M378 311H758.5A137.5 137.5 0 0 1 758.5 586H594L674 502H759.5A56.5 56.5 0 0 0 759.5 389L466 393Z"/><path d="M491 422L620 494C575 535 530 580 500 621H588V698L491 774Z"/></g></svg>`;
 
 function page({ title, line, fact, strikes, url, chip }) {
   return `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -62,7 +61,7 @@ h1{margin:0;font-stretch:125%;font-weight:800;font-size:${title.length > 11 ? 10
 .chip{background:#2be38a;color:#03130a;font-weight:700;padding:13px 22px;clip-path:polygon(0 0,100% 0,100% calc(100% - 11px),calc(100% - 11px) 100%,0 100%)}
 </style></head><body>
 <div class="emboss">${FLAT}</div>
-<div class="brand">${MARK}<span>PURETECH</span></div>
+<div class="brand">${MARK}<span>CRISPTECH</span></div>
 <div class="main">
 <h1>${esc(title)}</h1>
 ${line ? `<p class="line">${esc(line)}</p>` : ''}
@@ -80,7 +79,7 @@ const cards = [
     // The first words of the home page.
     line: 'Independent software for Windows.',
     strikes: ledger.map((l) => l.name),
-    url: 'puretechteam.github.io',
+    url: 'crisptech.dev',
   },
   ...products
     .filter((p) => p.page)
@@ -89,7 +88,7 @@ const cards = [
       title: p.name,
       line: p.tagline,
       fact: p.fact,
-      url: `puretechteam.github.io/software/${p.slug}`,
+      url: `crisptech.dev/software/${p.slug}`,
       chip: 'Free for Windows',
     })),
 ];

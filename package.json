@@ -1,10 +1,10 @@
 {
-  "name": "puretech-website",
-  "version": "0.5.0",
+  "name": "crisptech-website",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
-  "description": "The official Pure Tech website",
-  "author": "Pure Tech",
+  "description": "The official Crisp Tech website",
+  "author": "Crisp Tech",
   "scripts": {
     "dev": "node scripts/astro.mjs dev",
     "build": "node scripts/astro.mjs build && node scripts/measure-pages.mjs",

@@ -1,6 +1,6 @@
-# Pure Tech website
+# Crisp Tech website
 
-The official website for Pure Tech: independent software for Windows.
+The official website for Crisp Tech: independent software for Windows.
 
 The site is static. It is built with [Astro](https://astro.build), ships no client framework, makes no
 third-party requests and sets no cookies. Every version, file size and date on it comes from a snapshot of
@@ -14,9 +14,10 @@ the public GitHub releases, and every measured figure links to the README or rel
 | `/software/` | Every current program with its version, download size and release date |
 | `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
 | `/libraries/` | The open-source libraries, with install lines |
-| `/upstream/` | Pull requests merged into projects Pure Tech does not own: totals, one row per project that opens to its pull requests, and the 5 newest |
+| `/upstream/` | Pull requests merged into projects Crisp Tech does not own: totals, one row per project that opens to its pull requests, and the 5 newest |
+| `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked, and how to send a change |
 | `/updates/` | Every release, newest first, with an RSS feed at `/updates.xml` |
-| `/about/` | How Pure Tech builds, where to find it, and how this site works |
+| `/about/` | How Crisp Tech builds, where to find it, and how this site works |
 | `/sitemap.xml`, `/robots.txt` | For search engines |
 
 ## Requirements
@@ -49,7 +50,7 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   releases and its version tags, so a library that is tagged but has no GitHub release still shows one.
 - **Words and measured figures:** `src/data/products.ts`, `src/data/pages.ts` and `src/data/libraries.ts`. Each figure
   carries the link it came from.
-- **Merged upstream:** pull requests by `puretechteam` that were merged into a repository Pure Tech does not
+- **Merged upstream:** pull requests by `puretechteam` that were merged into a repository Crisp Tech does not
   own. Open and unmerged ones never appear. They are grouped by project, so the home page and `/upstream/` grow
   by one row per project, not per pull request; `/upstream/#owner-repo` (for example `#mozilla-sccache`) opens
   that project's list. The snapshot reads up to 1,000 of them (GitHub search's limit), 100 a page.
@@ -78,7 +79,8 @@ once a day, and by hand from the Actions tab, so a new release of any program sh
 this repository.
 
 The address is set in one place: `site` in `astro.config.mjs`. The workflow expects the site at the root of
-its address (a repository named `puretechteam.github.io`, or a custom domain).
+its address (a repository named `puretechteam.github.io`, or a custom domain; this site uses
+`crisptech.dev`, set in `public/CNAME`).
 
 ## Page budgets
 
