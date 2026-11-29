@@ -14,7 +14,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 | `/software/` | Every current program with its version, download size and release date |
 | `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
 | `/libraries/` | The open-source libraries, with install lines |
-| `/upstream/` | Pull requests merged into projects Crisp Tech does not own: totals, one row per project that opens to its pull requests, and the 5 newest |
+| `/upstream/` | Pull requests from the personal account that were merged into projects Crisp Tech does not own, credited to the person behind Crisp Tech: totals, one row per project that opens to its pull requests, and the 5 newest |
 | `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked, and how to send a change |
 | `/updates/` | Every release, newest first, with an RSS feed at `/updates.xml` |
 | `/about/` | How Crisp Tech builds, where to find it, and how this site works |

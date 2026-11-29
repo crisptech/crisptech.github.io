@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.3 (2026-11-28)
+
+- Changed: the upstream section on the home page and the Upstream page now say whose work it is: fixes the person
+  behind Crisp Tech sent to other people's projects from their personal GitHub account, with a link to it, instead
+  of "we".
+
 ## 0.6.2 (2026-11-28)
 
 - New: Latheport has its own site, latheport.crisptech.dev. A slim banner in its orange and dark opens every page and

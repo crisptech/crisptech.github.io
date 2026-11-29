@@ -149,7 +149,6 @@ export function openIssues(snapshot: Snapshot, repos: string[]): OpenIssue[] {
     .sort((a, b) => Number(isStarter(b)) - Number(isStarter(a)) || b.createdAt.localeCompare(a.createdAt));
 }
 
-/** Only pull requests that were merged into a repository Crisp Tech does not own. */
 /** Merged pull requests into repositories none of `owners` own, newest first. */
 export function upstreamPulls(pulls: Pull[], owners: string | string[]): Pull[] {
   const own = [owners].flat().map((o) => `${o.toLowerCase()}/`);

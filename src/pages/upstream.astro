@@ -17,11 +17,12 @@ const newest = pulls.slice(0, 5);
 
 <Base
   title="Upstream"
-  description="Pull requests from Crisp Tech that were merged into open-source projects we do not own."
+  description="Fixes the person behind Crisp Tech sent to other people's open-source projects, counted once merged."
 >
   <PageHead title="Upstream">
-    Changes we sent to other people's open-source projects that their maintainers merged. Only merged pull requests are
-    counted. Open ones are not.
+    Fixes the person behind Crisp Tech sent to other people's open-source projects, from the personal account
+    <a class="link" href={`https://github.com/${PERSONAL}`}>@{PERSONAL}</a>. Only pull requests their maintainers merged
+    are counted. Open ones are not.
   </PageHead>
 
   <div class="wrap up-stats">

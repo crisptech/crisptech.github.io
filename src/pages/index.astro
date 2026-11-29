@@ -109,9 +109,10 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
 
   <Section num="04" title="Merged upstream" id="upstream">
     <p class="up-lede">
-      <b>{pulls.length}</b> pull requests merged into <b>{projects.length}</b> projects we do not own{
-        lastWeek > 0 && `, ${lastWeek} of them in the 7 days to ${formatDate(snapshot.fetchedAt)}`
-      }.
+      The person behind Crisp Tech also sends fixes to other people's projects: <b>{pulls.length}</b> pull requests
+      merged into <b>{projects.length}</b> of them{
+        lastWeek > 0 && `, ${lastWeek} in the 7 days to ${formatDate(snapshot.fetchedAt)}`
+      }, from the personal account <a class="link" href={`https://github.com/${PERSONAL}`}>@{PERSONAL}</a>.
     </p>
     <UpstreamProjects projects={projects} mode="summary" limit={projectsShown} />
     <p class="mono muted list-note">
