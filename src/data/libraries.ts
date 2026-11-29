@@ -23,7 +23,7 @@ export const libraries: Library[] = [
     install: `pip install git+${repoUrl('packport')}`,
     language: 'Python',
     license: 'MIT',
-    usedIn: { name: 'Latheport', href: '/software/latheport/' },
+    usedIn: { name: 'Latheport', href: 'https://latheport.crisptech.dev/' },
   },
   {
     repo: 'bookport',
@@ -33,7 +33,7 @@ export const libraries: Library[] = [
     install: `pip install git+${repoUrl('bookport')}`,
     language: 'Python',
     license: 'MIT',
-    usedIn: { name: 'Latheport', href: '/software/latheport/' },
+    usedIn: { name: 'Latheport', href: 'https://latheport.crisptech.dev/' },
   },
   {
     repo: 'pixport',
@@ -43,7 +43,7 @@ export const libraries: Library[] = [
     install: `pip install git+${repoUrl('pixport')}`,
     language: 'Python with NumPy',
     license: 'MIT',
-    usedIn: { name: 'Latheport', href: '/software/latheport/' },
+    usedIn: { name: 'Latheport', href: 'https://latheport.crisptech.dev/' },
   },
   {
     repo: 'meshport',
@@ -53,7 +53,7 @@ export const libraries: Library[] = [
     install: `pip install git+${repoUrl('meshport')}`,
     language: 'Python with NumPy',
     license: 'MIT',
-    usedIn: { name: 'Latheport', href: '/software/latheport/' },
+    usedIn: { name: 'Latheport', href: 'https://latheport.crisptech.dev/' },
   },
   {
     repo: 'puretech-tray',

@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.2 (2026-11-28)
+
+- New: Latheport has its own site, latheport.crisptech.dev. A slim banner in its orange and dark opens every page and
+  goes there, and Latheport in the software list, the newest-release link, the libraries and the About page link to it.
+- Changed: with its own site, Latheport takes less room here. The home page drops the list of programs it no longer
+  needs, its two figures under Numbers and the "Built from our own parts" section (the libraries keep their own page).
+  Its releases, its open issues on the Contribute page and its row in the software list stay. The home page's HTML
+  is 9.4 KB gzipped, down from 10.7 KB.
+- Changed: `/software/latheport/` forwards to latheport.crisptech.dev, so old links still work.
+- Fixed: Locast's status said "In design, no code yet"; it has code, just no release yet. It now says "In development".
+- Fixed: tap targets. The X link was 8 px wide on a phone and is now at least 24 px. "All issues on GitHub",
+  "How to contribute", "Every release", "All N, by project", "Newest" and the phone's "Download anyway" were 14 to 18 px
+  tall and are now 24 px or more, with the layout unchanged. Small targets: 49 to 0 on Contribute and Software; the
+  home page keeps only its four upstream rows, which are 893 px wide and spaced 39 px apart.
+
 ## 0.6.1 (2026-11-28)
 
 - Changed: links to the software and libraries that moved to the Crisp Tech org on GitHub now point there

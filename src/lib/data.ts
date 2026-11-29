@@ -325,14 +325,6 @@ export function releaseFeed(snapshot: Snapshot, repos: string[]): FeedItem[] {
     .sort((a, b) => b.release.publishedAt.localeCompare(a.release.publishedAt));
 }
 
-/** The current download as a measure value, so the figure follows the release instead of being typed in. */
-export function liveDownload(repo: RepoSnapshot | undefined): { value: number; text: string; note: string; ref: string } | null {
-  const release = latestRelease(repo);
-  const asset = primaryAsset(release);
-  if (!release || !asset) return null;
-  return { value: asset.size / 1_000_000, text: formatBytes(asset.size), note: 'version', ref: versionFromTag(release.tag) };
-}
-
 /**
  * Widths for a before bar and an after bar, as whole percentages of the larger value.
  * A figure that went up gets the longer after bar, and a zero gets no bar at all.

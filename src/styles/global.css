@@ -259,9 +259,17 @@ img {
 .btn-quiet:hover {
   background: var(--mist);
 }
+/* Links alone on their own line get a target at least 24 px tall (WCAG 2.5.8); the margin keeps the layout. */
+.list-note .link,
+.up-note .link {
+  display: inline-block;
+  padding-block: 0.35rem;
+  margin-block: -0.35rem;
+}
 .dl-alt {
   display: block;
-  margin-top: 0.5rem;
+  margin-top: 0.2rem;
+  padding-block: 0.3rem;
   color: var(--mist);
   text-align: center;
 }

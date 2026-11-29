@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import MarkDefs from '../components/MarkDefs.astro';
 import Intro from '../components/Intro.astro';
+import LatheportBanner from '../components/LatheportBanner.astro';
 import TopBar from '../components/TopBar.astro';
 import Footer from '../components/Footer.astro';
 import archivo from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
@@ -69,6 +70,7 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
     <Intro />
     <a class="skip mono" href="#main">Skip to content</a>
     <MarkDefs />
+    <LatheportBanner />
     <TopBar />
     <main id="main">
       <slot />

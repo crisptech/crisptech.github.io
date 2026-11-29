@@ -22,7 +22,7 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
       ))
     }
     <span class="nav-sep" aria-hidden="true"></span>
-    {external.map((item) => <a href={item.href}>{item.label}</a>)}
+    {external.map((item) => <a class="ext" href={item.href}>{item.label}</a>)}
   </nav>
 
   <details class="nav-sheet">
@@ -87,6 +87,11 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
     color: var(--mist);
     text-decoration: none;
     padding-block: 0.75rem;
+  }
+  .nav-inline a.ext {
+    display: inline-block;
+    min-width: 1.5rem;
+    text-align: center;
   }
   .nav-inline a:hover,
   .nav-inline a[aria-current='page'] {

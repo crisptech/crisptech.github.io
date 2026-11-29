@@ -12,7 +12,6 @@ import {
   isVersionTag,
   latestRelease,
   latestVersion,
-  liveDownload,
   primaryAsset,
   ratioPercent,
   releaseByVersion,
@@ -28,7 +27,7 @@ import {
   openIssues,
 } from '../src/lib/data.ts';
 import type { Release, Snapshot } from '../src/lib/data.ts';
-import { ledger, measures, parts, products } from '../src/data/products.ts';
+import { ledger, measures, productHref, products } from '../src/data/products.ts';
 import { LIBRARY_REPOS, ON_PERSONAL, ORG, OWNERS, PERSONAL, ROSTER_REPOS, SOFTWARE_REPOS, ownerOf, repoUrl } from '../src/data/roster.mjs';
 import { isThirdParty, resourcesOf } from '../scripts/measure-pages.mjs';
 import { ATTRIBUTION_LINE, cleanBody } from '../scripts/clean.mjs';
@@ -255,9 +254,8 @@ test('the snapshot covers exactly the roster', () => {
   assert.deepEqual(Object.keys(snapshot.repos).sort(), [...ROSTER_REPOS].sort());
 });
 
-test('every product and part points at a roster repository', () => {
+test('every product points at a roster repository', () => {
   for (const p of products) assert.ok(SOFTWARE_REPOS.includes(p.repo), `${p.repo} is not software`);
-  for (const p of parts) assert.ok(LIBRARY_REPOS.includes(p.repo), `${p.repo} is not a library`);
 });
 
 test('every ledger entry is backed by a line in that release', () => {
@@ -268,14 +266,13 @@ test('every ledger entry is backed by a line in that release', () => {
   }
 });
 
-test('the download figure follows the latest release', () => {
-  const release = latestRelease(snapshot.repos.Latheport)!;
-  const asset = primaryAsset(release)!;
-  const live = liveDownload(snapshot.repos.Latheport)!;
-  assert.equal(live.text, formatBytes(asset.size));
-  assert.equal(live.ref, versionFromTag(release.tag));
-  assert.ok(measures.some((m) => m.id === 'download'));
-  assert.equal(liveDownload(undefined), null);
+test('Latheport links go to its own site, and the home page no longer shows its figures', () => {
+  const lp = products.find((p) => p.repo === 'Latheport')!;
+  assert.equal(productHref(lp, 'repo'), 'https://latheport.crisptech.dev/');
+  assert.equal(lp.page, false);
+  const fk = products.find((p) => p.repo === 'framekeep')!;
+  assert.equal(productHref(fk, 'repo'), '/software/framekeep/');
+  assert.ok(measures.length > 0 && measures.every((m) => m.product !== 'Latheport'));
 });
 
 test('upstreamProjects groups by project, most merged first, ties to the newer merge', () => {

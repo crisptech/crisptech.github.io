@@ -10,7 +10,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 
 | Route | What it is |
 |---|---|
-| `/` | Home: "What's in this app?", what Latheport no longer needs, the software list, a games teaser, measured numbers, libraries, merged upstream pull requests counted by project, and "Lately": the newest releases beside the newest posts on X |
+| `/` | Home: "What's in this app?", the software list, a games teaser, measured numbers, merged upstream pull requests counted by project, and "Lately": the newest releases beside the newest posts on X. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
 | `/software/` | Every current program with its version, download size and release date |
 | `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
 | `/libraries/` | The open-source libraries, with install lines |

@@ -13,6 +13,8 @@ export interface Product {
   fact?: string;
   /** True when the site has its own page for it. */
   page: boolean;
+  /** Its own website. Links to the product go there instead of a page here. */
+  site?: string;
   /** Shown in place of a version when nothing has been released. */
   status?: string;
 }
@@ -24,7 +26,8 @@ export const products: Product[] = [
     name: 'Latheport',
     tagline: 'Convert, compress, edit or extract any file.',
     fact: 'Every result is reopened and checked against the original',
-    page: true,
+    page: false,
+    site: 'https://latheport.crisptech.dev/',
   },
   {
     slug: 'framekeep',
@@ -64,7 +67,7 @@ export const products: Product[] = [
     name: 'Locast',
     tagline: 'Local-first watch-together media sharing.',
     page: false,
-    status: 'In design, no code yet',
+    status: 'In development',
   },
 ];
 
@@ -108,26 +111,6 @@ export interface Measure {
 
 export const measures: Measure[] = [
   {
-    id: 'download',
-    product: 'Latheport',
-    label: 'Download size',
-    before: { value: 179.1, text: '179.1 MB', note: 'version', ref: '1.2.0' },
-    after: { value: 78.3, text: '78.3 MB', note: 'version', ref: '1.5.0' },
-    conditions:
-      'The Windows zip as published. 1.3.0 was 81.7 MB and 1.4.0 was 77.0 MB. 1.5.0 added a photo editor, a video timeline and PDF tools and came to 78.3 MB. The figure shown is the current release.',
-    source: { label: 'Latheport 1.3.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.3.0` },
-  },
-  {
-    id: 'epub',
-    product: 'Latheport',
-    label: 'EPUB to PDF',
-    before: { value: 8.91, text: '8.91 s', note: 'through', ref: 'Calibre' },
-    after: { value: 1.4, text: '1.40 s', note: 'through', ref: 'bookport' },
-    conditions:
-      'Median per conversion on the same 13 books, against Calibre 9.17. Memory went from 1,138 MB to 40 MB in the same test.',
-    source: { label: 'ConvertAll 1.2.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.2.0` },
-  },
-  {
     id: 'tray',
     product: 'FrameKeep',
     label: 'Memory while idle in the tray',
@@ -149,100 +132,8 @@ export const measures: Measure[] = [
   },
 ];
 
-export interface Part {
-  repo: string;
-  does: string;
-  replaced: string;
+
+/** Where a link to a product goes: its own site, else its page here, else its repository. */
+export function productHref(p: Product, repoUrl: string): string {
+  return p.site ?? (p.page ? `/software/${p.slug}/` : repoUrl);
 }
-
-/** The four libraries Latheport's README names as its own, and what each took over. */
-export const parts: Part[] = [
-  { repo: 'packport', does: 'Archives, discs and disk images', replaced: '7-Zip' },
-  { repo: 'bookport', does: 'Ebooks, markup, DjVu and PostScript', replaced: 'Calibre, Pandoc, DjVuLibre, Ghostscript' },
-  { repo: 'pixport', does: 'Camera RAW, XCF, EXR, HDR and JPEG XL', replaced: 'ImageMagick' },
-  { repo: 'meshport', does: 'FBX, USD, Alembic, 3DS and .blend', replaced: 'Blender' },
-];
-
-// ---------------------------------------------------------------- Latheport page
-
-export const latheport = {
-  intro:
-    'Drop a file in, pick a format, done. Latheport converts, compresses, edits and extracts, and after each conversion it opens the result and compares what it can measure with the original.',
-  formerly: 'Latheport was called ConvertAll until version 1.5. Settings, presets and watch folders carry over the first time it opens.',
-  install: 'Unzip it and run Latheport\\Latheport.exe. Nothing to install.',
-
-  needs: [
-    { name: 'Windows', note: 'The download is a zip. Unzip and run.' },
-    { name: 'FFmpeg', note: 'Optional. Only for sound and video. Latheport offers a one-time install from the window.' },
-    { name: 'LibreOffice', note: 'Optional. Only for Office documents and drawings. Offered the same way.' },
-    { name: 'gmsh', note: 'Optional. Only for STEP, IGES and BREP parts. Downloaded the first time a part needs it.' },
-  ],
-
-  kinds: [
-    { kind: 'Images', sample: 'png jpg webp gif heic avif psd svg and more', engine: 'Built in' },
-    { kind: 'Camera RAW, HDR, JPEG XL', sample: 'dng cr2 cr3 nef arw xcf exr hdr jxl', engine: 'Built in' },
-    { kind: 'PDF', sample: 'to images, text or svg; join, split, compress', engine: 'Built in' },
-    { kind: 'Ebooks', sample: 'epub mobi azw3 fb2 lit and more', engine: 'Built in' },
-    { kind: 'Comics', sample: 'cbz cbr cb7 cbt', engine: 'Built in' },
-    { kind: 'Markup', sample: 'md html tex rst org adoc typ', engine: 'Built in' },
-    { kind: '3D models', sample: 'stl obj glb gltf fbx usd 3mf abc', engine: 'Built in' },
-    { kind: 'CAD', sample: 'step iges brep dxf', engine: 'gmsh for step, iges, brep' },
-    { kind: 'Archives', sample: 'zip 7z rar tar iso wim and disk images', engine: 'Built in' },
-    { kind: 'Data', sample: 'json yaml toml xml csv xlsx sqlite', engine: 'Built in' },
-    { kind: 'Subtitles', sample: 'srt vtt ass ssa sbv ttml', engine: 'Built in' },
-    { kind: 'Fonts', sample: 'ttf otf woff woff2', engine: 'Built in' },
-    { kind: 'Email, maps, contacts', sample: 'eml msg gpx kml vcf ics', engine: 'Built in' },
-    { kind: 'Medical', sample: 'DICOM to png, jpg, tiff', engine: 'Built in' },
-    { kind: 'Audio', sample: 'mp3 wav flac ogg opus m4a aac', engine: 'FFmpeg' },
-    { kind: 'Video', sample: 'mp4 mkv webm mov avi', engine: 'FFmpeg' },
-    { kind: 'Office', sample: 'docx xlsx pptx odt rtf', engine: 'LibreOffice' },
-  ],
-
-  measured: [
-    {
-      label: 'PostScript to PDF, 25 files',
-      before: { value: 4.94, text: '4.94 s', note: 'ConvertAll', ref: '1.4.0' },
-      after: { value: 2.77, text: '2.77 s', note: 'Latheport', ref: '1.5.0' },
-      conditions: 'Both built, the same files on the same PC, taking turns, best of 3.',
-      source: { label: 'Latheport 1.5.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.5.0` },
-    },
-    {
-      label: 'DjVu to PDF, 20 books',
-      before: { value: 388.8, text: '388.8 s', note: 'through', ref: 'DjVuLibre' },
-      after: { value: 28.9, text: '28.9 s', note: 'through', ref: 'bookport' },
-      conditions: 'The 20 books came to 146 MB instead of 2,194 MB, and the PDFs are searchable.',
-      source: { label: 'ConvertAll 1.4.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.4.0` },
-    },
-    {
-      label: 'EPUB to PDF',
-      before: { value: 8.91, text: '8.91 s', note: 'through', ref: 'Calibre' },
-      after: { value: 1.4, text: '1.40 s', note: 'through', ref: 'bookport' },
-      conditions: 'Median per conversion on the same 13 books, against Calibre 9.17.',
-      source: { label: 'ConvertAll 1.2.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.2.0` },
-    },
-  ],
-
-  smartTools: [
-    { name: 'Background remover', size: '190 MB' },
-    { name: 'Upscaler', size: '5 MB' },
-    { name: 'Text reader (OCR)', size: '10 MB' },
-    { name: 'Speech recognition', size: '80 MB' },
-  ],
-  smartNote:
-    'Four tools run a model on your computer. Nothing is sent anywhere. None is in the download: each is fetched once, the first time it is needed, after asking, and checked against its pinned SHA-256.',
-
-  checks:
-    'Every conversion is checked afterwards. Latheport opens the result the way the next program would and compares pages, frames, length, parts, triangles, records and words with the original. Only measured facts are shown, never a score. Files bigger than 200 MB are not read again just to check them.',
-
-  limits: [
-    'DWG files.',
-    'Apple Pages, Numbers and Keynote, .blend, APE and RealMedia as outputs. All of them can be read.',
-    'Parquet.',
-    'Office macro and template variants (docm, dotx, xlsm, potx) as outputs.',
-    'DICOMs compressed with JPEG Lossless (Process 14).',
-    'Password-protected archives and copy-protected (DRM) books. They are refused, never unlocked.',
-  ],
-
-  license:
-    "Latheport's own code is MIT. The Windows download includes libraries under their own licenses, and one of them (the x265 HEIC encoder) is GPL, so the download as a whole is distributed under the GPL's terms.",
-};
