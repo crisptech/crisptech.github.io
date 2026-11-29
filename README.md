@@ -44,14 +44,17 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
 
 ## How content gets on the site
 
-- **What appears:** only repositories named in `src/data/roster.mjs`. Nothing else is shown.
+- **What appears:** only repositories named in `src/data/roster.mjs`. Nothing else is shown. Each one is read
+  from the `crisptech` org, or from the personal account if it is not there, so a repository that moves needs no
+  change for the snapshot. Links on the pages follow `ON_PERSONAL` in the same file: take a name off it when that
+  repository moves to the org.
 - **Versions, sizes, dates, checksums:** `src/data/snapshot.json`, written by `npm run snapshot`. A normal
   build reads the snapshot and needs no network. A version is the newest of a repository's published
   releases and its version tags, so a library that is tagged but has no GitHub release still shows one.
 - **Words and measured figures:** `src/data/products.ts`, `src/data/pages.ts` and `src/data/libraries.ts`. Each figure
   carries the link it came from.
-- **Merged upstream:** pull requests by `puretechteam` that were merged into a repository Crisp Tech does not
-  own. Open and unmerged ones never appear. They are grouped by project, so the home page and `/upstream/` grow
+- **Merged upstream:** pull requests by the personal account (`PERSONAL` in `src/data/roster.mjs`) that were
+  merged into a repository neither account owns. Open and unmerged ones never appear. They are grouped by project, so the home page and `/upstream/` grow
   by one row per project, not per pull request; `/upstream/#owner-repo` (for example `#mozilla-sccache`) opens
   that project's list. The snapshot reads up to 1,000 of them (GitHub search's limit), 100 a page.
 - **Preview cards:** `public/cards/<page>.png`, 1200 x 630, one for the home page and one per program page,
@@ -79,7 +82,7 @@ once a day, and by hand from the Actions tab, so a new release of any program sh
 this repository.
 
 The address is set in one place: `site` in `astro.config.mjs`. The workflow expects the site at the root of
-its address (a repository named `puretechteam.github.io`, or a custom domain; this site uses
+its address (a repository named `crisptech.github.io`, or a custom domain; this site uses
 `crisptech.dev`, set in `public/CNAME`).
 
 ## Page budgets

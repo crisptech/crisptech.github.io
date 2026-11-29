@@ -4,7 +4,7 @@
 
 import { writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { ROSTER_REPOS, OWNER } from '../src/data/roster.mjs';
+import { ROSTER_REPOS, OWNERS, PERSONAL } from '../src/data/roster.mjs';
 import { cleanBody } from './clean.mjs';
 
 const API = 'https://api.github.com';
@@ -18,6 +18,16 @@ async function get(path) {
   const res = await fetch(`${API}${path}`, { headers });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${path}`);
   return res.json();
+}
+
+// The first owner that has the repository: the org, then the personal account.
+async function findRepo(repo) {
+  for (const owner of OWNERS) {
+    const res = await fetch(`${API}/repos/${owner}/${repo}`, { headers });
+    if (res.ok) return res.json();
+    if (res.status !== 404) throw new Error(`${res.status} ${res.statusText} for /repos/${owner}/${repo}`);
+  }
+  throw new Error(`${repo} is not under ${OWNERS.join(' or ')}`);
 }
 
 function slimIssue(i) {
@@ -54,12 +64,13 @@ const repos = {};
 for (const repo of ROSTER_REPOS) {
   // Tags are read too: some libraries are versioned with a tag and no GitHub release.
   // Open issues feed the Contribute page; the issues list also returns pull requests, which are dropped.
-  const [info, releases, tags, issues, community] = await Promise.all([
-    get(`/repos/${OWNER}/${repo}`),
-    get(`/repos/${OWNER}/${repo}/releases?per_page=30`),
-    get(`/repos/${OWNER}/${repo}/tags?per_page=100`),
-    get(`/repos/${OWNER}/${repo}/issues?state=open&per_page=100`),
-    get(`/repos/${OWNER}/${repo}/community/profile`).catch(() => null),
+  const info = await findRepo(repo);
+  const base = `/repos/${info.full_name}`;
+  const [releases, tags, issues, community] = await Promise.all([
+    get(`${base}/releases?per_page=30`),
+    get(`${base}/tags?per_page=100`),
+    get(`${base}/issues?state=open&per_page=100`),
+    get(`${base}/community/profile`).catch(() => null),
   ]);
   repos[repo] = {
     description: info.description,
@@ -72,14 +83,14 @@ for (const repo of ROSTER_REPOS) {
     issues: issues.filter((i) => !i.pull_request).map(slimIssue),
     contributing: community?.files?.contributing?.html_url ?? null,
   };
-  console.log(`${repo}: ${releases.length} releases, ${tags.length} tags, ${repos[repo].issues.length} open issues`);
+  console.log(`${info.full_name}: ${releases.length} releases, ${tags.length} tags, ${repos[repo].issues.length} open issues`);
 }
 
 // Search returns 100 a page and at most 1,000 in all, so read pages until one comes back short.
 const items = [];
 for (let page = 1; page <= 10; page++) {
   const search = await get(
-    `/search/issues?q=${encodeURIComponent(`author:${OWNER} type:pr is:merged`)}&per_page=100&page=${page}`,
+    `/search/issues?q=${encodeURIComponent(`author:${PERSONAL} type:pr is:merged`)}&per_page=100&page=${page}`,
   );
   items.push(...search.items);
   if (search.items.length < 100 || items.length >= search.total_count) break;

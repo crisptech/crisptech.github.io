@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:05:05.440Z",
+  "fetchedAt": "2026-11-29T01:28:47.262Z",
   "repos": {
     "Latheport": {
       "description": "Convert, compress, edit or extract any file. Drop it in, pick a format, done. Was ConvertAll.",
@@ -250,7 +250,7 @@
     },
     "framekeep": {
       "description": "Simple, low power, low (but readable) resolution, non-invasive screen recorder for all  the moments you wish you had saved.",
-      "url": "https://github.com/puretechteam/framekeep",
+      "url": "https://github.com/crisptech/framekeep",
       "language": "Python",
       "license": "NOASSERTION",
       "pushedAt": "2026-10-31T18:07:30Z",
@@ -258,7 +258,7 @@
         {
           "tag": "v3.1.1",
           "name": "FrameKeep 3.1.1",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v3.1.1",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v3.1.1",
           "publishedAt": "2026-10-31T08:52:47Z",
           "prerelease": false,
           "draft": false,
@@ -267,7 +267,7 @@
             {
               "name": "FrameKeep.exe",
               "size": 43548288,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/v3.1.1/FrameKeep.exe",
+              "url": "https://github.com/crisptech/framekeep/releases/download/v3.1.1/FrameKeep.exe",
               "digest": "sha256:837c565b10a8f0e65b8fc434d3dc1ba584b80f854bb758cce293ac50df022e57"
             }
           ]
@@ -275,7 +275,7 @@
         {
           "tag": "v3.1.0",
           "name": "FrameKeep 3.1.0",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v3.1.0",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v3.1.0",
           "publishedAt": "2026-10-31T02:55:21Z",
           "prerelease": false,
           "draft": false,
@@ -284,7 +284,7 @@
             {
               "name": "FrameKeep.exe",
               "size": 43547123,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/v3.1.0/FrameKeep.exe",
+              "url": "https://github.com/crisptech/framekeep/releases/download/v3.1.0/FrameKeep.exe",
               "digest": "sha256:85d97716727d26bece0341e793f78298748bfd63cd3346d3702f48198f2cc458"
             }
           ]
@@ -292,7 +292,7 @@
         {
           "tag": "ffmpeg-9.0.2-fk3",
           "name": "FFmpeg for FrameKeep (ffmpeg-9.0.2-fk3)",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/ffmpeg-9.0.2-fk3",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/ffmpeg-9.0.2-fk3",
           "publishedAt": "2026-10-29T11:22:38Z",
           "prerelease": false,
           "draft": false,
@@ -301,7 +301,7 @@
             {
               "name": "framekeep-ffmpeg-9.0.2-fk3-win64.zip",
               "size": 21210340,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/ffmpeg-9.0.2-fk3/framekeep-ffmpeg-9.0.2-fk3-win64.zip",
+              "url": "https://github.com/crisptech/framekeep/releases/download/ffmpeg-9.0.2-fk3/framekeep-ffmpeg-9.0.2-fk3-win64.zip",
               "digest": "sha256:3126b4762825bbc044f4b320fd171f22054ee8fb83933b563b547419d0bc4412"
             }
           ]
@@ -309,7 +309,7 @@
         {
           "tag": "v3.0.0",
           "name": "v3.0.0",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v3.0.0",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v3.0.0",
           "publishedAt": "2026-10-27T03:32:34Z",
           "prerelease": false,
           "draft": false,
@@ -318,7 +318,7 @@
             {
               "name": "FrameKeep.exe",
               "size": 42319831,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/v3.0.0/FrameKeep.exe",
+              "url": "https://github.com/crisptech/framekeep/releases/download/v3.0.0/FrameKeep.exe",
               "digest": "sha256:a6429a4b80e8312878ca36488dfc4215d2d1d1889dc2f23b3c64cb8da47a3353"
             }
           ]
@@ -326,7 +326,7 @@
         {
           "tag": "ffmpeg-9.0.2-fk4",
           "name": "FFmpeg for FrameKeep (ffmpeg-9.0.2-fk4)",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/ffmpeg-9.0.2-fk4",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/ffmpeg-9.0.2-fk4",
           "publishedAt": "2026-10-31T00:46:15Z",
           "prerelease": false,
           "draft": false,
@@ -335,7 +335,7 @@
             {
               "name": "framekeep-ffmpeg-9.0.2-fk4-win64.zip",
               "size": 22152500,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/ffmpeg-9.0.2-fk4/framekeep-ffmpeg-9.0.2-fk4-win64.zip",
+              "url": "https://github.com/crisptech/framekeep/releases/download/ffmpeg-9.0.2-fk4/framekeep-ffmpeg-9.0.2-fk4-win64.zip",
               "digest": "sha256:d77c871df55aa838d6f1f70acfad4b0de444ea7dee65ff25ac1e1d2a2df800da"
             }
           ]
@@ -343,7 +343,7 @@
         {
           "tag": "ffmpeg-9.0.2-fk2",
           "name": "FFmpeg for FrameKeep (ffmpeg-9.0.2-fk2)",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/ffmpeg-9.0.2-fk2",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/ffmpeg-9.0.2-fk2",
           "publishedAt": "2026-10-27T03:31:04Z",
           "prerelease": false,
           "draft": false,
@@ -352,7 +352,7 @@
             {
               "name": "framekeep-ffmpeg-9.0.2-fk2-win64.zip",
               "size": 21207020,
-              "url": "https://github.com/puretechteam/framekeep/releases/download/ffmpeg-9.0.2-fk2/framekeep-ffmpeg-9.0.2-fk2-win64.zip",
+              "url": "https://github.com/crisptech/framekeep/releases/download/ffmpeg-9.0.2-fk2/framekeep-ffmpeg-9.0.2-fk2-win64.zip",
               "digest": "sha256:5acef9360061a6b0f11bc318d85c362617f4cfde39292679aa5f4ee1510f8e53"
             }
           ]
@@ -360,7 +360,7 @@
         {
           "tag": "v2.1.0-stable",
           "name": "v2.1.0-stable",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v2.1.0-stable",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v2.1.0-stable",
           "publishedAt": "2026-01-06T04:47:28Z",
           "prerelease": false,
           "draft": false,
@@ -370,7 +370,7 @@
         {
           "tag": "v2.0.0-stable",
           "name": "framekeeposv2.0.0-stable",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v2.0.0-stable",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v2.0.0-stable",
           "publishedAt": "2025-12-30T11:08:46Z",
           "prerelease": false,
           "draft": false,
@@ -380,7 +380,7 @@
         {
           "tag": "v1.1.0-stable",
           "name": "framekeepopen-source v1.1.0-stable",
-          "url": "https://github.com/puretechteam/framekeep/releases/tag/v1.1.0-stable",
+          "url": "https://github.com/crisptech/framekeep/releases/tag/v1.1.0-stable",
           "publishedAt": "2025-12-26T06:02:16Z",
           "prerelease": false,
           "draft": false,
@@ -403,7 +403,7 @@
         {
           "number": 2,
           "title": "Choose which display's recording holds the desktop audio",
-          "url": "https://github.com/puretechteam/framekeep/issues/2",
+          "url": "https://github.com/crisptech/framekeep/issues/2",
           "labels": [
             "enhancement"
           ],
@@ -414,7 +414,7 @@
         {
           "number": 1,
           "title": "Run the tests on every push and pull request",
-          "url": "https://github.com/puretechteam/framekeep/issues/1",
+          "url": "https://github.com/crisptech/framekeep/issues/1",
           "labels": [
             "enhancement",
             "good first issue"
@@ -428,7 +428,7 @@
     },
     "childlock": {
       "description": "Lock your keyboard and mouse with one shortcut so kids can mash keys without anything happening. Type a secret word to unlock. Windows 10/11.",
-      "url": "https://github.com/puretechteam/childlock",
+      "url": "https://github.com/crisptech/childlock",
       "language": "C#",
       "license": "MIT",
       "pushedAt": "2026-11-15T09:44:49Z",
@@ -436,7 +436,7 @@
         {
           "tag": "v0.3.0",
           "name": "ChildLock v0.3.0",
-          "url": "https://github.com/puretechteam/childlock/releases/tag/v0.3.0",
+          "url": "https://github.com/crisptech/childlock/releases/tag/v0.3.0",
           "publishedAt": "2026-11-15T09:46:11Z",
           "prerelease": false,
           "draft": false,
@@ -445,7 +445,7 @@
             {
               "name": "ChildLock.exe",
               "size": 420841,
-              "url": "https://github.com/puretechteam/childlock/releases/download/v0.3.0/ChildLock.exe",
+              "url": "https://github.com/crisptech/childlock/releases/download/v0.3.0/ChildLock.exe",
               "digest": "sha256:d1598a6ebe915c07e9d7479f824125120a3916a4af972bdf3e162ee6e1a5efc6"
             }
           ]
@@ -453,7 +453,7 @@
         {
           "tag": "v0.2.0",
           "name": "ChildLock v0.2.0",
-          "url": "https://github.com/puretechteam/childlock/releases/tag/v0.2.0",
+          "url": "https://github.com/crisptech/childlock/releases/tag/v0.2.0",
           "publishedAt": "2026-10-31T07:02:58Z",
           "prerelease": false,
           "draft": false,
@@ -462,7 +462,7 @@
             {
               "name": "ChildLock.exe",
               "size": 392169,
-              "url": "https://github.com/puretechteam/childlock/releases/download/v0.2.0/ChildLock.exe",
+              "url": "https://github.com/crisptech/childlock/releases/download/v0.2.0/ChildLock.exe",
               "digest": "sha256:d6eebe6bdaf7531de143db591864b01c31f1b4fb48d64ad67c1cd86ae65833e6"
             }
           ]
@@ -470,7 +470,7 @@
         {
           "tag": "v0.1.0",
           "name": "ChildLock 0.1.0",
-          "url": "https://github.com/puretechteam/childlock/releases/tag/v0.1.0",
+          "url": "https://github.com/crisptech/childlock/releases/tag/v0.1.0",
           "publishedAt": "2026-10-29T19:56:47Z",
           "prerelease": false,
           "draft": false,
@@ -479,7 +479,7 @@
             {
               "name": "ChildLock.exe",
               "size": 260189,
-              "url": "https://github.com/puretechteam/childlock/releases/download/v0.1.0/ChildLock.exe",
+              "url": "https://github.com/crisptech/childlock/releases/download/v0.1.0/ChildLock.exe",
               "digest": "sha256:b520430aeef614e4ce5e57c3d29f3ff277b5f6ec580cddda7f767b89710bc7e7"
             }
           ]
@@ -494,7 +494,7 @@
         {
           "number": 3,
           "title": "Add `--help` and report unknown command-line options",
-          "url": "https://github.com/puretechteam/childlock/issues/3",
+          "url": "https://github.com/crisptech/childlock/issues/3",
           "labels": [
             "enhancement",
             "good first issue"
@@ -506,7 +506,7 @@
         {
           "number": 2,
           "title": "Check whether 3- and 4-finger touchpad gestures get through while locked",
-          "url": "https://github.com/puretechteam/childlock/issues/2",
+          "url": "https://github.com/crisptech/childlock/issues/2",
           "labels": [
             "help wanted"
           ],
@@ -517,7 +517,7 @@
         {
           "number": 1,
           "title": "Block touchscreen and pen input while locked",
-          "url": "https://github.com/puretechteam/childlock/issues/1",
+          "url": "https://github.com/crisptech/childlock/issues/1",
           "labels": [
             "enhancement",
             "help wanted"
@@ -531,7 +531,7 @@
     },
     "bible-widget": {
       "description": "A Bible verse widget for the Windows desktop: 34 free translations in 27 languages, with Find, Favorites, Save as Image and in-app updates. No install needed.",
-      "url": "https://github.com/puretechteam/bible-widget",
+      "url": "https://github.com/crisptech/bible-widget",
       "language": "Python",
       "license": "NOASSERTION",
       "pushedAt": "2026-11-12T06:09:55Z",
@@ -539,7 +539,7 @@
         {
           "tag": "v2.1.0",
           "name": "Bible Widget 2.1.0",
-          "url": "https://github.com/puretechteam/bible-widget/releases/tag/v2.1.0",
+          "url": "https://github.com/crisptech/bible-widget/releases/tag/v2.1.0",
           "publishedAt": "2026-11-12T06:09:18Z",
           "prerelease": false,
           "draft": false,
@@ -548,13 +548,13 @@
             {
               "name": "BibleWidget-2.1.0-win64.zip",
               "size": 70517060,
-              "url": "https://github.com/puretechteam/bible-widget/releases/download/v2.1.0/BibleWidget-2.1.0-win64.zip",
+              "url": "https://github.com/crisptech/bible-widget/releases/download/v2.1.0/BibleWidget-2.1.0-win64.zip",
               "digest": "sha256:aa7315f522315cdd7cb8529379f7a89d509087bce31925a5092d99a2b65eb755"
             },
             {
               "name": "BibleWidget-2.1.0-win64.zip.sha256",
               "size": 95,
-              "url": "https://github.com/puretechteam/bible-widget/releases/download/v2.1.0/BibleWidget-2.1.0-win64.zip.sha256",
+              "url": "https://github.com/crisptech/bible-widget/releases/download/v2.1.0/BibleWidget-2.1.0-win64.zip.sha256",
               "digest": "sha256:67ea2a88012855e9231009684c883e3c81790c2545221ae0486bd193e224c401"
             }
           ]
@@ -567,7 +567,7 @@
         {
           "number": 4,
           "title": "Build the standalone download with Python 3.14",
-          "url": "https://github.com/puretechteam/bible-widget/issues/4",
+          "url": "https://github.com/crisptech/bible-widget/issues/4",
           "labels": [
             "enhancement"
           ],
@@ -578,7 +578,7 @@
         {
           "number": 3,
           "title": "Run the test suite on GitHub Actions",
-          "url": "https://github.com/puretechteam/bible-widget/issues/3",
+          "url": "https://github.com/crisptech/bible-widget/issues/3",
           "labels": [
             "enhancement",
             "good first issue"
@@ -590,7 +590,7 @@
         {
           "number": 2,
           "title": "Review the machine-translated menu text in your language",
-          "url": "https://github.com/puretechteam/bible-widget/issues/2",
+          "url": "https://github.com/crisptech/bible-widget/issues/2",
           "labels": [
             "help wanted",
             "good first issue"
@@ -602,7 +602,7 @@
         {
           "number": 1,
           "title": "Help find a free Chinese, Korean or Romanian Bible",
-          "url": "https://github.com/puretechteam/bible-widget/issues/1",
+          "url": "https://github.com/crisptech/bible-widget/issues/1",
           "labels": [
             "help wanted"
           ],
@@ -615,7 +615,7 @@
     },
     "project-faraday": {
       "description": "A secure, offline-first password vault for storing credentials and cryptocurrency addresses. Built with Python, featuring both command-line and graphical interfaces.",
-      "url": "https://github.com/puretechteam/project-faraday",
+      "url": "https://github.com/crisptech/project-faraday",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-10-29T10:52:49Z",
@@ -623,7 +623,7 @@
         {
           "tag": "v3.0.0",
           "name": "Faraday 3.0.0",
-          "url": "https://github.com/puretechteam/project-faraday/releases/tag/v3.0.0",
+          "url": "https://github.com/crisptech/project-faraday/releases/tag/v3.0.0",
           "publishedAt": "2026-10-29T10:54:57Z",
           "prerelease": false,
           "draft": false,
@@ -632,7 +632,7 @@
             {
               "name": "Faraday-3.0.0-windows-x64.zip",
               "size": 53341523,
-              "url": "https://github.com/puretechteam/project-faraday/releases/download/v3.0.0/Faraday-3.0.0-windows-x64.zip",
+              "url": "https://github.com/crisptech/project-faraday/releases/download/v3.0.0/Faraday-3.0.0-windows-x64.zip",
               "digest": "sha256:bbcb3540dba6f04abda6fb55c1e67e34430aba3f9baf1880aee3fe1181f3d000"
             }
           ]
@@ -640,7 +640,7 @@
         {
           "tag": "v2.0.0",
           "name": "v2.0.0",
-          "url": "https://github.com/puretechteam/project-faraday/releases/tag/v2.0.0",
+          "url": "https://github.com/crisptech/project-faraday/releases/tag/v2.0.0",
           "publishedAt": "2026-04-23T18:01:04Z",
           "prerelease": false,
           "draft": false,
@@ -650,7 +650,7 @@
         {
           "tag": "stable-1.0.0",
           "name": "project-faraday-stable v1.0.0",
-          "url": "https://github.com/puretechteam/project-faraday/releases/tag/stable-1.0.0",
+          "url": "https://github.com/crisptech/project-faraday/releases/tag/stable-1.0.0",
           "publishedAt": "2026-02-23T08:40:12Z",
           "prerelease": false,
           "draft": false,
@@ -667,7 +667,7 @@
         {
           "number": 4,
           "title": "Tidy up outdated and duplicated lines in the README and `--help`",
-          "url": "https://github.com/puretechteam/project-faraday/issues/4",
+          "url": "https://github.com/crisptech/project-faraday/issues/4",
           "labels": [
             "documentation",
             "good first issue"
@@ -679,7 +679,7 @@
         {
           "number": 3,
           "title": "Run the tests on GitHub Actions (Windows, Linux and macOS)",
-          "url": "https://github.com/puretechteam/project-faraday/issues/3",
+          "url": "https://github.com/crisptech/project-faraday/issues/3",
           "labels": [
             "enhancement",
             "good first issue"
@@ -691,7 +691,7 @@
         {
           "number": 2,
           "title": "Add every entry type from the command line",
-          "url": "https://github.com/puretechteam/project-faraday/issues/2",
+          "url": "https://github.com/crisptech/project-faraday/issues/2",
           "labels": [
             "enhancement",
             "help wanted"
@@ -703,7 +703,7 @@
         {
           "number": 1,
           "title": "`faraday get` and `faraday list` show only crypto and credential fields",
-          "url": "https://github.com/puretechteam/project-faraday/issues/1",
+          "url": "https://github.com/crisptech/project-faraday/issues/1",
           "labels": [
             "enhancement",
             "good first issue"
@@ -717,17 +717,17 @@
     },
     "Locast": {
       "description": "Local-first watch-together media sharing with pre-downloaded playback.",
-      "url": "https://github.com/puretechteam/Locast",
+      "url": "https://github.com/crisptech/Locast",
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-11-23T00:41:39Z",
+      "pushedAt": "2026-11-28T20:39:11Z",
       "releases": [],
       "tags": [],
       "issues": [
         {
           "number": 26,
           "title": "Support Postgres for the signaling server's database",
-          "url": "https://github.com/puretechteam/Locast/issues/26",
+          "url": "https://github.com/crisptech/Locast/issues/26",
           "labels": [
             "enhancement",
             "help wanted"
@@ -739,7 +739,7 @@
         {
           "number": 25,
           "title": "Write a deployment guide for the signaling server",
-          "url": "https://github.com/puretechteam/Locast/issues/25",
+          "url": "https://github.com/crisptech/Locast/issues/25",
           "labels": [
             "documentation",
             "help wanted"
@@ -751,7 +751,7 @@
         {
           "number": 24,
           "title": "README says \"pre-implementation\" and links to documents that aren't in the repository",
-          "url": "https://github.com/puretechteam/Locast/issues/24",
+          "url": "https://github.com/crisptech/Locast/issues/24",
           "labels": [
             "documentation",
             "good first issue"
@@ -1285,7 +1285,7 @@
     },
     "puretech-tray": {
       "description": "Native Windows tray icon for Python in pure ctypes: menus, dark mode, toast notifications with buttons. Zero dependencies.",
-      "url": "https://github.com/puretechteam/puretech-tray",
+      "url": "https://github.com/crisptech/puretech-tray",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-10-30T11:59:35Z",
@@ -1297,7 +1297,7 @@
         {
           "number": 4,
           "title": "Test on Windows 10 and report what works",
-          "url": "https://github.com/puretechteam/puretech-tray/issues/4",
+          "url": "https://github.com/crisptech/puretech-tray/issues/4",
           "labels": [
             "help wanted"
           ],
@@ -1308,7 +1308,7 @@
         {
           "number": 3,
           "title": "Run the tests on GitHub Actions",
-          "url": "https://github.com/puretechteam/puretech-tray/issues/3",
+          "url": "https://github.com/crisptech/puretech-tray/issues/3",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1320,7 +1320,7 @@
         {
           "number": 2,
           "title": "Document the `puretech_tray` logger in the README",
-          "url": "https://github.com/puretechteam/puretech-tray/issues/2",
+          "url": "https://github.com/crisptech/puretech-tray/issues/2",
           "labels": [
             "documentation",
             "good first issue"
@@ -1332,7 +1332,7 @@
         {
           "number": 1,
           "title": "Accept an .ico file as the tray icon",
-          "url": "https://github.com/puretechteam/puretech-tray/issues/1",
+          "url": "https://github.com/crisptech/puretech-tray/issues/1",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1346,7 +1346,7 @@
     },
     "puretech-tray-dotnet": {
       "description": "Native Windows tray icon for .NET with zero dependencies: menus, dark mode, toast notifications with buttons. Trimming and Native AOT safe.",
-      "url": "https://github.com/puretechteam/puretech-tray-dotnet",
+      "url": "https://github.com/crisptech/puretech-tray-dotnet",
       "language": "C#",
       "license": "MIT",
       "pushedAt": "2026-10-31T03:42:21Z",
@@ -1358,7 +1358,7 @@
         {
           "number": 3,
           "title": "Test on Windows 10 and report what works",
-          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/3",
+          "url": "https://github.com/crisptech/puretech-tray-dotnet/issues/3",
           "labels": [
             "help wanted"
           ],
@@ -1369,7 +1369,7 @@
         {
           "number": 2,
           "title": "Build and test on GitHub Actions",
-          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/2",
+          "url": "https://github.com/crisptech/puretech-tray-dotnet/issues/2",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1381,7 +1381,7 @@
         {
           "number": 1,
           "title": "Publish PureTech.Tray as a NuGet package",
-          "url": "https://github.com/puretechteam/puretech-tray-dotnet/issues/1",
+          "url": "https://github.com/crisptech/puretech-tray-dotnet/issues/1",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1395,7 +1395,7 @@
     },
     "puretech-player": {
       "description": "Plays chunked recordings as one timeline: FFmpeg decoders, WASAPI sound, Direct3D 11 drawing in a Tk frame.",
-      "url": "https://github.com/puretechteam/puretech-player",
+      "url": "https://github.com/crisptech/puretech-player",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-11-12T09:53:21Z",
@@ -1410,7 +1410,7 @@
         {
           "number": 3,
           "title": "Chunk times are read as local time, so footage after a daylight saving change lands an hour off",
-          "url": "https://github.com/puretechteam/puretech-player/issues/3",
+          "url": "https://github.com/crisptech/puretech-player/issues/3",
           "labels": [
             "bug",
             "help wanted"
@@ -1422,7 +1422,7 @@
         {
           "number": 2,
           "title": "Find .ts, .m2ts, .avi and .flv chunks in recording folders",
-          "url": "https://github.com/puretechteam/puretech-player/issues/2",
+          "url": "https://github.com/crisptech/puretech-player/issues/2",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1434,7 +1434,7 @@
         {
           "number": 1,
           "title": "Run the tests on GitHub Actions",
-          "url": "https://github.com/puretechteam/puretech-player/issues/1",
+          "url": "https://github.com/crisptech/puretech-player/issues/1",
           "labels": [
             "enhancement",
             "good first issue"

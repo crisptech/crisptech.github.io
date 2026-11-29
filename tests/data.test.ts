@@ -29,7 +29,7 @@ import {
 } from '../src/lib/data.ts';
 import type { Release, Snapshot } from '../src/lib/data.ts';
 import { ledger, measures, parts, products } from '../src/data/products.ts';
-import { LIBRARY_REPOS, OWNER, ROSTER_REPOS, SOFTWARE_REPOS } from '../src/data/roster.mjs';
+import { LIBRARY_REPOS, ON_PERSONAL, ORG, OWNERS, PERSONAL, ROSTER_REPOS, SOFTWARE_REPOS, ownerOf, repoUrl } from '../src/data/roster.mjs';
 import { isThirdParty, resourcesOf } from '../scripts/measure-pages.mjs';
 import { ATTRIBUTION_LINE, cleanBody } from '../scripts/clean.mjs';
 import { decodeEntities, isOwnPost, postedAtFromId, postFromOembed, shortLinks, stripEmoji } from '../scripts/x-oembed.mjs';
@@ -121,6 +121,36 @@ test('upstreamPulls keeps merged pull requests to other owners only', () => {
     upstreamPulls(pulls, 'puretechteam').map((p) => p.number),
     [4, 1],
   );
+});
+
+test('upstreamPulls leaves out pull requests into the org as well as the personal account', () => {
+  const pulls = [
+    { repo: 'crisptech/childlock', number: 1, title: 'own app, moved', url: 'u1', mergedAt: '2026-11-28T00:00:00Z' },
+    { repo: 'puretechteam/Latheport', number: 2, title: 'own app', url: 'u2', mergedAt: '2026-11-28T00:00:00Z' },
+    { repo: 'mozilla/sccache', number: 3, title: 'upstream', url: 'u3', mergedAt: '2026-11-27T00:00:00Z' },
+  ];
+  assert.deepEqual(upstreamPulls(pulls, OWNERS).map((p) => p.number), [3]);
+});
+
+test('links follow each repository to its owner', () => {
+  assert.deepEqual(OWNERS, [ORG, PERSONAL]);
+  assert.equal(repoUrl('childlock'), 'https://github.com/crisptech/childlock');
+  assert.equal(repoUrl('Latheport'), `https://github.com/${PERSONAL}/Latheport`);
+  for (const repo of ON_PERSONAL) assert.ok(ROSTER_REPOS.includes(repo), `${repo} is not on the roster`);
+  for (const repo of ROSTER_REPOS) assert.ok([ORG, PERSONAL].includes(ownerOf(repo)));
+});
+
+test('no page links to the old owner by hand', async () => {
+  const { readdirSync } = await import('node:fs');
+  const files = ['src/data', 'src/pages', 'src/components', 'src/layouts'].flatMap((d) =>
+    readdirSync(new URL(`../${d}/`, import.meta.url), { recursive: true })
+      .filter((f) => /\.(ts|mjs|astro)$/.test(String(f)))
+      .map((f) => `${d}/${f}`),
+  );
+  const hits = files.filter((f) =>
+    /github\.com\/puretechteam/i.test(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8')),
+  );
+  assert.deepEqual(hits, []);
 });
 
 test('releaseHeadline drops the heading marks and the date', () => {
@@ -286,16 +316,16 @@ test('mergedWithin counts merges in the days up to the fetch time only', () => {
 });
 
 test('every upstream pull request in the snapshot lands in exactly one project', () => {
-  const pulls = upstreamPulls(snapshot.pulls, OWNER);
-  const projects = upstreamProjects(pulls, OWNER);
+  const pulls = upstreamPulls(snapshot.pulls, OWNERS);
+  const projects = upstreamProjects(pulls, PERSONAL);
   assert.equal(projects.reduce((n, p) => n + p.pulls.length, 0), pulls.length);
   assert.equal(new Set(projects.map((p) => p.id)).size, projects.length);
 });
 
 test('upstream pull requests in the snapshot are all merged elsewhere', () => {
-  const pulls = upstreamPulls(snapshot.pulls, OWNER);
+  const pulls = upstreamPulls(snapshot.pulls, OWNERS);
   assert.ok(pulls.length >= 5);
-  assert.ok(pulls.every((p) => p.mergedAt && !p.repo.toLowerCase().startsWith('puretechteam/')));
+  assert.ok(pulls.every((p) => p.mergedAt && !OWNERS.some((o) => p.repo.toLowerCase().startsWith(`${o}/`))));
 });
 
 // ---- versions come from releases and from tags

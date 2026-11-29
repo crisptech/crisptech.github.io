@@ -150,10 +150,11 @@ export function openIssues(snapshot: Snapshot, repos: string[]): OpenIssue[] {
 }
 
 /** Only pull requests that were merged into a repository Crisp Tech does not own. */
-export function upstreamPulls(pulls: Pull[], owner: string): Pull[] {
-  const own = `${owner.toLowerCase()}/`;
+/** Merged pull requests into repositories none of `owners` own, newest first. */
+export function upstreamPulls(pulls: Pull[], owners: string | string[]): Pull[] {
+  const own = [owners].flat().map((o) => `${o.toLowerCase()}/`);
   return pulls
-    .filter((p) => p.mergedAt && !p.repo.toLowerCase().startsWith(own))
+    .filter((p) => p.mergedAt && !own.some((o) => p.repo.toLowerCase().startsWith(o)))
     .sort((a, b) => (b.mergedAt as string).localeCompare(a.mergedAt as string));
 }
 

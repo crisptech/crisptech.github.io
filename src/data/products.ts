@@ -2,7 +2,7 @@
 // and carries the link it came from. Versions, sizes and dates are not typed
 // here: they come from the GitHub snapshot.
 
-const GH = 'https://github.com/puretechteam';
+import { repoUrl } from './roster.mjs';
 
 export interface Product {
   slug: string;
@@ -115,7 +115,7 @@ export const measures: Measure[] = [
     after: { value: 78.3, text: '78.3 MB', note: 'version', ref: '1.5.0' },
     conditions:
       'The Windows zip as published. 1.3.0 was 81.7 MB and 1.4.0 was 77.0 MB. 1.5.0 added a photo editor, a video timeline and PDF tools and came to 78.3 MB. The figure shown is the current release.',
-    source: { label: 'Latheport 1.3.0 release notes', url: `${GH}/Latheport/releases/tag/v1.3.0` },
+    source: { label: 'Latheport 1.3.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.3.0` },
   },
   {
     id: 'epub',
@@ -125,7 +125,7 @@ export const measures: Measure[] = [
     after: { value: 1.4, text: '1.40 s', note: 'through', ref: 'bookport' },
     conditions:
       'Median per conversion on the same 13 books, against Calibre 9.17. Memory went from 1,138 MB to 40 MB in the same test.',
-    source: { label: 'ConvertAll 1.2.0 release notes', url: `${GH}/Latheport/releases/tag/v1.2.0` },
+    source: { label: 'ConvertAll 1.2.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.2.0` },
   },
   {
     id: 'tray',
@@ -135,7 +135,7 @@ export const measures: Measure[] = [
     after: { value: 38, text: '38 MB', note: 'version', ref: '3.1.0' },
     conditions:
       'FrameKeep 3.0.0 against 3.1.0 on the same PC, with the same FFmpeg and the same 120-second desktop sample. In the same test it went from 90 wake-ups a second to 3. The raw data and how to reproduce it are in the repository.',
-    source: { label: 'FrameKeep performance notes', url: `${GH}/framekeep/blob/main/docs/perf/README.md` },
+    source: { label: 'FrameKeep performance notes', url: `${repoUrl('framekeep')}/blob/main/docs/perf/README.md` },
   },
   {
     id: 'recording',
@@ -145,7 +145,7 @@ export const measures: Measure[] = [
     after: { value: 21, text: '21 MB', note: 'H.266, the', ref: 'Ultra format' },
     conditions:
       'A 30-second desktop sample (code editor, terminal and a web app), 1080p downscaled to 960 by 540 at 5 FPS, Balanced quality, on an i5-12600K. Both score 97.0 on VMAF, so the picture quality is the same. Games and video need far more.',
-    source: { label: 'FrameKeep README, How small?', url: `${GH}/framekeep#how-small` },
+    source: { label: 'FrameKeep README, How small?', url: `${repoUrl('framekeep')}#how-small` },
   },
 ];
 
@@ -204,21 +204,21 @@ export const latheport = {
       before: { value: 4.94, text: '4.94 s', note: 'ConvertAll', ref: '1.4.0' },
       after: { value: 2.77, text: '2.77 s', note: 'Latheport', ref: '1.5.0' },
       conditions: 'Both built, the same files on the same PC, taking turns, best of 3.',
-      source: { label: 'Latheport 1.5.0 release notes', url: `${GH}/Latheport/releases/tag/v1.5.0` },
+      source: { label: 'Latheport 1.5.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.5.0` },
     },
     {
       label: 'DjVu to PDF, 20 books',
       before: { value: 388.8, text: '388.8 s', note: 'through', ref: 'DjVuLibre' },
       after: { value: 28.9, text: '28.9 s', note: 'through', ref: 'bookport' },
       conditions: 'The 20 books came to 146 MB instead of 2,194 MB, and the PDFs are searchable.',
-      source: { label: 'ConvertAll 1.4.0 release notes', url: `${GH}/Latheport/releases/tag/v1.4.0` },
+      source: { label: 'ConvertAll 1.4.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.4.0` },
     },
     {
       label: 'EPUB to PDF',
       before: { value: 8.91, text: '8.91 s', note: 'through', ref: 'Calibre' },
       after: { value: 1.4, text: '1.40 s', note: 'through', ref: 'bookport' },
       conditions: 'Median per conversion on the same 13 books, against Calibre 9.17.',
-      source: { label: 'ConvertAll 1.2.0 release notes', url: `${GH}/Latheport/releases/tag/v1.2.0` },
+      source: { label: 'ConvertAll 1.2.0 release notes', url: `${repoUrl('Latheport')}/releases/tag/v1.2.0` },
     },
   ],
 

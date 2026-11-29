@@ -1,5 +1,7 @@
 // The open-source libraries. Descriptions follow each README's opening lines.
 
+import { repoUrl } from './roster.mjs';
+
 export interface Library {
   repo: string;
   name: string;
@@ -18,7 +20,7 @@ export const libraries: Library[] = [
     name: 'packport',
     does: 'Reads the archives, installers, disc and disk images 7-Zip reads, and writes RAR, Unix compress, CPIO and WIM.',
     without: 'No 7-Zip, no WinRAR, no dependencies.',
-    install: 'pip install git+https://github.com/puretechteam/packport',
+    install: `pip install git+${repoUrl('packport')}`,
     language: 'Python',
     license: 'MIT',
     usedIn: { name: 'Latheport', href: '/software/latheport/' },
@@ -28,7 +30,7 @@ export const libraries: Library[] = [
     name: 'bookport',
     does: 'Reads and writes ebooks in every common and rare format, documents in nine markup languages, DjVu books, and PostScript and EPS.',
     without: 'No Calibre, no Pandoc, no DjVuLibre, no Ghostscript, no dependencies.',
-    install: 'pip install git+https://github.com/puretechteam/bookport',
+    install: `pip install git+${repoUrl('bookport')}`,
     language: 'Python',
     license: 'MIT',
     usedIn: { name: 'Latheport', href: '/software/latheport/' },
@@ -38,7 +40,7 @@ export const libraries: Library[] = [
     name: 'pixport',
     does: 'Reads camera RAW photos, GIMP XCF, OpenEXR, Radiance HDR and JPEG XL, and writes PNG, TIFF, EXR, HDR and JPEG XL.',
     without: 'No ImageMagick, no LibRaw.',
-    install: 'pip install git+https://github.com/puretechteam/pixport',
+    install: `pip install git+${repoUrl('pixport')}`,
     language: 'Python with NumPy',
     license: 'MIT',
     usedIn: { name: 'Latheport', href: '/software/latheport/' },
@@ -48,7 +50,7 @@ export const libraries: Library[] = [
     name: 'meshport',
     does: 'Reads and writes FBX, glTF, 3DS, USD, Alembic and OBJ, and reads Blender .blend files.',
     without: 'No FBX SDK, no 3D app, no compiled code.',
-    install: 'pip install git+https://github.com/puretechteam/meshport',
+    install: `pip install git+${repoUrl('meshport')}`,
     language: 'Python with NumPy',
     license: 'MIT',
     usedIn: { name: 'Latheport', href: '/software/latheport/' },
@@ -78,7 +80,7 @@ export const libraries: Library[] = [
     name: 'Pure Tech Player',
     does: 'A playback engine for chunked recordings. It plays a folder of hour-long files as one timeline, from 0.25x to 16x, with lossless clip export.',
     without: 'Pure Python on ctypes, no packages to install. FFmpeg does the decoding.',
-    install: 'pip install git+https://github.com/puretechteam/puretech-player',
+    install: `pip install git+${repoUrl('puretech-player')}`,
     language: 'Python',
     license: 'MIT',
     usedIn: { name: 'FrameKeep', href: '/software/framekeep/' },

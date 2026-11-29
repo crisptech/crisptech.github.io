@@ -4,8 +4,9 @@ import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import { ledger } from '../data/products.ts';
 import { external } from '../data/nav.ts';
+import { ORG } from '../data/roster.mjs';
 
-const GH = 'https://github.com/puretechteam';
+const GH = `https://github.com/${ORG}`;
 
 const principles = [
   {

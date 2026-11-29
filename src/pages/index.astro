@@ -13,7 +13,7 @@ import xPosts from '../data/x-posts.json';
 import { X_HANDLE } from '../data/x.mjs';
 import { external } from '../data/nav.ts';
 import { products, ledger, measures, parts } from '../data/products.ts';
-import { OWNER, SOFTWARE_REPOS } from '../data/roster.mjs';
+import { OWNERS, PERSONAL, SOFTWARE_REPOS } from '../data/roster.mjs';
 import type { Snapshot } from '../lib/data.ts';
 import {
   formatBytes,
@@ -33,7 +33,7 @@ import UpstreamProjects from '../components/UpstreamProjects.astro';
 
 const snapshot = snapshotJson as Snapshot;
 const latheport = snapshot.repos.Latheport;
-const pulls = upstreamPulls(snapshot.pulls, OWNER);
+const pulls = upstreamPulls(snapshot.pulls, OWNERS);
 const updates = releaseFeed(snapshot, SOFTWARE_REPOS)
   .filter((f) => isVersionTag(f.release.tag))
   .slice(0, 4);
@@ -53,7 +53,7 @@ const newest = updates[0]
     })()
   : null;
 // Upstream is shown by project, so the section grows with projects, not pull requests.
-const projects = upstreamProjects(pulls, OWNER);
+const projects = upstreamProjects(pulls, PERSONAL);
 const projectsShown = 4;
 const projectsLeft = Math.max(0, projects.length - projectsShown);
 const lastWeek = mergedWithin(pulls, 7, snapshot.fetchedAt);

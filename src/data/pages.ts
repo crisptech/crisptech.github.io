@@ -1,14 +1,13 @@
 // Content for the product pages that share one template.
 // Wording follows each project's README; every figure links to where it came from.
 
+import { repoUrl } from './roster.mjs';
 import type { ImageMetadata } from 'astro';
 import type { Measure } from './products.ts';
 import shotFramekeep from '../assets/shots/framekeep.png';
 import shotChildlock from '../assets/shots/childlock.png';
 import shotBible from '../assets/shots/bible-widget.png';
 import shotFaraday from '../assets/shots/faraday.png';
-
-const GH = 'https://github.com/puretechteam';
 
 export interface PageContent {
   intro: string;
@@ -57,14 +56,14 @@ export const pages: Record<string, PageContent> = {
         after: { value: 38, text: '38 MB', note: 'version', ref: '3.1.0' },
         conditions:
           'FrameKeep 3.0.0 against 3.1.0 on the same PC, with the same FFmpeg and the same 120-second desktop sample.',
-        source: { label: 'FrameKeep performance notes', url: `${GH}/framekeep/blob/main/docs/perf/README.md` },
+        source: { label: 'FrameKeep performance notes', url: `${repoUrl('framekeep')}/blob/main/docs/perf/README.md` },
       },
       {
         label: 'Wake-ups a second in the tray',
         before: { value: 90, text: '90', note: 'version', ref: '3.0.0' },
         after: { value: 3, text: '3', note: 'version', ref: '3.1.0' },
         conditions: 'The same test as the memory figure: 3.0.0 against 3.1.0 on the same PC.',
-        source: { label: 'FrameKeep performance notes', url: `${GH}/framekeep/blob/main/docs/perf/README.md` },
+        source: { label: 'FrameKeep performance notes', url: `${repoUrl('framekeep')}/blob/main/docs/perf/README.md` },
       },
       {
         label: 'Size of an hour of screen activity',
@@ -72,7 +71,7 @@ export const pages: Record<string, PageContent> = {
         after: { value: 21, text: '21 MB', note: 'H.266,', ref: 'Ultra' },
         conditions:
           'A 30-second desktop sample (code editor, terminal and a web app), 1080p downscaled to 960 by 540 at 5 FPS, Balanced quality, on an i5-12600K. Both score VMAF 97.0.',
-        source: { label: 'FrameKeep README, How small?', url: `${GH}/framekeep#how-small` },
+        source: { label: 'FrameKeep README, How small?', url: `${repoUrl('framekeep')}#how-small` },
       },
     ],
     table: {
@@ -86,7 +85,7 @@ export const pages: Record<string, PageContent> = {
         ['Low CPU', 'AV1 on an NVIDIA GPU', '69 MB', '0.6%', '97.5'],
       ],
       note: 'Per hour of screen activity, which is the worst case: idle time, a locked screen and auto-paused time cost close to nothing. Fast-moving content such as games and video needs far more. Your numbers will differ, and the built-in Benchmark measures them on your own PC.',
-      source: { label: 'FrameKeep README', url: `${GH}/framekeep#how-small` },
+      source: { label: 'FrameKeep README', url: `${repoUrl('framekeep')}#how-small` },
     },
     limitsTitle: 'What it does not do',
     limits: [
@@ -121,7 +120,7 @@ export const pages: Record<string, PageContent> = {
         label: 'Random key presses without unlocking',
         after: { value: 1_000_000, text: '1,000,000', note: '0 unlocks' },
         conditions: 'A test of 1,000,000 random key presses against the default unlock word, "unlock". It never unlocked.',
-        source: { label: 'ChildLock README', url: `${GH}/childlock#features` },
+        source: { label: 'ChildLock README', url: `${repoUrl('childlock')}#features` },
       },
       {
         label: 'Key events let through on unlock',
@@ -129,7 +128,7 @@ export const pages: Record<string, PageContent> = {
         after: { value: 0, text: '0', note: 'version', ref: '0.3.0' },
         conditions:
           'In the test that holds the hotkey to unlock. Keys still held at the moment ChildLock unlocks used to reach the app in front. They are now swallowed until you let go.',
-        source: { label: 'ChildLock 0.3.0 release notes', url: `${GH}/childlock/releases/tag/v0.3.0` },
+        source: { label: 'ChildLock 0.3.0 release notes', url: `${repoUrl('childlock')}/releases/tag/v0.3.0` },
       },
       {
         label: 'Slowest input callback when a lock starts',
@@ -137,7 +136,7 @@ export const pages: Record<string, PageContent> = {
         after: { value: 0.38, text: '0.38 ms', note: 'version', ref: '0.3.0' },
         conditions:
           'The slowest callback ranged from 0.6 to 1.6 ms in 0.2.0 and from 0.26 to 0.38 ms in 0.3.0. The average went from about 25 to about 10 microseconds.',
-        source: { label: 'ChildLock 0.3.0 release notes', url: `${GH}/childlock/releases/tag/v0.3.0` },
+        source: { label: 'ChildLock 0.3.0 release notes', url: `${repoUrl('childlock')}/releases/tag/v0.3.0` },
       },
       {
         label: 'Size of the exe',
@@ -145,7 +144,7 @@ export const pages: Record<string, PageContent> = {
         after: { value: 421.4, text: '421.4 KB', note: 'version', ref: '0.3.0' },
         conditions:
           'This one went up: 0.3.0 is 7% larger (392,681 to 421,353 bytes on the same PC, measured back to back). Start time is unchanged, private memory went from 11.3 to 12.1 MB, and there is still no measurable CPU when idle.',
-        source: { label: 'ChildLock 0.3.0 release notes', url: `${GH}/childlock/releases/tag/v0.3.0` },
+        source: { label: 'ChildLock 0.3.0 release notes', url: `${repoUrl('childlock')}/releases/tag/v0.3.0` },
       },
     ],
     limitsTitle: 'What it cannot block',
@@ -183,7 +182,7 @@ export const pages: Record<string, PageContent> = {
     notice: {
       title: 'A correction',
       text: 'Versions 1.1.0 to 2.0.2 shipped ten Bible translations we did not have the right to share, and said that every Bible in the app was public domain. That was wrong, and we are sorry. Version 2.1.0 removes all ten. Every Bible in the app now has its license, year and source recorded.',
-      source: { label: 'Bible Widget README', url: `${GH}/bible-widget#a-correction` },
+      source: { label: 'Bible Widget README', url: `${repoUrl('bible-widget')}#a-correction` },
     },
     limitsTitle: 'What to know',
     limits: [
@@ -224,7 +223,7 @@ export const pages: Record<string, PageContent> = {
         ['Saves', 'Atomic writes, with rollback on failure'],
       ],
       note: 'Cryptographic correctness takes precedence over convenience. The full threat model is in the security policy.',
-      source: { label: 'Faraday security policy', url: `${GH}/project-faraday/blob/main/SECURITY.md` },
+      source: { label: 'Faraday security policy', url: `${repoUrl('project-faraday')}/blob/main/SECURITY.md` },
     },
     limitsTitle: 'What it does not protect against',
     limits: [

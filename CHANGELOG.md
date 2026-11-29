@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.1 (2026-11-28)
+
+- Changed: links to the software and libraries that moved to the Crisp Tech org on GitHub now point there
+  (102 links across the site), and the GitHub link in the menu and on the About page opens the org. Latheport
+  and its four libraries are still on the personal account, and their links stay there until they move.
+- Fixed: the release data finds each project on the org or the personal account, so a project that moves keeps
+  its versions, downloads and issues on the site.
+- Fixed: pull requests merged into the org's own projects are no longer counted as upstream work.
+
 ## 0.6.0 (2026-11-28)
 
 - Changed: Pure Tech is now Crisp Tech. The site moves to crisptech.dev; the old puretechteam.github.io address

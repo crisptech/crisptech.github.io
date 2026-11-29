@@ -4,13 +4,13 @@ import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import UpstreamProjects from '../components/UpstreamProjects.astro';
 import snapshotJson from '../data/snapshot.json';
-import { OWNER } from '../data/roster.mjs';
+import { OWNERS, PERSONAL } from '../data/roster.mjs';
 import type { Snapshot } from '../lib/data.ts';
 import { formatDate, mergedWithin, upstreamProjects, upstreamPulls } from '../lib/data.ts';
 
 const snapshot = snapshotJson as Snapshot;
-const pulls = upstreamPulls(snapshot.pulls, OWNER);
-const projects = upstreamProjects(pulls, OWNER);
+const pulls = upstreamPulls(snapshot.pulls, OWNERS);
+const projects = upstreamProjects(pulls, PERSONAL);
 const lastWeek = mergedWithin(pulls, 7, snapshot.fetchedAt);
 const newest = pulls.slice(0, 5);
 ---
