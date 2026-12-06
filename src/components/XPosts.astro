@@ -3,6 +3,7 @@
 // build time (scripts/fetch-x.mjs), so this loads nothing from X and sets no cookies.
 import postsJson from '../data/x-posts.json';
 import { formatDate } from '../lib/data.ts';
+import { currentAddress } from '../lib/links.ts';
 
 interface Post {
   id: string;
@@ -39,8 +40,8 @@ const shown = (url: string) => url.replace(/^https?:\/\/(?:www\.)?/, '').replace
                   {i > 0 && <br />}
                   {parts.map((part, j) =>
                     j % 2 === 1 ? (
-                      <a class="link" href={part}>
-                        {shown(part)}
+                      <a class="link" href={currentAddress(part)}>
+                        {shown(currentAddress(part))}
                       </a>
                     ) : (
                       part

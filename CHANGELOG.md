@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1 (2026-12-06)
+
+- Fixed: a post on X copied into "Lately" linked to puretechteam.github.io, which stopped answering after the
+  account rename (404). It now links to crisptech.dev, and any other copied link to the old address does too.
+
 ## 0.7.0 (2026-12-06)
 
 - Fixed: the daily refresh stopped after the personal GitHub account was renamed to luciertanner (GitHub refused the

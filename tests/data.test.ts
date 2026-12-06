@@ -33,7 +33,7 @@ import { isThirdParty, resourcesOf } from '../scripts/measure-pages.mjs';
 import { ATTRIBUTION_LINE, cleanBody } from '../scripts/clean.mjs';
 import { decodeEntities, isOwnPost, postedAtFromId, postFromOembed, shortLinks, stripEmoji } from '../scripts/x-oembed.mjs';
 import { X_HANDLE, X_POSTS } from '../src/data/x.mjs';
-import { isOutside, markOutsideLinks } from '../src/lib/links.ts';
+import { currentAddress, isOutside, markOutsideLinks } from '../src/lib/links.ts';
 
 const snapshot: Snapshot = JSON.parse(readFileSync(new URL('../src/data/snapshot.json', import.meta.url), 'utf8'));
 
@@ -554,4 +554,18 @@ test('the roster follows the renamed account and the move to the org', () => {
   assert.equal(PERSONAL, 'luciertanner');
   assert.deepEqual(ON_PERSONAL, []);
   assert.equal(repoUrl('Latheport'), 'https://github.com/crisptech/Latheport');
+});
+
+test('links in copied posts skip the address that died with the rename', () => {
+  assert.equal(currentAddress('https://puretechteam.github.io/'), 'https://crisptech.dev/');
+  assert.equal(currentAddress('https://puretechteam.github.io/software/latheport/?a=1#x'), 'https://crisptech.dev/software/latheport/?a=1#x');
+  assert.equal(currentAddress('http://PureTechTeam.github.io'), 'https://crisptech.dev/');
+  // Addresses that still work are left as they are.
+  assert.equal(currentAddress('https://github.com/puretechteam/Latheport'), 'https://github.com/puretechteam/Latheport');
+  assert.equal(currentAddress('https://notpuretechteam.github.io/'), 'https://notpuretechteam.github.io/');
+  // No copied post should link to the dead address once it is shown.
+  const posts = JSON.parse(readFileSync(new URL('../src/data/x-posts.json', import.meta.url), 'utf8')).posts;
+  const links = posts.flatMap((p: { text: string }) => p.text.match(/https?:\/\/\S+/g) ?? []);
+  assert.ok(links.some((l: string) => /puretechteam\.github\.io/i.test(l)), 'fixture has the old address');
+  assert.ok(links.every((l: string) => !/puretechteam\.github\.io/i.test(currentAddress(l))));
 });

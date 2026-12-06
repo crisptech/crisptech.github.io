@@ -64,7 +64,9 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
 - **Posts on X:** the posts listed in `src/data/x.mjs`. `npm run posts` copies their text from X's public
   oEmbed endpoint (no account or key) into `src/data/x-posts.json`, and the home page shows the newest two
   in the site's own type. Visitors load nothing from X. Short t.co links are replaced with where they lead,
-  and emoji and the hashtags a post ends on are left out. A post deleted on X drops off at the next build;
+  and emoji and the hashtags a post ends on are left out. A link to an address that no longer answers
+  (puretechteam.github.io) points to the same page on crisptech.dev instead (`MOVED_HOSTS` in
+  `src/lib/links.ts`). A post deleted on X drops off at the next build;
   if X does not answer, the stored copy is kept. To show a new post, add the number at the end of its link
   to `src/data/x.mjs`.
 - **Games:** `src/data/games.ts`. `game` holds what has been announced about the game (title, platform,

@@ -40,3 +40,19 @@ export function markOutsideLinks(html: string, siteHost: string): string {
   if (marked === 0 || out.includes(`id="${NEW_TAB_NOTE}"`)) return out;
   return out.replace(/<\/body>/i, `<span id="${NEW_TAB_NOTE}" hidden>Opens in a new tab</span></body>`);
 }
+
+// Old addresses that no longer answer, and where the same page lives now. puretechteam.github.io
+// went dead when the personal account was renamed; posts copied from X still mention it.
+const MOVED_HOSTS: Record<string, string> = { 'puretechteam.github.io': 'crisptech.dev' };
+
+/** The address to link to today: a dead host becomes its new one, keeping path, query and #anchor. */
+export function currentAddress(href: string): string {
+  let url: URL;
+  try {
+    url = new URL(href);
+  } catch {
+    return href;
+  }
+  const host = MOVED_HOSTS[url.hostname];
+  return host ? `https://${host}${url.pathname}${url.search}${url.hash}` : href;
+}
