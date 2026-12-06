@@ -18,7 +18,7 @@ export const nextPieces: NextPiece[] = [
   { name: 'tray', done: true, icon: '<rect x="3" y="15" width="18" height="5" rx="1.5"/><path d="M15 17.5h.01M18 17.5h.01M8 11l4-4 4 4"/>' },
   { name: 'colour picker', done: true, icon: '<path d="m13 7 4 4-8.5 8.5H4.5v-4z"/><path d="M15.5 4.5a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L18 10l-4-4z"/>' },
   { name: '3D without an engine', done: true, icon: '<path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/>' },
-  { name: 'capture', done: false, icon: '<circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2"/><path d="M8 20h8M12 16v4"/>' },
+  { name: 'capture', done: true, icon: '<circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2"/><path d="M8 20h8M12 16v4"/>' },
   { name: 'office documents', done: false, icon: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 15h6M9.5 18h4"/>' },
   { name: 'disk space', done: false, icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12h8.5"/>' },
   { name: 'markdown', done: false, icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 8l-1 8M15.5 8l-1 8M7 10.5h10M6.5 13.5h10"/>' },

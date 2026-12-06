@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2 (2026-12-06)
+
+- Changed: Latheport 2.0 icons, 5 of 11 parts done (the camera piece is finished).
+
 ## 0.7.1 (2026-12-06)
 
 - Fixed: a post on X copied into "Lately" linked to puretechteam.github.io, which stopped answering after the
