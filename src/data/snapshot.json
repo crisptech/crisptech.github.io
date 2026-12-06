@@ -1,17 +1,34 @@
 {
-  "fetchedAt": "2026-11-29T01:28:47.262Z",
+  "fetchedAt": "2026-12-06T20:05:31.557Z",
   "repos": {
     "Latheport": {
       "description": "Convert, compress, edit or extract any file. Drop it in, pick a format, done. Was ConvertAll.",
-      "url": "https://github.com/puretechteam/Latheport",
+      "url": "https://github.com/crisptech/Latheport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-27T04:00:37Z",
+      "pushedAt": "2026-12-05T21:17:31Z",
       "releases": [
+        {
+          "tag": "v1.5.3",
+          "name": "Latheport 1.5.3",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.5.3",
+          "publishedAt": "2026-12-05T20:35:33Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "**Download:** `Latheport-1.5.3-windows.zip` below. Unzip it and run `Latheport\\Latheport.exe`. Nothing to install. Keep `Latheport.exe` next to its `_internal` folder. On 1.5.2 or earlier? Download this one by hand, once: since the move to github.com/crisptech, older copies no longer see new releases. From 1.5.3 on, *Update now* works again.\n\n### 2026-12-05: Latheport 1.5.3, updates keep coming after the move to Crisp Tech, two contributed fixes\n\n- **Updates keep coming after Latheport moves to [github.com/crisptech](https://github.com/crisptech)**: the daily update check now asks the new home first and the old one (github.com/puretechteam) after it, and takes a release and its download from either. Copies older than 1.5.3 only take a release from the old home, so after the move their banner stays quiet: download 1.5.3 by hand once, from [the releases page](https://github.com/crisptech/Latheport/releases), and updates come by themselves again from there.\n- **Fixed: calendar tables with day-first dates** (`05/10/2026` as 5 October) were read as month-first or silently left out. The date order is now decided from the whole table, mixed tables are rejected, and rows without a readable date are counted in a note. Contributed by [@bfs2021](https://github.com/bfs2021) in [#14](https://github.com/puretechteam/Latheport/pull/14).\n- **Fixed: turning a folder into a comic (CBZ, CBR, CB7, CBT) packed every file in it**, Thumbs.db, desktop.ini, .DS_Store, __MACOSX and text files included. Only the pages (the pictures a folder turned into a PDF uses, in their subfolders) and ComicInfo.xml go in now, and the conversion says how many files were left out. Contributed by [@Aadithya-kl](https://github.com/Aadithya-kl) in [#12](https://github.com/puretechteam/Latheport/pull/12).\n\n",
+          "assets": [
+            {
+              "name": "Latheport-1.5.3-windows.zip",
+              "size": 79610227,
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.5.3/Latheport-1.5.3-windows.zip",
+              "digest": "sha256:67b236c776d73f84a6302360d68f8fddbb8c2403d817591dca100b61709df25e"
+            }
+          ]
+        },
         {
           "tag": "v1.5.2",
           "name": "Latheport 1.5.2",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.5.2",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.5.2",
           "publishedAt": "2026-11-26T20:44:27Z",
           "prerelease": false,
           "draft": false,
@@ -20,7 +37,7 @@
             {
               "name": "Latheport-1.5.2-windows.zip",
               "size": 79517232,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.5.2/Latheport-1.5.2-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.5.2/Latheport-1.5.2-windows.zip",
               "digest": "sha256:7a6b518ce0bfa1669a4badced5a0a7afcebef9fd870b5ffb6647d7777ca939f2"
             }
           ]
@@ -28,7 +45,7 @@
         {
           "tag": "v1.5.1",
           "name": "Latheport 1.5.1",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.5.1",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.5.1",
           "publishedAt": "2026-11-12T16:01:16Z",
           "prerelease": false,
           "draft": false,
@@ -37,7 +54,7 @@
             {
               "name": "Latheport-1.5.1-windows.zip",
               "size": 78319168,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.5.1/Latheport-1.5.1-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.5.1/Latheport-1.5.1-windows.zip",
               "digest": "sha256:709b169f9620d3a6a2eda486d4452761689e940d69e867be7568e4f9fbbe8af8"
             }
           ]
@@ -45,7 +62,7 @@
         {
           "tag": "v1.5.0",
           "name": "Latheport 1.5.0",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.5.0",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.5.0",
           "publishedAt": "2026-11-12T10:16:41Z",
           "prerelease": false,
           "draft": false,
@@ -54,7 +71,7 @@
             {
               "name": "Latheport-1.5.0-windows.zip",
               "size": 78310833,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.5.0/Latheport-1.5.0-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.5.0/Latheport-1.5.0-windows.zip",
               "digest": "sha256:8571f71641be0572bea988ea4127017b0a2e4261dfcdd56c8e34d3d1198cbb2a"
             }
           ]
@@ -62,7 +79,7 @@
         {
           "tag": "v1.4.0",
           "name": "ConvertAll 1.4.0",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.4.0",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.4.0",
           "publishedAt": "2026-11-07T13:43:03Z",
           "prerelease": false,
           "draft": false,
@@ -71,7 +88,7 @@
             {
               "name": "ConvertAll-1.4.0-windows.zip",
               "size": 77017640,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.4.0/ConvertAll-1.4.0-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.4.0/ConvertAll-1.4.0-windows.zip",
               "digest": "sha256:88ed65bff000fea0bea6b2e94f97c9b3ec12d17771acadf6bd31af073a01cc30"
             }
           ]
@@ -79,7 +96,7 @@
         {
           "tag": "v1.3.0",
           "name": "ConvertAll 1.3.0",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.3.0",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.3.0",
           "publishedAt": "2026-11-01T22:53:44Z",
           "prerelease": false,
           "draft": false,
@@ -88,7 +105,7 @@
             {
               "name": "ConvertAll-1.3.0-windows.zip",
               "size": 81669845,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.3.0/ConvertAll-1.3.0-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.3.0/ConvertAll-1.3.0-windows.zip",
               "digest": "sha256:a9ec7d550e9223b578ef333e431dcd2a629d5c8590d406e44c43b3ddcaec4dc3"
             }
           ]
@@ -96,7 +113,7 @@
         {
           "tag": "v1.2.0",
           "name": "ConvertAll 1.2.0",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.2.0",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.2.0",
           "publishedAt": "2026-10-31T00:21:26Z",
           "prerelease": false,
           "draft": false,
@@ -105,7 +122,7 @@
             {
               "name": "ConvertAll-1.2.0-windows.zip",
               "size": 179100626,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.2.0/ConvertAll-1.2.0-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.2.0/ConvertAll-1.2.0-windows.zip",
               "digest": "sha256:5f8e12961dd66d4bfdb714ffbb9f326cc91e8474887d4e7511d59008038aec4b"
             }
           ]
@@ -113,7 +130,7 @@
         {
           "tag": "v1.1.0",
           "name": "ConvertAll 1.1.0",
-          "url": "https://github.com/puretechteam/Latheport/releases/tag/v1.1.0",
+          "url": "https://github.com/crisptech/Latheport/releases/tag/v1.1.0",
           "publishedAt": "2026-10-26T07:27:50Z",
           "prerelease": false,
           "draft": false,
@@ -122,13 +139,14 @@
             {
               "name": "ConvertAll-1.1.0-windows.zip",
               "size": 175633924,
-              "url": "https://github.com/puretechteam/Latheport/releases/download/v1.1.0/ConvertAll-1.1.0-windows.zip",
+              "url": "https://github.com/crisptech/Latheport/releases/download/v1.1.0/ConvertAll-1.1.0-windows.zip",
               "digest": "sha256:2ebeb3a8b2f97834368416853465a1c48205943e5417c625593597cd871a1a04"
             }
           ]
         }
       ],
       "tags": [
+        "v1.5.3",
         "v1.5.2",
         "v1.5.1",
         "v1.5.0",
@@ -141,7 +159,7 @@
         {
           "number": 13,
           "title": "Turning a folder into a comic copies every page first; hard-link them when the drive allows",
-          "url": "https://github.com/puretechteam/Latheport/issues/13",
+          "url": "https://github.com/crisptech/Latheport/issues/13",
           "labels": [
             "enhancement",
             "good first issue"
@@ -153,7 +171,7 @@
         {
           "number": 10,
           "title": "Text from pictures (OCR): two-column pages are read straight across both columns",
-          "url": "https://github.com/puretechteam/Latheport/issues/10",
+          "url": "https://github.com/crisptech/Latheport/issues/10",
           "labels": [
             "enhancement",
             "help wanted"
@@ -165,7 +183,7 @@
         {
           "number": 8,
           "title": "Jupyter notebooks: pictures pasted into Markdown cells come out as broken images",
-          "url": "https://github.com/puretechteam/Latheport/issues/8",
+          "url": "https://github.com/crisptech/Latheport/issues/8",
           "labels": [
             "bug",
             "good first issue"
@@ -177,7 +195,7 @@
         {
           "number": 7,
           "title": "Outlook .msg files whose formatted body is only in compressed RTF lose their formatting",
-          "url": "https://github.com/puretechteam/Latheport/issues/7",
+          "url": "https://github.com/crisptech/Latheport/issues/7",
           "labels": [
             "enhancement",
             "help wanted"
@@ -189,7 +207,7 @@
         {
           "number": 6,
           "title": "Email in other character sets: .eml and .mht stop with \"unknown encoding\", and .msg ignores its code page",
-          "url": "https://github.com/puretechteam/Latheport/issues/6",
+          "url": "https://github.com/crisptech/Latheport/issues/6",
           "labels": [
             "bug"
           ],
@@ -200,7 +218,7 @@
         {
           "number": 5,
           "title": "Calendars lose excluded dates, attendee addresses and categories on the way to CSV or JSON and back",
-          "url": "https://github.com/puretechteam/Latheport/issues/5",
+          "url": "https://github.com/crisptech/Latheport/issues/5",
           "labels": [
             "bug",
             "good first issue"
@@ -212,7 +230,7 @@
         {
           "number": 3,
           "title": "Google and Outlook contact CSVs: addresses, phone types and newer Google columns end up in the note",
-          "url": "https://github.com/puretechteam/Latheport/issues/3",
+          "url": "https://github.com/crisptech/Latheport/issues/3",
           "labels": [
             "bug",
             "help wanted"
@@ -224,7 +242,7 @@
         {
           "number": 2,
           "title": "GeoJSON areas gain a duplicate corner on every conversion, and route descriptions are dropped",
-          "url": "https://github.com/puretechteam/Latheport/issues/2",
+          "url": "https://github.com/crisptech/Latheport/issues/2",
           "labels": [
             "bug",
             "good first issue"
@@ -232,28 +250,16 @@
           "comments": 0,
           "createdAt": "2026-11-26T19:45:17Z",
           "assigned": false
-        },
-        {
-          "number": 1,
-          "title": "KML and KMZ lose every time: waypoint times aren't read back and track times aren't written",
-          "url": "https://github.com/puretechteam/Latheport/issues/1",
-          "labels": [
-            "bug",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:13Z",
-          "assigned": false
         }
       ],
-      "contributing": "https://github.com/puretechteam/Latheport/blob/main/CONTRIBUTING.md"
+      "contributing": "https://github.com/crisptech/Latheport/blob/main/CONTRIBUTING.md"
     },
     "framekeep": {
       "description": "Simple, low power, low (but readable) resolution, non-invasive screen recorder for all  the moments you wish you had saved.",
       "url": "https://github.com/crisptech/framekeep",
       "language": "Python",
       "license": "NOASSERTION",
-      "pushedAt": "2026-10-31T18:07:30Z",
+      "pushedAt": "2026-11-29T01:53:22Z",
       "releases": [
         {
           "tag": "v3.1.1",
@@ -431,7 +437,7 @@
       "url": "https://github.com/crisptech/childlock",
       "language": "C#",
       "license": "MIT",
-      "pushedAt": "2026-11-15T09:44:49Z",
+      "pushedAt": "2026-11-29T01:53:19Z",
       "releases": [
         {
           "tag": "v0.3.0",
@@ -534,7 +540,7 @@
       "url": "https://github.com/crisptech/bible-widget",
       "language": "Python",
       "license": "NOASSERTION",
-      "pushedAt": "2026-11-12T06:09:55Z",
+      "pushedAt": "2026-11-29T01:53:16Z",
       "releases": [
         {
           "tag": "v2.1.0",
@@ -618,7 +624,7 @@
       "url": "https://github.com/crisptech/project-faraday",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-10-29T10:52:49Z",
+      "pushedAt": "2026-11-29T01:53:28Z",
       "releases": [
         {
           "tag": "v3.0.0",
@@ -720,7 +726,7 @@
       "url": "https://github.com/crisptech/Locast",
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-11-28T20:39:11Z",
+      "pushedAt": "2026-11-30T00:41:19Z",
       "releases": [],
       "tags": [],
       "issues": [
@@ -765,7 +771,7 @@
     },
     "packport": {
       "description": "Read RAR, 7z, ZIP, CAB, WIM, ISO, UDF, disk images and more, and write RAR, WIM, .Z and CPIO, in pure Python. No 7-Zip, no dependencies.",
-      "url": "https://github.com/puretechteam/packport",
+      "url": "https://github.com/crisptech/packport",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-11-12T08:27:26Z",
@@ -773,7 +779,7 @@
         {
           "tag": "v0.4.0",
           "name": "packport 0.4.0",
-          "url": "https://github.com/puretechteam/packport/releases/tag/v0.4.0",
+          "url": "https://github.com/crisptech/packport/releases/tag/v0.4.0",
           "publishedAt": "2026-11-12T08:35:52Z",
           "prerelease": false,
           "draft": false,
@@ -782,25 +788,25 @@
             {
               "name": "packport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "size": 697863,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:c5d2d11e6777bed27e6d6d348f89c5a49f63480e6089aa17a0cc00c2483150b6"
             },
             {
               "name": "packport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 374772,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:c7acd2b6681ec5f6b1c8191ab22a7e083bf3ecee0621b7587847d5007fd0ae3f"
             },
             {
               "name": "packport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 372319,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:2de90fdf0bd4b42e9b5c74fd13540f82bc2044f47defa56ebc4e0745bbab8b64"
             },
             {
               "name": "packport_native-0.4.0-cp310-abi3-win_amd64.whl",
               "size": 263679,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.4.0/packport_native-0.4.0-cp310-abi3-win_amd64.whl",
               "digest": "sha256:4055411f650ebae616dfa06bcc33e9d8a8f7f5299475444259d5d8a023dc24b0"
             }
           ]
@@ -808,7 +814,7 @@
         {
           "tag": "v0.3.2",
           "name": "packport 0.3.2",
-          "url": "https://github.com/puretechteam/packport/releases/tag/v0.3.2",
+          "url": "https://github.com/crisptech/packport/releases/tag/v0.3.2",
           "publishedAt": "2026-11-07T12:57:16Z",
           "prerelease": false,
           "draft": false,
@@ -817,25 +823,25 @@
             {
               "name": "packport_native-0.3.2-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "size": 678561,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:68a18281c3a10440497106c7a875d12fd9e21ea618aae4dcba9cf0a7d409cc10"
             },
             {
               "name": "packport_native-0.3.2-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 373473,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:3eee41806654d49215c505bc120a61129744ddba6b57dc1293090a1f48efc1ce"
             },
             {
               "name": "packport_native-0.3.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 371731,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:2a8dbac3ef8749b6f93894cd11e34e6ee2c20f348899c0a50e98fa5f611a3817"
             },
             {
               "name": "packport_native-0.3.2-cp310-abi3-win_amd64.whl",
               "size": 263076,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.2/packport_native-0.3.2-cp310-abi3-win_amd64.whl",
               "digest": "sha256:9a49a608afaf979ff84f8cc8c3ee34ab4368235b8442b236d1a756a8eb206a6d"
             }
           ]
@@ -843,7 +849,7 @@
         {
           "tag": "v0.3.1",
           "name": "packport 0.3.1",
-          "url": "https://github.com/puretechteam/packport/releases/tag/v0.3.1",
+          "url": "https://github.com/crisptech/packport/releases/tag/v0.3.1",
           "publishedAt": "2026-11-01T22:44:32Z",
           "prerelease": false,
           "draft": false,
@@ -852,25 +858,25 @@
             {
               "name": "packport_native-0.3.1-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "size": 678504,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:42d7fb97251ee6f025e3796a5d7e37db2bb2b413de401ef5dbfcd2f13154f884"
             },
             {
               "name": "packport_native-0.3.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 373530,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:1a799e6aca54b875eaad6f65bb7c38324953565978d233d1acbb1683325d1eb6"
             },
             {
               "name": "packport_native-0.3.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 371739,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:173fa9e8ba78e6bd8d16c4b3876719c790901583e50a19c7a0549e9c34618c48"
             },
             {
               "name": "packport_native-0.3.1-cp310-abi3-win_amd64.whl",
               "size": 263077,
-              "url": "https://github.com/puretechteam/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/packport/releases/download/v0.3.1/packport_native-0.3.1-cp310-abi3-win_amd64.whl",
               "digest": "sha256:73ec3d42b3f5e77979ee022441f66b94532010c17460354e244722351a105f9b"
             }
           ]
@@ -888,7 +894,7 @@
         {
           "number": 6,
           "title": "Run the test suite against the macOS and ARM Linux packport-native wheels",
-          "url": "https://github.com/puretechteam/packport/issues/6",
+          "url": "https://github.com/crisptech/packport/issues/6",
           "labels": [
             "enhancement",
             "good first issue"
@@ -900,7 +906,7 @@
         {
           "number": 5,
           "title": "Read exFAT partitions in disk images",
-          "url": "https://github.com/puretechteam/packport/issues/5",
+          "url": "https://github.com/crisptech/packport/issues/5",
           "labels": [
             "enhancement",
             "help wanted"
@@ -912,7 +918,7 @@
         {
           "number": 4,
           "title": "Read ZIP's Reduce and PKWARE DCL Implode methods",
-          "url": "https://github.com/puretechteam/packport/issues/4",
+          "url": "https://github.com/crisptech/packport/issues/4",
           "labels": [
             "enhancement",
             "help wanted"
@@ -924,7 +930,7 @@
         {
           "number": 3,
           "title": "Read LZFSE and LZVN compression (ULFO DMGs and macOS-compressed files)",
-          "url": "https://github.com/puretechteam/packport/issues/3",
+          "url": "https://github.com/crisptech/packport/issues/3",
           "labels": [
             "enhancement",
             "help wanted"
@@ -936,7 +942,7 @@
         {
           "number": 2,
           "title": "Read spanned WIM sets (.swm)",
-          "url": "https://github.com/puretechteam/packport/issues/2",
+          "url": "https://github.com/crisptech/packport/issues/2",
           "labels": [
             "enhancement",
             "help wanted"
@@ -948,7 +954,7 @@
         {
           "number": 1,
           "title": "Read LZO-compressed squashfs images",
-          "url": "https://github.com/puretechteam/packport/issues/1",
+          "url": "https://github.com/crisptech/packport/issues/1",
           "labels": [
             "enhancement",
             "good first issue"
@@ -958,11 +964,11 @@
           "assigned": false
         }
       ],
-      "contributing": "https://github.com/puretechteam/packport/blob/main/CONTRIBUTING.md"
+      "contributing": "https://github.com/crisptech/packport/blob/main/CONTRIBUTING.md"
     },
     "bookport": {
       "description": "Read and write ebooks in every common and rare format, in pure Python. No Calibre, no dependencies.",
-      "url": "https://github.com/puretechteam/bookport",
+      "url": "https://github.com/crisptech/bookport",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-11-12T08:27:23Z",
@@ -970,7 +976,7 @@
         {
           "tag": "v0.4.0",
           "name": "bookport 0.4.0",
-          "url": "https://github.com/puretechteam/bookport/releases/tag/v0.4.0",
+          "url": "https://github.com/crisptech/bookport/releases/tag/v0.4.0",
           "publishedAt": "2026-11-12T08:35:42Z",
           "prerelease": false,
           "draft": false,
@@ -979,25 +985,25 @@
             {
               "name": "bookport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "size": 563136,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:84ba12f1c8b6285ef4e5ab32f34117acc2053f83b6d5ae0d1e52ef9c0ff5bd85"
             },
             {
               "name": "bookport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 302918,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:7ebcbdd7facb56820f1aad6ccaf455ab8f097eed1d58220e93478aa0ffc67a57"
             },
             {
               "name": "bookport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 302230,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:8f9a2b6f6cacb5f1f9ff1be740ccb04f5c772bd950756ffe8c1a662640cc5b48"
             },
             {
               "name": "bookport_native-0.4.0-cp310-abi3-win_amd64.whl",
               "size": 193609,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.4.0/bookport_native-0.4.0-cp310-abi3-win_amd64.whl",
               "digest": "sha256:08f21dd477fdddef944054102fa2655d557c5b54c1c04dbf547bbd54a63034a9"
             }
           ]
@@ -1005,7 +1011,7 @@
         {
           "tag": "v0.3.0",
           "name": "bookport 0.3.0",
-          "url": "https://github.com/puretechteam/bookport/releases/tag/v0.3.0",
+          "url": "https://github.com/crisptech/bookport/releases/tag/v0.3.0",
           "publishedAt": "2026-11-07T12:55:59Z",
           "prerelease": false,
           "draft": false,
@@ -1014,25 +1020,25 @@
             {
               "name": "bookport_native-0.3.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "size": 563114,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:9c0c71bfd86b78e02e95a1ea6aba07aeaf296fdd8b787452a7e1bcbf954d87e2"
             },
             {
               "name": "bookport_native-0.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 302931,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:8747943f04bd8bb7f1a863a4a2dca918ebc32b6667ac1c894c0a55be9b363c71"
             },
             {
               "name": "bookport_native-0.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 302224,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:8b2c961a0c99e2d85b13c6a94fcd996a93682e3eca00f4cd1ab270a80b1d28e3"
             },
             {
               "name": "bookport_native-0.3.0-cp310-abi3-win_amd64.whl",
               "size": 193619,
-              "url": "https://github.com/puretechteam/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/bookport/releases/download/v0.3.0/bookport_native-0.3.0-cp310-abi3-win_amd64.whl",
               "digest": "sha256:3fa74ebd9ea0c1fd39a11cdd0daccdfa8a922b152bb6bcf1bd135aab4e15104b"
             }
           ]
@@ -1048,7 +1054,7 @@
         {
           "number": 5,
           "title": "Run the test suite against the macOS and ARM Linux bookport-native wheels",
-          "url": "https://github.com/puretechteam/bookport/issues/5",
+          "url": "https://github.com/crisptech/bookport/issues/5",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1060,7 +1066,7 @@
         {
           "number": 4,
           "title": "Support `literalinclude`'s `:pyobject:` option in reStructuredText",
-          "url": "https://github.com/puretechteam/bookport/issues/4",
+          "url": "https://github.com/crisptech/bookport/issues/4",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1072,7 +1078,7 @@
         {
           "number": 3,
           "title": "Read CCITT Group 3 (one-dimensional and mixed) pictures in PDFs",
-          "url": "https://github.com/puretechteam/bookport/issues/3",
+          "url": "https://github.com/crisptech/bookport/issues/3",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1084,7 +1090,7 @@
         {
           "number": 2,
           "title": "Read JPEG 2000 pictures in PDFs when Pillow is installed",
-          "url": "https://github.com/puretechteam/bookport/issues/2",
+          "url": "https://github.com/crisptech/bookport/issues/2",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1096,7 +1102,7 @@
         {
           "number": 1,
           "title": "Read JBIG2 pictures in PDFs",
-          "url": "https://github.com/puretechteam/bookport/issues/1",
+          "url": "https://github.com/crisptech/bookport/issues/1",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1106,11 +1112,11 @@
           "assigned": false
         }
       ],
-      "contributing": "https://github.com/puretechteam/bookport/blob/main/CONTRIBUTING.md"
+      "contributing": "https://github.com/crisptech/bookport/blob/main/CONTRIBUTING.md"
     },
     "pixport": {
       "description": "Camera RAW, GIMP XCF, OpenEXR, Radiance HDR and JPEG XL in Python with NumPy. No ImageMagick, no LibRaw.",
-      "url": "https://github.com/puretechteam/pixport",
+      "url": "https://github.com/crisptech/pixport",
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-11-27T16:36:58Z",
@@ -1118,7 +1124,7 @@
         {
           "tag": "v0.2.0",
           "name": "pixport 0.2.0",
-          "url": "https://github.com/puretechteam/pixport/releases/tag/v0.2.0",
+          "url": "https://github.com/crisptech/pixport/releases/tag/v0.2.0",
           "publishedAt": "2026-11-12T08:27:03Z",
           "prerelease": false,
           "draft": false,
@@ -1127,25 +1133,25 @@
             {
               "name": "pixport_native-0.2.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
               "size": 5045061,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:d64ce064237ef7db0444caf5bccf48bcba0b0b7ee54a8c7f5f534f193818218b"
             },
             {
               "name": "pixport_native-0.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 2780971,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:52d62f39588215c122c8916124d60070ad18a490bb1d869c34b1bbb3acd1723e"
             },
             {
               "name": "pixport_native-0.2.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 2569999,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:a6f18d37be07ed929ca51bdcb722aff838ab271b50f797a3efeb758bc384f19d"
             },
             {
               "name": "pixport_native-0.2.0-cp310-abi3-win_amd64.whl",
               "size": 2765560,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.2.0/pixport_native-0.2.0-cp310-abi3-win_amd64.whl",
               "digest": "sha256:9aa5cecdf17f6fb322bce368d07b38aa217421f2a63996aac7127672fee7110d"
             }
           ]
@@ -1153,7 +1159,7 @@
         {
           "tag": "v0.1.0",
           "name": "pixport 0.1.0",
-          "url": "https://github.com/puretechteam/pixport/releases/tag/v0.1.0",
+          "url": "https://github.com/crisptech/pixport/releases/tag/v0.1.0",
           "publishedAt": "2026-11-07T13:26:56Z",
           "prerelease": false,
           "draft": false,
@@ -1162,25 +1168,25 @@
             {
               "name": "pixport_native-0.1.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
               "size": 5045691,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl",
               "digest": "sha256:63d9e97966ead704d69f667692f69c9445c2a4f41c5ebac9c420dcaf0a52928e"
             },
             {
               "name": "pixport_native-0.1.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "size": 2781492,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
               "digest": "sha256:e796be18b6c6dc6b1a9a053a54f4069272a7bd493bb770e9732958d6470d022c"
             },
             {
               "name": "pixport_native-0.1.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "size": 2570934,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
               "digest": "sha256:2c112ee01d0a9755de16e0655cb831e340cd614a5fad357f2f53352f1ed5f227"
             },
             {
               "name": "pixport_native-0.1.0-cp310-abi3-win_amd64.whl",
               "size": 2766041,
-              "url": "https://github.com/puretechteam/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-win_amd64.whl",
+              "url": "https://github.com/crisptech/pixport/releases/download/v0.1.0/pixport_native-0.1.0-cp310-abi3-win_amd64.whl",
               "digest": "sha256:934548377a2f0761d430b1422a21229bf62119bb07a751fd4e5ec4450dfdbf86"
             }
           ]
@@ -1194,7 +1200,7 @@
         {
           "number": 6,
           "title": "Run the test suite against the macOS and ARM Linux pixport-native wheels",
-          "url": "https://github.com/puretechteam/pixport/issues/6",
+          "url": "https://github.com/crisptech/pixport/issues/6",
           "labels": [
             "enhancement",
             "good first issue"
@@ -1206,7 +1212,7 @@
         {
           "number": 4,
           "title": "Read Fujifilm's lossy compressed RAF",
-          "url": "https://github.com/puretechteam/pixport/issues/4",
+          "url": "https://github.com/crisptech/pixport/issues/4",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1218,7 +1224,7 @@
         {
           "number": 2,
           "title": "Read JPEG XL compressed and lossy JPEG DNG files",
-          "url": "https://github.com/puretechteam/pixport/issues/2",
+          "url": "https://github.com/crisptech/pixport/issues/2",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1230,7 +1236,7 @@
         {
           "number": 1,
           "title": "Read Nikon's small NEF (sRAW) files",
-          "url": "https://github.com/puretechteam/pixport/issues/1",
+          "url": "https://github.com/crisptech/pixport/issues/1",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1240,11 +1246,11 @@
           "assigned": false
         }
       ],
-      "contributing": "https://github.com/puretechteam/pixport/blob/main/CONTRIBUTING.md"
+      "contributing": "https://github.com/crisptech/pixport/blob/main/CONTRIBUTING.md"
     },
     "meshport": {
       "description": "Read and write FBX, glTF, 3DS, USD, Alembic and OBJ, and read .blend files, in pure Python. No SDK, no 3D app.",
-      "url": "https://github.com/puretechteam/meshport",
+      "url": "https://github.com/crisptech/meshport",
       "language": "Python",
       "license": "NOASSERTION",
       "pushedAt": "2026-11-12T08:27:24Z",
@@ -1260,7 +1266,7 @@
         {
           "number": 2,
           "title": "Blend every FBX animation layer instead of using only the first",
-          "url": "https://github.com/puretechteam/meshport/issues/2",
+          "url": "https://github.com/crisptech/meshport/issues/2",
           "labels": [
             "enhancement"
           ],
@@ -1271,7 +1277,7 @@
         {
           "number": 1,
           "title": "Decode glTF files compressed with EXT_meshopt_compression",
-          "url": "https://github.com/puretechteam/meshport/issues/1",
+          "url": "https://github.com/crisptech/meshport/issues/1",
           "labels": [
             "enhancement",
             "help wanted"
@@ -1281,14 +1287,14 @@
           "assigned": false
         }
       ],
-      "contributing": "https://github.com/puretechteam/meshport/blob/main/CONTRIBUTING.md"
+      "contributing": "https://github.com/crisptech/meshport/blob/main/CONTRIBUTING.md"
     },
     "puretech-tray": {
       "description": "Native Windows tray icon for Python in pure ctypes: menus, dark mode, toast notifications with buttons. Zero dependencies.",
       "url": "https://github.com/crisptech/puretech-tray",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-10-30T11:59:35Z",
+      "pushedAt": "2026-11-29T01:53:33Z",
       "releases": [],
       "tags": [
         "v0.1.0"
@@ -1349,7 +1355,7 @@
       "url": "https://github.com/crisptech/puretech-tray-dotnet",
       "language": "C#",
       "license": "MIT",
-      "pushedAt": "2026-10-31T03:42:21Z",
+      "pushedAt": "2026-11-29T01:53:36Z",
       "releases": [],
       "tags": [
         "v0.1.0"
@@ -1398,7 +1404,7 @@
       "url": "https://github.com/crisptech/puretech-player",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-12T09:53:21Z",
+      "pushedAt": "2026-11-29T01:53:30Z",
       "releases": [],
       "tags": [
         "v0.1.3",
@@ -1448,6 +1454,286 @@
     }
   },
   "pulls": [
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1828,
+      "title": "fix(swift): see more clock reads in the Swift effects list",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1828",
+      "mergedAt": "2026-12-06T17:43:46Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1827,
+      "title": "fix(ts): see console.dir, count, group and trace as printing",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1827",
+      "mergedAt": "2026-12-06T17:36:21Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1826,
+      "title": "fix(app): name the folder when app wire or lift finds no front door",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1826",
+      "mergedAt": "2026-12-06T17:35:55Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1825,
+      "title": "fix(mcp): refuse record count 0 without inputs as invalid_arguments",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1825",
+      "mergedAt": "2026-12-06T17:35:29Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1824,
+      "title": "fix(app): write replay report arguments as a safe code span",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1824",
+      "mergedAt": "2026-12-06T17:35:04Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1823,
+      "title": "fix(php): see strftime, openssl random bytes and Randomizer as clock and random",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1823",
+      "mergedAt": "2026-12-06T17:34:41Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1821,
+      "title": "fix(spec): name a failing stdout by where it differs",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1821",
+      "mergedAt": "2026-12-06T17:34:17Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1820,
+      "title": "fix(obligations): ADRs from waive and attest agree with the item count",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1820",
+      "mergedAt": "2026-12-06T17:33:54Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1819,
+      "title": "fix(shadow): name the java/rustanything support folder in the Java message",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1819",
+      "mergedAt": "2026-12-06T17:33:30Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1818,
+      "title": "fix(spec): check speaks of one case when one is removed or a draft",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1818",
+      "mergedAt": "2026-12-06T17:33:07Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1817,
+      "title": "fix(mcp): enable refusal names the force argument, not --force",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1817",
+      "mergedAt": "2026-12-06T17:32:42Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1816,
+      "title": "fix(obligations): say \"1 file is not read\" with the right verb and count",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1816",
+      "mergedAt": "2026-12-06T17:32:15Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1815,
+      "title": "fix(java): keep Year, YearMonth, MonthDay and Clock.systemDefaultZone readers in Java",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1815",
+      "mergedAt": "2026-12-06T17:31:50Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1814,
+      "title": "fix(record): name the full command and the real state when inputs are refused",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1814",
+      "mergedAt": "2026-12-06T17:31:26Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1813,
+      "title": "fix(php): see vprintf and fwrite(STDOUT) as printing",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1813",
+      "mergedAt": "2026-12-06T17:30:50Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1812,
+      "title": "fix(gate): say \"a known difference\" for one accepted case",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1812",
+      "mergedAt": "2026-12-06T17:30:25Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1811,
+      "title": "fix(go): say one known difference in the singular and name the crate",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1811",
+      "mergedAt": "2026-12-06T17:30:00Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1810,
+      "title": "fix(go): slower-port advice names the caller and keeps the workload",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1810",
+      "mergedAt": "2026-12-06T17:29:34Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1809,
+      "title": "fix(profile): name the bridge crate folder in the bench advice",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1809",
+      "mergedAt": "2026-12-06T17:29:09Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 1808,
+      "title": "fix(diff): say a known difference for one accepted case",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/1808",
+      "mergedAt": "2026-12-06T17:28:45Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 255,
+      "title": "feat(2048): count coverage off the cases and fill GAME.md's Coverage",
+      "url": "https://github.com/erkamyaman/rea-games/pull/255",
+      "mergedAt": "2026-12-02T06:24:20Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 254,
+      "title": "feat(cruel-mines): play the board with a keyboard",
+      "url": "https://github.com/erkamyaman/rea-games/pull/254",
+      "mergedAt": "2026-12-02T06:18:05Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 253,
+      "title": "docs: name Rocks and the 2048 Unity port in the README and STATUS lists",
+      "url": "https://github.com/erkamyaman/rea-games/pull/253",
+      "mergedAt": "2026-12-02T05:56:50Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 252,
+      "title": "fix(rocks): leave Alt shortcuts to the browser on the play page",
+      "url": "https://github.com/erkamyaman/rea-games/pull/252",
+      "mergedAt": "2026-12-02T05:13:55Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 251,
+      "title": "fix(rocks): read stdin as bytes and keep the load error when close fails",
+      "url": "https://github.com/erkamyaman/rea-games/pull/251",
+      "mergedAt": "2026-12-02T04:39:51Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 226,
+      "title": "feat: add rocks, a space rocks game (HTML5-Asteroids, MIT)",
+      "url": "https://github.com/erkamyaman/rea-games/pull/226",
+      "mergedAt": "2026-12-01T22:50:57Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 225,
+      "title": "feat: add cruel-mines, the no-luck mine game (pwmarcz/kaboom, MIT)",
+      "url": "https://github.com/erkamyaman/rea-games/pull/225",
+      "mergedAt": "2026-11-30T08:32:00Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 224,
+      "title": "feat: add snake, a grid game (JavaScript-Snake, MIT)",
+      "url": "https://github.com/erkamyaman/rea-games/pull/224",
+      "mergedAt": "2026-11-30T07:29:58Z"
+    },
+    {
+      "repo": "flatpak/xdg-desktop-portal",
+      "number": 2232,
+      "title": "usb: add a device that becomes suitable in a change event",
+      "url": "https://github.com/flatpak/xdg-desktop-portal/pull/2232",
+      "mergedAt": "2026-12-01T12:11:39Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 216,
+      "title": "feat(2048): Unity (C#) port with a dotnet runner",
+      "url": "https://github.com/erkamyaman/rea-games/pull/216",
+      "mergedAt": "2026-11-29T08:52:43Z"
+    },
+    {
+      "repo": "mozilla/sccache",
+      "number": 3078,
+      "title": "sccache-dist: accept a --secret-key value that starts with a hyphen",
+      "url": "https://github.com/mozilla/sccache/pull/3078",
+      "mergedAt": "2026-11-29T09:16:22Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 370,
+      "title": "fix(sparkle-icon): catch Material Design Icons' creation icon",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/370",
+      "mergedAt": "2026-11-29T08:16:54Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 369,
+      "title": "fix(focus-removed): leave a decimal outline width like 0.125rem alone",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/369",
+      "mergedAt": "2026-11-29T08:16:39Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 368,
+      "title": "fix(slop-gradient): point the fix at the Brand section of .unslop-anything/chart.md",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/368",
+      "mergedAt": "2026-11-29T08:16:25Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 367,
+      "title": "fix(clickable-div): catch click handlers on i and svg icon elements",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/367",
+      "mergedAt": "2026-11-29T08:16:11Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 366,
+      "title": "fix(nested-cards): catch Flutter's Card.filled and Card.outlined",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/366",
+      "mergedAt": "2026-11-29T08:15:58Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 214,
+      "title": "fix(paddles): leave Ctrl and Cmd shortcuts to the browser",
+      "url": "https://github.com/erkamyaman/rea-games/pull/214",
+      "mergedAt": "2026-11-29T08:19:38Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 213,
+      "title": "fix(2048): leave Ctrl, Cmd and Alt shortcuts to the browser",
+      "url": "https://github.com/erkamyaman/rea-games/pull/213",
+      "mergedAt": "2026-11-29T08:19:24Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 212,
+      "title": "test(verify): cover the trace-differs and random-number-count messages",
+      "url": "https://github.com/erkamyaman/rea-games/pull/212",
+      "mergedAt": "2026-11-29T08:51:41Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 211,
+      "title": "fix(verify): read a port's pretty-printed JSON result",
+      "url": "https://github.com/erkamyaman/rea-games/pull/211",
+      "mergedAt": "2026-11-29T08:19:07Z"
+    },
     {
       "repo": "erkamyaman/rust-anything",
       "number": 799,

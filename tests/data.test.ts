@@ -125,7 +125,7 @@ test('upstreamPulls keeps merged pull requests to other owners only', () => {
 test('upstreamPulls leaves out pull requests into the org as well as the personal account', () => {
   const pulls = [
     { repo: 'crisptech/childlock', number: 1, title: 'own app, moved', url: 'u1', mergedAt: '2026-11-28T00:00:00Z' },
-    { repo: 'puretechteam/Latheport', number: 2, title: 'own app', url: 'u2', mergedAt: '2026-11-28T00:00:00Z' },
+    { repo: `${PERSONAL}/Latheport`, number: 2, title: 'own app', url: 'u2', mergedAt: '2026-11-28T00:00:00Z' },
     { repo: 'mozilla/sccache', number: 3, title: 'upstream', url: 'u3', mergedAt: '2026-11-27T00:00:00Z' },
   ];
   assert.deepEqual(upstreamPulls(pulls, OWNERS).map((p) => p.number), [3]);
@@ -134,7 +134,7 @@ test('upstreamPulls leaves out pull requests into the org as well as the persona
 test('links follow each repository to its owner', () => {
   assert.deepEqual(OWNERS, [ORG, PERSONAL]);
   assert.equal(repoUrl('childlock'), 'https://github.com/crisptech/childlock');
-  assert.equal(repoUrl('Latheport'), `https://github.com/${PERSONAL}/Latheport`);
+  assert.equal(repoUrl('Latheport'), `https://github.com/${ORG}/Latheport`);
   for (const repo of ON_PERSONAL) assert.ok(ROSTER_REPOS.includes(repo), `${repo} is not on the roster`);
   for (const repo of ROSTER_REPOS) assert.ok([ORG, PERSONAL].includes(ownerOf(repo)));
 });
@@ -527,4 +527,31 @@ test('open issues put starter issues first, then the newest, across repositories
   assert.deepEqual(openIssues(snap, ['b']).map((i) => i.number), [4, 3]);
   assert.equal(isStarter(issue(5, '', ['bug'])), false);
   assert.equal(isStarter(issue(6, '', ['bug', 'good first issue'])), true);
+});
+
+import { nextPieces, nextRow } from '../src/data/next.ts';
+
+test('Latheport 2.0 row: some parts done, some left, done ones first, every icon drawable', () => {
+  const done = nextPieces.filter((p) => p.done).length;
+  assert.ok(done > 0 && done < nextPieces.length);
+  const row = nextRow();
+  assert.equal(row.length, nextPieces.length);
+  assert.deepEqual(row.map((p) => p.done), [...Array(done).fill(true), ...Array(nextPieces.length - done).fill(false)]);
+  for (const p of nextPieces) {
+    assert.match(p.icon, /^<(path|rect|circle)\b[^]*\/>$/, p.name);
+    assert.doesNotMatch(p.icon, /<script|on\w+=|href=/i, p.name);
+  }
+});
+
+test('Latheport 2.0 row never hints at what the roadmap keeps private', () => {
+  const words = nextPieces.map((p) => p.name).join(' ').toLowerCase();
+  for (const banned of ['mac', 'linux', 'chromecast', 'castport', 'vlc', 'adobe', 'windirstat']) {
+    assert.ok(!words.includes(banned), banned);
+  }
+});
+
+test('the roster follows the renamed account and the move to the org', () => {
+  assert.equal(PERSONAL, 'luciertanner');
+  assert.deepEqual(ON_PERSONAL, []);
+  assert.equal(repoUrl('Latheport'), 'https://github.com/crisptech/Latheport');
 });

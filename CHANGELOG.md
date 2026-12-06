@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0 (2026-12-06)
+
+- Fixed: the daily refresh stopped after the personal GitHub account was renamed to luciertanner (GitHub refused the
+  old name, so 2026-12-06's deploy failed). The upstream counts follow the new name, and Latheport and the four
+  libraries link to github.com/crisptech, where they moved.
+- Removed: the "Numbers, with their conditions" section on the home page. Each product's page still has its measured
+  figures; the About page's "Measured figures" link now goes to the software list.
+- New: a row of icons for Latheport 2.0 at the top of "Lately", one per part, filled in when that part is done and
+  grayed out while it is left. No words and no dates.
+
 ## 0.6.3 (2026-11-28)
 
 - Changed: the upstream section on the home page and the Upstream page now say whose work it is: fixes the person

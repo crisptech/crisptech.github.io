@@ -4,14 +4,14 @@ import Mark from '../components/Mark.astro';
 import Section from '../components/Section.astro';
 import ProductRows from '../components/ProductRows.astro';
 import GamesTeaser from '../components/GamesTeaser.astro';
-import Measure from '../components/Measure.astro';
+import NextUp from '../components/NextUp.astro';
 import XPosts from '../components/XPosts.astro';
 import AppScan from '../components/AppScan.astro';
 import snapshotJson from '../data/snapshot.json';
 import xPosts from '../data/x-posts.json';
 import { X_HANDLE } from '../data/x.mjs';
 import { external } from '../data/nav.ts';
-import { productHref, products, measures } from '../data/products.ts';
+import { productHref, products } from '../data/products.ts';
 import { OWNERS, PERSONAL, SOFTWARE_REPOS } from '../data/roster.mjs';
 import type { Snapshot } from '../lib/data.ts';
 import {
@@ -101,13 +101,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
     <GamesTeaser />
   </Section>
 
-  <Section num="03" title="Numbers, with their conditions" id="numbers">
-    <div class="measures">
-      {measures.map((m) => <Measure {...m} />)}
-    </div>
-  </Section>
-
-  <Section num="04" title="Merged upstream" id="upstream">
+  <Section num="03" title="Merged upstream" id="upstream">
     <p class="up-lede">
       The person behind Crisp Tech also sends fixes to other people's projects: <b>{pulls.length}</b> pull requests
       merged into <b>{projects.length}</b> of them{
@@ -121,7 +115,8 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
     </p>
   </Section>
 
-  <Section num="05" title="Lately" id="updates">
+  <Section num="04" title="Lately" id="updates">
+    <NextUp />
     <div class="lately">
       <div>
         <h3 class="mono lately-head">Releases</h3>

@@ -6,13 +6,14 @@ export const ORG = 'crisptech';
 
 // The personal account. Its merged pull requests to other people's projects fill the Upstream page.
 // Change this line if the account is renamed.
-export const PERSONAL = 'puretechteam';
+export const PERSONAL = 'luciertanner';
 
 // The snapshot looks for each repository under these owners in turn, so a move needs no change there.
 export const OWNERS = [ORG, PERSONAL];
 
 // Repositories still on the personal account. Take a name off when its repository moves to the org.
-export const ON_PERSONAL = ['Latheport', 'packport', 'bookport', 'pixport', 'meshport'];
+// All of them moved to the org by 2026-12-06.
+export const ON_PERSONAL = [];
 
 export const ownerOf = (repo) => (ON_PERSONAL.includes(repo) ? PERSONAL : ORG);
 export const repoUrl = (repo) => `https://github.com/${ownerOf(repo)}/${repo}`;

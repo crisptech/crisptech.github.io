@@ -1,0 +1,59 @@
+---
+import { NEXT_VERSION, nextPieces, nextRow } from '../data/next.ts';
+
+const row = nextRow();
+const done = nextPieces.filter((p) => p.done).length;
+const label = `Latheport ${NEXT_VERSION}: ${done} of ${nextPieces.length} parts done`;
+---
+
+<div class="next">
+  <h3 class="mono next-head">Latheport {NEXT_VERSION}</h3>
+  <div class="next-row" role="img" aria-label={label}>
+    {
+      row.map((p) => (
+        <span class:list={['next-piece', p.done && 'is-done']}>
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={p.icon} />
+        </span>
+      ))
+    }
+  </div>
+  <p class="mono muted next-note">
+    {done} of {nextPieces.length} done. <a class="link" href="https://latheport.crisptech.dev/#next">Latheport's own site</a>
+  </p>
+</div>
+
+<style>
+  .next {
+    margin-bottom: 2.75rem;
+  }
+  .next-head {
+    color: var(--mist);
+    font-weight: 400;
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--line-strong);
+  }
+  .next-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .next-piece {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--line-strong);
+    color: var(--faint);
+    clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
+  }
+  .next-piece.is-done {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--on-green);
+  }
+  .next-note {
+    margin-top: 0.9rem;
+  }
+</style>
