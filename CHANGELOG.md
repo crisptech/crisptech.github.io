@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.3 (2026-12-07)
+
+- Changed: Latheport 2.0 icons, 6 of 11 parts done (the Markdown piece is finished).
+
 ## 0.7.2 (2026-12-06)
 
 - Changed: Latheport 2.0 icons, 5 of 11 parts done (the camera piece is finished).

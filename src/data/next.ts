@@ -21,7 +21,7 @@ export const nextPieces: NextPiece[] = [
   { name: 'capture', done: true, icon: '<circle cx="12" cy="10" r="6"/><circle cx="12" cy="10" r="2"/><path d="M8 20h8M12 16v4"/>' },
   { name: 'office documents', done: false, icon: '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h6M9.5 15h6M9.5 18h4"/>' },
   { name: 'disk space', done: false, icon: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12h8.5"/>' },
-  { name: 'markdown', done: false, icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 8l-1 8M15.5 8l-1 8M7 10.5h10M6.5 13.5h10"/>' },
+  { name: 'markdown', done: true, icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9.5 8l-1 8M15.5 8l-1 8M7 10.5h10M6.5 13.5h10"/>' },
   { name: 'sound editor', done: false, icon: '<path d="M4 11v2M7 8v8M10 5v14M13 9v6M16 6.5v11M19 10v4"/>' },
   { name: 'video editor', done: false, icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/>' },
   { name: 'photo editor', done: false, icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.8"/><path d="m4 18 5.5-5.5 4 4 2.5-2.5L21 19"/>' },
