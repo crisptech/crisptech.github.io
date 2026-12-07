@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import { ledger } from '../data/products.ts';
-import { external } from '../data/nav.ts';
+import { developers, external } from '../data/nav.ts';
 import { ORG } from '../data/roster.mjs';
 
 const GH = `https://github.com/${ORG}`;
@@ -79,7 +79,7 @@ const contact: Record<string, string> = {
   <Section num="02" title="Where to find us" id="contact">
     <ul class="plain-list contact">
       {
-        external.map((e) => (
+        external.filter((e) => e.label !== 'Sponsor').map((e) => (
           <li>
             <a class="display" href={e.href}>
               {e.label}
@@ -91,7 +91,21 @@ const contact: Record<string, string> = {
     </ul>
   </Section>
 
-  <Section num="03" title="This site" id="site">
+  <Section num="03" title="Sponsor" id="sponsor">
+    <p class="sponsor-lead">Sponsor our developers on GitHub Sponsors. Every app stays free either way; sponsoring keeps the work going.</p>
+    <ul class="plain-list contact people">
+      {
+        developers.map((d) => (
+          <li>
+            <a class="display" href={d.href} aria-label={`Sponsor @${d.login} on GitHub`}>@{d.login}</a>
+            <span class="muted">{d.about}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </Section>
+
+  <Section num="04" title="This site" id="site">
     <div class="site-note">
       <p>
         This site follows the same rules as the software. It is plain static pages with no cookies, no trackers and no
@@ -154,6 +168,14 @@ const contact: Record<string, string> = {
     text-decoration: underline;
     text-decoration-thickness: 2px;
   }
+  /* A handle is wider than a channel name. */
+  .contact.people li {
+    grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  }
+  .sponsor-lead {
+    max-width: 44rem;
+    margin-bottom: 0.5rem;
+  }
   .site-note {
     max-width: 44rem;
     color: var(--mist);
@@ -162,7 +184,8 @@ const contact: Record<string, string> = {
     margin-top: 1rem;
   }
   @media (max-width: 520px) {
-    .contact li {
+    .contact li,
+    .contact.people li {
       grid-template-columns: minmax(0, 1fr);
     }
   }

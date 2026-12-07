@@ -1,6 +1,6 @@
 // Navigation lists only pages that exist. Add a line here when a page ships.
 
-import { ORG } from './roster.mjs';
+import { ORG, PERSONAL } from './roster.mjs';
 
 export const nav = [
   { label: 'Software', href: '/software/' },
@@ -15,4 +15,15 @@ export const external = [
   { label: 'GitHub', href: `https://github.com/${ORG}` },
   { label: 'Discord', href: 'https://discord.gg/dRMRGCG9Fk' },
   { label: 'X', href: 'https://x.com/crisptechdev' },
+  { label: 'Sponsor', href: '/about/#sponsor' },
+];
+
+// "Sponsor our developers" on the About page. Each person's own Sponsors page; Crisp Tech's page goes above this list
+// once GitHub approves it, and the two stay separate (user, 2026-12-07).
+export const developers = [
+  {
+    login: PERSONAL,
+    href: `https://github.com/sponsors/${PERSONAL}`,
+    about: 'The one person behind Crisp Tech: every app, every library and this site.',
+  },
 ];

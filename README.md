@@ -17,7 +17,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 | `/upstream/` | Pull requests from the personal account that were merged into projects Crisp Tech does not own, credited to the person behind Crisp Tech: totals, one row per project that opens to its pull requests, and the 5 newest |
 | `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked, and how to send a change |
 | `/updates/` | Every release, newest first, with an RSS feed at `/updates.xml` |
-| `/about/` | How Crisp Tech builds, where to find it, and how this site works |
+| `/about/` | How Crisp Tech builds, where to find it, who to sponsor (`developers` in `src/data/nav.ts`; Crisp Tech's own Sponsors page goes there once GitHub approves it), and how this site works |
 | `/sitemap.xml`, `/robots.txt` | For search engines |
 
 ## Requirements

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0 (2026-12-07)
+
+- Added: a Sponsor link in the menu and footer, to a new Sponsor section on About: "Sponsor our developers", with
+  the GitHub Sponsors page of the person who builds every app. Every app stays free either way.
+- Fixed: between 861 and about 914 px wide the menu ran past the right edge (X was cut off). Below 1100 px the menu
+  now closes up, so it fits down to 921 px with Sponsor in it; the Index menu takes over below that.
+
 ## 0.7.4 (2026-12-07)
 
 - Added: Crisp Jailbreak, our Counter-Strike: Source jailbreak server, under Games on the home page: one strip that
