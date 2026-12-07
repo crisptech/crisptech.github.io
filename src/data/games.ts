@@ -29,3 +29,11 @@ export const game = {
     ['Release', null],
   ] as [string, string | null][],
 };
+
+/** The game server we run. Words match its own site (jailbreak.crisptech.dev). */
+export const server = {
+  name: 'Crisp Jailbreak',
+  about: 'Our Counter-Strike: Source jailbreak server. Wardens with lasers, a last-guard rule, reports with evidence.',
+  host: 'jailbreak.crisptech.dev',
+  href: 'https://jailbreak.crisptech.dev/',
+};

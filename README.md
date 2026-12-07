@@ -10,7 +10,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 
 | Route | What it is |
 |---|---|
-| `/` | Home: "What's in this app?", the software list, a games teaser, merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, from `src/data/next.ts`), then the newest releases beside the newest posts on X. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
+| `/` | Home: "What's in this app?", the software list, a games teaser with a strip for the Crisp Jailbreak server (live online count), merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, from `src/data/next.ts`), then the newest releases beside the newest posts on X. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
 | `/software/` | Every current program with its version, download size and release date |
 | `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
 | `/libraries/` | The open-source libraries, with install lines |
@@ -73,6 +73,11 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   price, release), word for word; a fact that has not been announced is `null` and shows as "??".
   `gamesVideo` is the video. While it is empty the Games section shows the "??" block. A video plays only
   when pressed (`preload="none"`), so the page carries just its poster image until then.
+  `server` is the game server we run (Crisp Jailbreak): one strip under the teaser links to its own site and shows
+  "Online now · N of 32 playing" or "Offline right now" from `/jailbreak-data/stats.json` (same host, written by the
+  server's job every 5 minutes; `src/lib/jailbreak.ts`). Over 30 minutes old it only says "Last update N hours ago",
+  as the server's own site does; missing, nothing shows. A screen reader hears the name as the link.
+  The raw game address never goes on this site (a test checks).
 
 Set `GITHUB_TOKEN` when running `npm run snapshot` if you hit the anonymous rate limit. It is optional.
 

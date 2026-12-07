@@ -550,6 +550,43 @@ test('Latheport 2.0 row never hints at what the roadmap keeps private', () => {
   }
 });
 
+import { server } from '../src/data/games.ts';
+
+test('the game server line points at its own site, never at the raw game address', () => {
+  const url = new URL(server.href);
+  assert.equal(url.protocol, 'https:');
+  assert.equal(url.host, server.host);
+  assert.ok(server.host.endsWith('.crisptech.dev'));
+  const words = Object.values(server).join(' ');
+  assert.doesNotMatch(words, /ply\.gg|playit|\d+\.\d+\.\d+\.\d+|steam:/i);
+});
+
+import { STALE_MS, serverStatus } from '../src/lib/jailbreak.ts';
+
+test('game server status: live numbers when fresh, last update when old, nothing when missing or malformed', () => {
+  const now = Date.parse('2026-12-07T21:15:00Z');
+  const file = (server: unknown, updated = '2026-12-07T21:10:18Z') => ({ updated, server });
+  assert.deepEqual(serverStatus(file({ online: true, players: 3, max_players: 32 }), now), {
+    online: true,
+    text: 'Online now · 3 of 32 playing',
+  });
+  assert.equal(serverStatus(file({ online: true, players: 0, max_players: 32 }), now)?.text, 'Online now · 0 of 32 playing');
+  assert.deepEqual(serverStatus(file({ online: false, players: 0, max_players: 32 }), now), { online: false, text: 'Offline right now' });
+  assert.equal(serverStatus(file({ online: true }), now)?.text, 'Online now');
+  assert.equal(serverStatus(file({ online: true, players: -1, max_players: 32 }), now)?.text, 'Online now');
+  // An old file never says online or offline, only when it last came in (the writer may be what stopped).
+  const ago = (ms: number) => new Date(now - ms).toISOString();
+  const on = { online: true, players: 3, max_players: 32 };
+  assert.deepEqual(serverStatus(file(on, ago(STALE_MS + 60000)), now), { online: false, text: 'Last update 31 minutes ago' });
+  assert.equal(serverStatus(file(on, ago(3 * 3600000 + 5)), now)?.text, 'Last update 3 hours ago');
+  assert.equal(serverStatus(file(on, ago(60 * 60000)), now)?.text, 'Last update 1 hour ago');
+  assert.equal(serverStatus(file(on, ago(3 * 86400000)), now)?.text, 'Last update 3 days ago');
+  assert.equal(serverStatus(file(on, ago(-10 * 60000)), now), null);
+  assert.equal(serverStatus(file(on, 'soon'), now), null);
+  assert.equal(serverStatus(file({ players: 3 }), now), null);
+  for (const bad of [null, undefined, 'x', 42, [], {}]) assert.equal(serverStatus(bad, now), null);
+});
+
 test('the roster follows the renamed account and the move to the org', () => {
   assert.equal(PERSONAL, 'luciertanner');
   assert.deepEqual(ON_PERSONAL, []);

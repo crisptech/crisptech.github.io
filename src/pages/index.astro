@@ -4,6 +4,7 @@ import Mark from '../components/Mark.astro';
 import Section from '../components/Section.astro';
 import ProductRows from '../components/ProductRows.astro';
 import GamesTeaser from '../components/GamesTeaser.astro';
+import AlsoRunning from '../components/AlsoRunning.astro';
 import NextUp from '../components/NextUp.astro';
 import XPosts from '../components/XPosts.astro';
 import AppScan from '../components/AppScan.astro';
@@ -99,6 +100,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
 
   <Section num="02" title="Games" id="games">
     <GamesTeaser />
+    <AlsoRunning />
   </Section>
 
   <Section num="03" title="Merged upstream" id="upstream">

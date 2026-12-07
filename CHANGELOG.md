@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.4 (2026-12-07)
+
+- Added: Crisp Jailbreak, our Counter-Strike: Source jailbreak server, under Games on the home page: one strip that
+  links to jailbreak.crisptech.dev and says whether the server is online and how many are playing (read from the
+  server's own stats every visit; stats over 30 minutes old only say when they last came in, missing ones show nothing).
+- Fixed: keyboard focus was invisible on the cut-corner buttons (Follow on X, Source, Source on GitHub, Go home, the
+  phone Index menu); they now show a thick blue border.
+
 ## 0.7.3 (2026-12-07)
 
 - Changed: Latheport 2.0 icons, 6 of 11 parts done (the Markdown piece is finished).

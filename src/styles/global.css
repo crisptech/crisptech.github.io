@@ -259,6 +259,15 @@ img {
 .btn-quiet:hover {
   background: var(--mist);
 }
+/* The cut clips an outline, and the inner fill covers one drawn inside, so keyboard focus thickens the cut
+   border in the focus colour instead. */
+.cut-outline:focus-visible {
+  outline: none;
+  background: var(--blue);
+}
+.cut-outline:focus-visible::before {
+  inset: 3px;
+}
 /* Links alone on their own line get a target at least 24 px tall (WCAG 2.5.8); the margin keeps the layout. */
 .list-note .link,
 .up-note .link {

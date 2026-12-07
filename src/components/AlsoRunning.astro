@@ -1,0 +1,111 @@
+---
+// The game server we run, under the game teaser: one strip, the whole of it a link to the server's own site,
+// which has the address, who is on and the rules. Quieter than the teaser above it on purpose.
+// A live status line comes from the server's stats file (src/lib/jailbreak.ts). A screen reader hears the name as the
+// link, then the status and the description.
+import { server } from '../data/games.ts';
+---
+
+<a class="jb cut-outline" href={server.href} data-jb aria-labelledby="jb-name" aria-describedby="jb-status jb-about">
+  <span class="jb-body">
+    <span class="jb-top mono">
+      <span>Game server</span>
+      <span class="jb-status" id="jb-status" data-jb-status hidden></span>
+    </span>
+    <span class="jb-name display" id="jb-name">{server.name}</span>
+    <span class="jb-about" id="jb-about">{server.about}</span>
+  </span>
+  <span class="jb-go mono">{server.host} <span aria-hidden="true">&rarr;</span></span>
+</a>
+
+<script>
+  import { STATS_PATH, serverStatus } from '../lib/jailbreak.ts';
+
+  const box = document.querySelector<HTMLElement>('[data-jb-status]');
+  if (box) {
+    fetch(STATS_PATH, { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const status = serverStatus(data);
+        if (!status) return;
+        box.textContent = status.text;
+        box.classList.toggle('is-on', status.online);
+        box.hidden = false;
+      })
+      .catch(() => {});
+  }
+</script>
+
+<style>
+  .jb {
+    --cut: 14px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem 2rem;
+    margin-top: clamp(1.75rem, 3vw, 2.5rem);
+    padding: 1.1rem 1.25rem 1.2rem;
+    color: var(--paper);
+    text-decoration: none;
+  }
+  .jb:hover {
+    background: var(--mist);
+  }
+  .jb:hover .jb-go {
+    text-decoration: underline;
+  }
+  .jb-body {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .jb-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    color: var(--mist);
+  }
+  .jb-status::before {
+    content: '';
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.45rem;
+    background: var(--faint);
+  }
+  .jb-status.is-on {
+    color: var(--paper);
+  }
+  .jb-status.is-on::before {
+    background: var(--green);
+  }
+  .jb-name {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.05;
+  }
+  .jb-about {
+    color: var(--mist);
+  }
+  .jb-go {
+    color: var(--blue);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  @media (max-width: 560px) {
+    .jb {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    /* The status gets its own line, kept even before it arrives, so the strip does not grow when it does. */
+    .jb-top {
+      flex-direction: column;
+    }
+    .jb-status[hidden] {
+      display: block;
+      visibility: hidden;
+    }
+    .jb-status[hidden]::before {
+      content: '0';
+      width: auto;
+      background: none;
+    }
+  }
+</style>
