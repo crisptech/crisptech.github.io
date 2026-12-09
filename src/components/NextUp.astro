@@ -3,7 +3,9 @@ import { NEXT_VERSION, nextPieces, nextRow } from '../data/next.ts';
 
 const row = nextRow();
 const done = nextPieces.filter((p) => p.done).length;
-const label = `Latheport ${NEXT_VERSION}: ${done} of ${nextPieces.length} parts done`;
+const building = nextPieces.filter((p) => !p.done && p.building).length;
+const tally = `${done} of ${nextPieces.length} done${building ? `, ${building} being built` : ''}`;
+const label = `Latheport ${NEXT_VERSION}: ${tally}`;
 ---
 
 <div class="next">
@@ -11,7 +13,7 @@ const label = `Latheport ${NEXT_VERSION}: ${done} of ${nextPieces.length} parts 
   <div class="next-row" role="img" aria-label={label}>
     {
       row.map((p) => (
-        <span class:list={['next-piece', p.done && 'is-done']}>
+        <span class:list={['next-piece', p.done && 'is-done', !p.done && p.building && 'is-building']}>
           <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7"
             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={p.icon} />
         </span>
@@ -19,7 +21,7 @@ const label = `Latheport ${NEXT_VERSION}: ${done} of ${nextPieces.length} parts 
     }
   </div>
   <p class="mono muted next-note">
-    {done} of {nextPieces.length} done. <a class="link" href="https://latheport.crisptech.dev/#next">Latheport's own site</a>
+    <span aria-hidden="true">{tally}.</span> <a class="link" href="https://latheport.crisptech.dev/#next">Latheport's own site</a>
   </p>
 </div>
 
@@ -52,6 +54,10 @@ const label = `Latheport ${NEXT_VERSION}: ${done} of ${nextPieces.length} parts 
     background: var(--green);
     border-color: var(--green);
     color: var(--on-green);
+  }
+  .next-piece.is-building {
+    border: 1px dashed var(--green);
+    color: var(--green);
   }
   .next-note {
     margin-top: 0.9rem;

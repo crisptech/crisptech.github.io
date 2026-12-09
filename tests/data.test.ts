@@ -531,12 +531,19 @@ test('open issues put starter issues first, then the newest, across repositories
 
 import { nextPieces, nextRow } from '../src/data/next.ts';
 
-test('Latheport 2.0 row: some parts done, some left, done ones first, every icon drawable', () => {
+test('Latheport 2.0 row: some parts done, some left, done ones first, then being built, every icon drawable', () => {
   const done = nextPieces.filter((p) => p.done).length;
-  assert.ok(done > 0 && done < nextPieces.length);
+  const building = nextPieces.filter((p) => !p.done && p.building).length;
+  assert.ok(done > 0 && done + building < nextPieces.length);
+  assert.ok(!nextPieces.some((p) => p.done && p.building), 'a done piece is not also being built');
   const row = nextRow();
   assert.equal(row.length, nextPieces.length);
-  assert.deepEqual(row.map((p) => p.done), [...Array(done).fill(true), ...Array(nextPieces.length - done).fill(false)]);
+  const state = (p: { done: boolean; building?: boolean }) => (p.done ? 'done' : p.building ? 'building' : 'left');
+  assert.deepEqual(row.map(state), [
+    ...Array(done).fill('done'),
+    ...Array(building).fill('building'),
+    ...Array(nextPieces.length - done - building).fill('left'),
+  ]);
   for (const p of nextPieces) {
     assert.match(p.icon, /^<(path|rect|circle)\b[^]*\/>$/, p.name);
     assert.doesNotMatch(p.icon, /<script|on\w+=|href=/i, p.name);

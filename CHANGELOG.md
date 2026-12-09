@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.1 (2026-12-09)
+
+- Changed: Latheport 2.0 icons, 6 of 11 parts done and 1 being built: the Documents icon now has a dashed green
+  outline, and the line under the row says "6 of 11 done, 1 being built."
+- Fixed: screen readers heard the Latheport 2.0 count twice (from the row and again from the line under it); now
+  once.
+
 ## 0.8.0 (2026-12-07)
 
 - Added: a Sponsor link in the menu and footer, to a new Sponsor section on About: "Sponsor our developers", with
