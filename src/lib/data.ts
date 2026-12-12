@@ -57,10 +57,41 @@ export interface Pull {
   mergedAt: string | null;
 }
 
+/** A pull request someone outside Crisp Tech sent to one of our repositories, merged. */
+export interface CommunityPull {
+  repo: string;
+  number: number;
+  author: string;
+  url: string;
+  mergedAt: string | null;
+}
+
 export interface Snapshot {
   fetchedAt: string;
   repos: Record<string, RepoSnapshot>;
   pulls: Pull[];
+  /** Missing in snapshots written before 0.9.0. */
+  community?: CommunityPull[];
+}
+
+/** Merged community pull requests counted per person: most first, then by name. */
+export function communityCredits(pulls: CommunityPull[]): { total: number; people: { author: string; count: number }[] } {
+  const counts = new Map<string, number>();
+  for (const p of pulls) if (p.mergedAt) counts.set(p.author, (counts.get(p.author) ?? 0) + 1);
+  const people = [...counts]
+    .map(([author, count]) => ({ author, count }))
+    .sort((a, b) => b.count - a.count || a.author.localeCompare(b.author, 'en', { sensitivity: 'base' }));
+  return { total: people.reduce((n, p) => n + p.count, 0), people };
+}
+
+/**
+ * GitHub search for one person's merged pull requests, limited to the repositories their count covers,
+ * so the page and the link show the same number.
+ */
+export function creditsSearchUrl(pulls: CommunityPull[], author: string, ownerOf: (repo: string) => string): string {
+  const repos = [...new Set(pulls.filter((p) => p.mergedAt && p.author === author).map((p) => p.repo))];
+  const scope = repos.map((r) => `repo:${ownerOf(r)}/${r}`).join(' ');
+  return `https://github.com/search?q=${encodeURIComponent(`is:pr is:merged author:${author} ${scope}`.trim())}&type=pullrequests`;
 }
 
 /** Decimal units, the way download pages and the READMEs state sizes. */

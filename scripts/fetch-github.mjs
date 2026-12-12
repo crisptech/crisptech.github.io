@@ -4,7 +4,7 @@
 
 import { writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { ROSTER_REPOS, OWNERS, PERSONAL } from '../src/data/roster.mjs';
+import { ROSTER_REPOS, ORG, OWNERS, PERSONAL } from '../src/data/roster.mjs';
 import { cleanBody } from './clean.mjs';
 
 const API = 'https://api.github.com';
@@ -104,6 +104,28 @@ const pulls = items.map((i) => ({
 }));
 console.log(`merged pull requests found: ${pulls.length}`);
 
+// Pull requests other people sent to our own repositories that were merged. Bots and repositories off the
+// roster are left out. They fill the thank-you list on the Contribute page.
+const rosterName = new Map(ROSTER_REPOS.map((r) => [r.toLowerCase(), r]));
+const sent = [];
+for (let page = 1; page <= 10; page++) {
+  const search = await get(
+    `/search/issues?q=${encodeURIComponent(`org:${ORG} type:pr is:merged -author:${PERSONAL}`)}&per_page=100&page=${page}`,
+  );
+  sent.push(...search.items);
+  if (search.items.length < 100 || sent.length >= search.total_count) break;
+}
+const community = sent
+  .filter((i) => i.user?.type !== 'Bot' && rosterName.has(i.repository_url.split('/').pop().toLowerCase()))
+  .map((i) => ({
+    repo: rosterName.get(i.repository_url.split('/').pop().toLowerCase()),
+    number: i.number,
+    author: i.user.login,
+    url: i.html_url,
+    mergedAt: i.pull_request?.merged_at ?? null,
+  }));
+console.log(`community pull requests found: ${community.length}`);
+
 const out = fileURLToPath(new URL('../src/data/snapshot.json', import.meta.url));
-await writeFile(out, JSON.stringify({ fetchedAt: new Date().toISOString(), repos, pulls }, null, 2) + '\n');
+await writeFile(out, JSON.stringify({ fetchedAt: new Date().toISOString(), repos, pulls, community }, null, 2) + '\n');
 console.log(`wrote ${out}`);

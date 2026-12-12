@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-06T20:05:31.557Z",
+  "fetchedAt": "2026-12-12T03:00:23.816Z",
   "repos": {
     "Latheport": {
-      "description": "Convert, compress, edit or extract any file. Drop it in, pick a format, done. Was ConvertAll.",
+      "description": "One Windows app for your files: convert, compress, edit and extract almost anything, right on your own PC.",
       "url": "https://github.com/crisptech/Latheport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-05T21:17:31Z",
+      "pushedAt": "2026-12-11T20:09:57Z",
       "releases": [
         {
           "tag": "v1.5.3",
@@ -157,6 +157,171 @@
       ],
       "issues": [
         {
+          "number": 47,
+          "title": "Comic to PDF: the comic's title, series and writer don't reach the PDF's details",
+          "url": "https://github.com/crisptech/Latheport/issues/47",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:45:45Z",
+          "assigned": false
+        },
+        {
+          "number": 46,
+          "title": "A scanned PDF to text gives an empty file and no warning",
+          "url": "https://github.com/crisptech/Latheport/issues/46",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:45:39Z",
+          "assigned": false
+        },
+        {
+          "number": 44,
+          "title": "GPX: heart rate, cadence, comments, symbols and types are dropped without a note",
+          "url": "https://github.com/crisptech/Latheport/issues/44",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 2,
+          "createdAt": "2026-12-07T00:45:28Z",
+          "assigned": false
+        },
+        {
+          "number": 43,
+          "title": "KML areas with holes lose the holes",
+          "url": "https://github.com/crisptech/Latheport/issues/43",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:45:23Z",
+          "assigned": false
+        },
+        {
+          "number": 36,
+          "title": "vCard: role, anniversary, chat addresses and social profiles are dropped without a note",
+          "url": "https://github.com/crisptech/Latheport/issues/36",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:26:14Z",
+          "assigned": false
+        },
+        {
+          "number": 34,
+          "title": "YAML: `country: NO` becomes false and `010` becomes 8",
+          "url": "https://github.com/crisptech/Latheport/issues/34",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:26:03Z",
+          "assigned": false
+        },
+        {
+          "number": 32,
+          "title": "A YAML file with several documents stops with a raw PyYAML message",
+          "url": "https://github.com/crisptech/Latheport/issues/32",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:25:52Z",
+          "assigned": false
+        },
+        {
+          "number": 28,
+          "title": "CSV to Excel: \"3.10\" becomes 3.1 and \"10.50\" becomes 10.5",
+          "url": "https://github.com/crisptech/Latheport/issues/28",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:25:31Z",
+          "assigned": false
+        },
+        {
+          "number": 27,
+          "title": "Excel formulas with no saved result become blank cells",
+          "url": "https://github.com/crisptech/Latheport/issues/27",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:25:25Z",
+          "assigned": false
+        },
+        {
+          "number": 24,
+          "title": "XML to JSON loses the order of elements and where text sits",
+          "url": "https://github.com/crisptech/Latheport/issues/24",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:25:08Z",
+          "assigned": false
+        },
+        {
+          "number": 23,
+          "title": "Property lists: `<data>` becomes the text `b'\\x00\\x01...'`",
+          "url": "https://github.com/crisptech/Latheport/issues/23",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 1,
+          "createdAt": "2026-12-07T00:25:02Z",
+          "assigned": false
+        },
+        {
+          "number": 19,
+          "title": "Try Latheport 1.5.3 on Windows 10 and report what works",
+          "url": "https://github.com/crisptech/Latheport/issues/19",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:24:40Z",
+          "assigned": false
+        },
+        {
+          "number": 18,
+          "title": "Send us an Office file that converts badly",
+          "url": "https://github.com/crisptech/Latheport/issues/18",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:24:35Z",
+          "assigned": false
+        },
+        {
+          "number": 17,
+          "title": "Send us a STEP or IGES part that comes out wrong",
+          "url": "https://github.com/crisptech/Latheport/issues/17",
+          "labels": [
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:24:30Z",
+          "assigned": false
+        },
+        {
           "number": 13,
           "title": "Turning a folder into a comic copies every page first; hard-link them when the drive allows",
           "url": "https://github.com/crisptech/Latheport/issues/13",
@@ -164,7 +329,7 @@
             "enhancement",
             "good first issue"
           ],
-          "comments": 0,
+          "comments": 3,
           "createdAt": "2026-11-26T22:03:43Z",
           "assigned": false
         },
@@ -178,18 +343,6 @@
           ],
           "comments": 0,
           "createdAt": "2026-11-26T19:45:53Z",
-          "assigned": false
-        },
-        {
-          "number": 8,
-          "title": "Jupyter notebooks: pictures pasted into Markdown cells come out as broken images",
-          "url": "https://github.com/crisptech/Latheport/issues/8",
-          "labels": [
-            "bug",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:44Z",
           "assigned": false
         },
         {
@@ -235,20 +388,8 @@
             "bug",
             "help wanted"
           ],
-          "comments": 0,
+          "comments": 1,
           "createdAt": "2026-11-26T19:45:22Z",
-          "assigned": false
-        },
-        {
-          "number": 2,
-          "title": "GeoJSON areas gain a duplicate corner on every conversion, and route descriptions are dropped",
-          "url": "https://github.com/crisptech/Latheport/issues/2",
-          "labels": [
-            "bug",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:17Z",
           "assigned": false
         }
       ],
@@ -726,7 +867,7 @@
       "url": "https://github.com/crisptech/Locast",
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-11-30T00:41:19Z",
+      "pushedAt": "2026-12-07T23:04:15Z",
       "releases": [],
       "tags": [],
       "issues": [
@@ -774,7 +915,7 @@
       "url": "https://github.com/crisptech/packport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-12T08:27:26Z",
+      "pushedAt": "2026-12-11T20:36:40Z",
       "releases": [
         {
           "tag": "v0.4.0",
@@ -892,6 +1033,30 @@
       ],
       "issues": [
         {
+          "number": 8,
+          "title": "packport writes `.Z` and `.tar.Z` but can't open them",
+          "url": "https://github.com/crisptech/packport/issues/8",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:49:31Z",
+          "assigned": false
+        },
+        {
+          "number": 7,
+          "title": "`packport --list` stops with a traceback on a file name the console's code page can't show",
+          "url": "https://github.com/crisptech/packport/issues/7",
+          "labels": [
+            "bug",
+            "good first issue"
+          ],
+          "comments": 2,
+          "createdAt": "2026-12-07T00:49:26Z",
+          "assigned": true
+        },
+        {
           "number": 6,
           "title": "Run the test suite against the macOS and ARM Linux packport-native wheels",
           "url": "https://github.com/crisptech/packport/issues/6",
@@ -971,7 +1136,7 @@
       "url": "https://github.com/crisptech/bookport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-12T08:27:23Z",
+      "pushedAt": "2026-12-11T19:30:19Z",
       "releases": [
         {
           "tag": "v0.4.0",
@@ -1052,6 +1217,54 @@
       ],
       "issues": [
         {
+          "number": 16,
+          "title": "RTF: Word's lists are read as plain paragraphs, and lists are written as plain paragraphs",
+          "url": "https://github.com/crisptech/bookport/issues/16",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:49:20Z",
+          "assigned": false
+        },
+        {
+          "number": 13,
+          "title": "Text files in other code pages turn to mojibake, and neither convert() nor the command line can name the encoding",
+          "url": "https://github.com/crisptech/bookport/issues/13",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:49:03Z",
+          "assigned": false
+        },
+        {
+          "number": 12,
+          "title": "Text formats link to pictures that were never written, and the command line can't turn them on",
+          "url": "https://github.com/crisptech/bookport/issues/12",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T00:48:58Z",
+          "assigned": false
+        },
+        {
+          "number": 7,
+          "title": "Right-to-left paragraphs lose their direction in DOCX, ODT and RTF, both ways",
+          "url": "https://github.com/crisptech/bookport/issues/7",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 2,
+          "createdAt": "2026-12-07T00:48:30Z",
+          "assigned": false
+        },
+        {
           "number": 5,
           "title": "Run the test suite against the macOS and ARM Linux bookport-native wheels",
           "url": "https://github.com/crisptech/bookport/issues/5",
@@ -1061,18 +1274,6 @@
           ],
           "comments": 0,
           "createdAt": "2026-11-25T13:42:38Z",
-          "assigned": false
-        },
-        {
-          "number": 4,
-          "title": "Support `literalinclude`'s `:pyobject:` option in reStructuredText",
-          "url": "https://github.com/crisptech/bookport/issues/4",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:42:33Z",
           "assigned": false
         },
         {
@@ -1119,7 +1320,7 @@
       "url": "https://github.com/crisptech/pixport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-27T16:36:58Z",
+      "pushedAt": "2026-12-09T22:17:56Z",
       "releases": [
         {
           "tag": "v0.2.0",
@@ -1253,7 +1454,7 @@
       "url": "https://github.com/crisptech/meshport",
       "language": "Python",
       "license": "NOASSERTION",
-      "pushedAt": "2026-11-12T08:27:24Z",
+      "pushedAt": "2026-12-11T11:41:55Z",
       "releases": [],
       "tags": [
         "v0.5.0",
@@ -1263,6 +1464,30 @@
         "v0.2.0"
       ],
       "issues": [
+        {
+          "number": 11,
+          "title": "glTF: a texture's UV set and its `KHR_texture_transform` are dropped",
+          "url": "https://github.com/crisptech/meshport/issues/11",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T01:09:15Z",
+          "assigned": false
+        },
+        {
+          "number": 9,
+          "title": "glTF: metallic-roughness and occlusion textures are dropped",
+          "url": "https://github.com/crisptech/meshport/issues/9",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "comments": 0,
+          "createdAt": "2026-12-07T01:09:04Z",
+          "assigned": false
+        },
         {
           "number": 2,
           "title": "Blend every FBX animation layer instead of using only the first",
@@ -1454,6 +1679,251 @@
     }
   },
   "pulls": [
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 56,
+      "title": "Copilot CLI: check the headless command and match its rate-limit messages",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/56",
+      "mergedAt": "2026-12-11T07:22:18Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 2085,
+      "title": "fix(shadow): say that a class mismatch is not journaled",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2085",
+      "mergedAt": "2026-12-10T07:51:09Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 2083,
+      "title": "fix(go): keep a function in Go when its struct has a field JSON cannot carry",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2083",
+      "mergedAt": "2026-12-10T07:13:24Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 378,
+      "title": "fix(code): report none anywhere in the jwt algorithms list",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/378",
+      "mergedAt": "2026-12-11T07:31:26Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 39,
+      "title": "Stop the agent's whole process tree on Windows",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/39",
+      "mergedAt": "2026-12-10T11:09:12Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 331,
+      "title": "fix(mines): keep cells at 24 px on a phone and scroll the board sideways",
+      "url": "https://github.com/erkamyaman/rea-games/pull/331",
+      "mergedAt": "2026-12-11T07:13:50Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 330,
+      "title": "fix(2048): keep the game in progress across reloads",
+      "url": "https://github.com/erkamyaman/rea-games/pull/330",
+      "mergedAt": "2026-12-11T07:13:43Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1257,
+      "title": "test(detect): pin Tailwind's backdrop-filter backdrop-blur pair as one surface in glass-everywhere (#1078)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1257",
+      "mergedAt": "2026-12-10T09:47:03Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1256,
+      "title": "fix(detect): read a boxShadow or textShadow JSX prop in glow-shadow (#1079)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1256",
+      "mergedAt": "2026-12-10T10:57:12Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1255,
+      "title": "fix(detect): read a Flutter ShaderMask as gradient text only when its child is text (#1080)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1255",
+      "mergedAt": "2026-12-10T10:52:24Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1254,
+      "title": "fix(detect): read a Compose dot's size and shape from the same call in status-dot (#1082)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1254",
+      "mergedAt": "2026-12-10T10:56:13Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1253,
+      "title": "fix(detect): read an emoji stored as an icon field in emoji-icon (#1083)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1253",
+      "mergedAt": "2026-12-10T10:52:17Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1252,
+      "title": "fix(detect): skip Tailwind v4 font settings sub-properties in default-font (#1131)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1252",
+      "mergedAt": "2026-12-10T09:46:51Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1251,
+      "title": "fix(detect): read MaterialTheme.shapes as the rounded square in the Compose icon-tile check (#1084)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1251",
+      "mergedAt": "2026-12-10T09:46:44Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1250,
+      "title": "fix(detect): read BottomSheetScrollView in unvirtualized-list (#1088)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1250",
+      "mergedAt": "2026-12-10T09:46:37Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1249,
+      "title": "fix(detect): read the create-vue starter's green and welcome line in template-theme (#1132)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1249",
+      "mergedAt": "2026-12-10T09:46:30Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1248,
+      "title": "fix(detect): read a Compose dot shaped with RoundedCornerShape(50) in status-dot (#1133)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1248",
+      "mergedAt": "2026-12-10T09:46:23Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1247,
+      "title": "fix(detect): read SwiftUI's .shadow(.drop(color:)) style in glow-shadow (#1134)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1247",
+      "mergedAt": "2026-12-10T09:46:17Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1246,
+      "title": "fix(detect): read a ForEach that follows a header in a SwiftUI ScrollView in unvirtualized-list (#1138)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1246",
+      "mergedAt": "2026-12-10T09:46:10Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1245,
+      "title": "fix(detect): read a constant size in a SwiftUI .custom font in fixed-text-size (#1089)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1245",
+      "mergedAt": "2026-12-10T09:46:04Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1244,
+      "title": "fix(detect): read a Kotlin size divided by fontScale in fixed-text-size (#1139)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1244",
+      "mergedAt": "2026-12-10T09:45:56Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1243,
+      "title": "fix(detect): count Circle, Capsule, Ellipse and RoundedRectangle as background layers in safe-area-off (#1091)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1243",
+      "mergedAt": "2026-12-10T09:45:49Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1242,
+      "title": "fix(detect): read a whole viewInsets padding as keyboard handling in keyboard-cover (#1141)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1242",
+      "mergedAt": "2026-12-10T09:45:42Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1241,
+      "title": "fix(detect): read uppercase and tracking split across one cn() call in tracked-caps-label (#1143)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1241",
+      "mergedAt": "2026-12-10T09:45:36Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1240,
+      "title": "fix(detect): read an empty Capacitor backButton handler in back-gesture (#1092)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1240",
+      "mergedAt": "2026-12-10T09:45:29Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1239,
+      "title": "fix(detect): read Chakra UI's Heading and a colored Text as span in accent-word (#1194)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1239",
+      "mergedAt": "2026-12-10T10:52:10Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1238,
+      "title": "fix(detect): read a middle dot in its own span in template-punctuation (#1195)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1238",
+      "mergedAt": "2026-12-10T10:52:03Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1237,
+      "title": "fix(detect): read arbitrary color stops in the gradient decorative-blob check (#1093)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1237",
+      "mergedAt": "2026-12-10T09:45:22Z"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "number": 1236,
+      "title": "fix(detect): leave a full-screen Map or VideoPlayer alone in safe-area-off (#1203)",
+      "url": "https://github.com/erkamyaman/unslop-anything/pull/1236",
+      "mergedAt": "2026-12-10T10:55:27Z"
+    },
+    {
+      "repo": "crisptech/Locast",
+      "number": 31,
+      "title": "Fix the RustSec and npm advisories that fail supply chain",
+      "url": "https://github.com/crisptech/Locast/pull/31",
+      "mergedAt": "2026-12-07T22:59:37Z"
+    },
+    {
+      "repo": "crisptech/packport",
+      "number": 12,
+      "title": "native: fill the PPMd tables with iterators so clippy 1.100 passes",
+      "url": "https://github.com/crisptech/packport/pull/12",
+      "mergedAt": "2026-12-07T22:36:35Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 273,
+      "title": "feat: wrap the web rebuilds in a Capacitor Android app",
+      "url": "https://github.com/erkamyaman/rea-games/pull/273",
+      "mergedAt": "2026-12-07T20:46:32Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 272,
+      "title": "docs: say how the four Godot scenes were played",
+      "url": "https://github.com/erkamyaman/rea-games/pull/272",
+      "mergedAt": "2026-12-07T21:23:19Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 271,
+      "title": "feat(mines): add a Godot port with a headless runner",
+      "url": "https://github.com/erkamyaman/rea-games/pull/271",
+      "mergedAt": "2026-12-07T21:13:39Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 270,
+      "title": "docs: say how the four Bevy windows were played, and give the Blocks prompt a panel",
+      "url": "https://github.com/erkamyaman/rea-games/pull/270",
+      "mergedAt": "2026-12-07T20:45:56Z"
+    },
     {
       "repo": "erkamyaman/rust-anything",
       "number": 1828,
@@ -2055,6 +2525,407 @@
       "title": "test: pin after: in /help embed (issue #109)",
       "url": "https://github.com/Ishannaik/seatsniper/pull/116",
       "mergedAt": "2026-09-06T14:39:26Z"
+    }
+  ],
+  "community": [
+    {
+      "repo": "packport",
+      "number": 15,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/packport/pull/15",
+      "mergedAt": "2026-12-11T20:36:19Z"
+    },
+    {
+      "repo": "packport",
+      "number": 13,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/packport/pull/13",
+      "mergedAt": "2026-12-11T20:00:18Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 84,
+      "author": "mikeyerke",
+      "url": "https://github.com/crisptech/Latheport/pull/84",
+      "mergedAt": "2026-12-11T20:09:40Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 83,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/Latheport/pull/83",
+      "mergedAt": "2026-12-11T01:17:01Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 82,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/Latheport/pull/82",
+      "mergedAt": "2026-12-11T01:04:22Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 81,
+      "author": "TanmayKanani",
+      "url": "https://github.com/crisptech/Latheport/pull/81",
+      "mergedAt": "2026-12-11T00:48:08Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 27,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/27",
+      "mergedAt": "2026-12-11T00:44:29Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 26,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/26",
+      "mergedAt": "2026-12-11T00:35:07Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 23,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/23",
+      "mergedAt": "2026-12-11T00:22:07Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 22,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/22",
+      "mergedAt": "2026-12-11T11:41:20Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 18,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/meshport/pull/18",
+      "mergedAt": "2026-12-11T11:41:30Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 21,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/21",
+      "mergedAt": "2026-12-09T22:17:27Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 17,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/meshport/pull/17",
+      "mergedAt": "2026-12-09T22:23:27Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 16,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/meshport/pull/16",
+      "mergedAt": "2026-12-09T22:26:04Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 15,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/meshport/pull/15",
+      "mergedAt": "2026-12-09T21:45:05Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 27,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/pixport/pull/27",
+      "mergedAt": "2026-12-09T22:17:22Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 77,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/Latheport/pull/77",
+      "mergedAt": "2026-12-09T22:13:03Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 74,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/74",
+      "mergedAt": "2026-12-09T21:59:45Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 69,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/69",
+      "mergedAt": "2026-12-09T21:45:28Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 20,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/20",
+      "mergedAt": "2026-12-09T05:17:46Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 14,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/meshport/pull/14",
+      "mergedAt": "2026-12-09T04:01:35Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 26,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/pixport/pull/26",
+      "mergedAt": "2026-12-09T04:01:30Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 67,
+      "author": "SamDevlab",
+      "url": "https://github.com/crisptech/Latheport/pull/67",
+      "mergedAt": "2026-12-09T04:43:45Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 66,
+      "author": "minlee95333",
+      "url": "https://github.com/crisptech/Latheport/pull/66",
+      "mergedAt": "2026-12-09T04:30:39Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 65,
+      "author": "SamDevlab",
+      "url": "https://github.com/crisptech/Latheport/pull/65",
+      "mergedAt": "2026-12-09T01:52:12Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 64,
+      "author": "shubhamm1210",
+      "url": "https://github.com/crisptech/Latheport/pull/64",
+      "mergedAt": "2026-12-08T23:38:27Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 63,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/Latheport/pull/63",
+      "mergedAt": "2026-12-08T23:27:01Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 62,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/62",
+      "mergedAt": "2026-12-08T23:13:03Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 61,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/61",
+      "mergedAt": "2026-12-08T22:59:54Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 60,
+      "author": "KiranSinha872",
+      "url": "https://github.com/crisptech/Latheport/pull/60",
+      "mergedAt": "2026-12-11T00:36:19Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 59,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/59",
+      "mergedAt": "2026-12-08T22:47:16Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 58,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/58",
+      "mergedAt": "2026-12-08T22:35:40Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 57,
+      "author": "juanjopolo25",
+      "url": "https://github.com/crisptech/Latheport/pull/57",
+      "mergedAt": "2026-12-08T22:23:33Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 19,
+      "author": "kilisamemarisaaa",
+      "url": "https://github.com/crisptech/bookport/pull/19",
+      "mergedAt": "2026-12-08T22:25:46Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 56,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/Latheport/pull/56",
+      "mergedAt": "2026-12-08T22:09:11Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 25,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/pixport/pull/25",
+      "mergedAt": "2026-12-08T22:03:39Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 55,
+      "author": "AyushPaul26",
+      "url": "https://github.com/crisptech/Latheport/pull/55",
+      "mergedAt": "2026-12-07T21:22:56Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 24,
+      "author": "pranavyewale25",
+      "url": "https://github.com/crisptech/pixport/pull/24",
+      "mergedAt": "2026-12-08T22:54:04Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 23,
+      "author": "helmipradita",
+      "url": "https://github.com/crisptech/pixport/pull/23",
+      "mergedAt": "2026-12-08T22:25:52Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 18,
+      "author": "helmipradita",
+      "url": "https://github.com/crisptech/bookport/pull/18",
+      "mergedAt": "2026-12-07T21:35:03Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 13,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/meshport/pull/13",
+      "mergedAt": "2026-12-07T21:16:51Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 22,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/pixport/pull/22",
+      "mergedAt": "2026-12-07T21:21:54Z"
+    },
+    {
+      "repo": "meshport",
+      "number": 12,
+      "author": "kilisamemarisaaa",
+      "url": "https://github.com/crisptech/meshport/pull/12",
+      "mergedAt": "2026-12-07T02:48:44Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 21,
+      "author": "victorvlr",
+      "url": "https://github.com/crisptech/pixport/pull/21",
+      "mergedAt": "2026-12-07T02:54:57Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 20,
+      "author": "yuqin-dot",
+      "url": "https://github.com/crisptech/pixport/pull/20",
+      "mergedAt": "2026-12-07T02:54:51Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 19,
+      "author": "victorvlr",
+      "url": "https://github.com/crisptech/pixport/pull/19",
+      "mergedAt": "2026-12-07T02:54:45Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 54,
+      "author": "helmipradita",
+      "url": "https://github.com/crisptech/Latheport/pull/54",
+      "mergedAt": "2026-12-07T02:14:33Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 53,
+      "author": "victorvlr",
+      "url": "https://github.com/crisptech/Latheport/pull/53",
+      "mergedAt": "2026-12-07T02:54:37Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 17,
+      "author": "sanda-tt",
+      "url": "https://github.com/crisptech/bookport/pull/17",
+      "mergedAt": "2026-12-08T22:03:22Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 52,
+      "author": "AbuzaidXA",
+      "url": "https://github.com/crisptech/Latheport/pull/52",
+      "mergedAt": "2026-12-07T02:54:30Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 16,
+      "author": "maoji-y",
+      "url": "https://github.com/crisptech/Latheport/pull/16",
+      "mergedAt": "2026-12-05T20:49:58Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 15,
+      "author": "helmipradita",
+      "url": "https://github.com/crisptech/Latheport/pull/15",
+      "mergedAt": "2026-12-06T23:22:52Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 10,
+      "author": "5UM-4N",
+      "url": "https://github.com/crisptech/pixport/pull/10",
+      "mergedAt": "2026-11-27T16:36:45Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 12,
+      "author": "Aadithya-kl",
+      "url": "https://github.com/crisptech/Latheport/pull/12",
+      "mergedAt": "2026-11-26T22:02:40Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 11,
+      "author": "susheelg1197",
+      "url": "https://github.com/crisptech/Latheport/pull/11",
+      "mergedAt": "2026-12-07T02:51:49Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 8,
+      "author": "jonhsmi",
+      "url": "https://github.com/crisptech/pixport/pull/8",
+      "mergedAt": "2026-11-26T19:16:07Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 7,
+      "author": "Crazy-ChenMiLin",
+      "url": "https://github.com/crisptech/pixport/pull/7",
+      "mergedAt": "2026-11-27T14:50:04Z"
     }
   ]
 }

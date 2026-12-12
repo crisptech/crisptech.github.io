@@ -15,7 +15,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 | `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
 | `/libraries/` | The open-source libraries, with install lines |
 | `/upstream/` | Pull requests from the personal account that were merged into projects Crisp Tech does not own, credited to the person behind Crisp Tech: totals, one row per project that opens to its pull requests, and the 5 newest |
-| `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked, and how to send a change |
+| `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked; a thank-you list of everyone whose pull requests were merged into them, with how many each; and how to send a change |
 | `/updates/` | Every release, newest first, with an RSS feed at `/updates.xml` |
 | `/about/` | How Crisp Tech builds, where to find it, who to sponsor (`developers` in `src/data/nav.ts`; Crisp Tech's own Sponsors page goes there once GitHub approves it), and how this site works |
 | `/sitemap.xml`, `/robots.txt` | For search engines |
@@ -57,6 +57,10 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   merged into a repository neither account owns. Open and unmerged ones never appear. They are grouped by project, so the home page and `/upstream/` grow
   by one row per project, not per pull request; `/upstream/#owner-repo` (for example `#mozilla-sccache`) opens
   that project's list. The snapshot reads up to 1,000 of them (GitHub search's limit), 100 a page.
+- **Thank you list:** pull requests to the org's repositories by anyone but the personal account, merged, read by
+  `npm run snapshot` into `community` in the snapshot. Bots and repositories not on the roster are left out. The
+  Contribute page counts them per person, and each name links to a GitHub search over just the repositories counted,
+  so the link and the number agree.
 - **Preview cards:** `public/cards/<page>.png`, 1200 x 630, one for the home page and one per program page,
   made by `scripts/make-cards.mjs` from the names, taglines and facts in `src/data/products.ts`. They carry no
   version or date, so a new release never makes one stale. Visitors never load them; only sites a link is

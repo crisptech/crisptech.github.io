@@ -3,12 +3,12 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import snapshotJson from '../data/snapshot.json';
-import { ROSTER_REPOS } from '../data/roster.mjs';
+import { ROSTER_REPOS, ownerOf } from '../data/roster.mjs';
 import { products } from '../data/products.ts';
 import { libraries } from '../data/libraries.ts';
 import { external } from '../data/nav.ts';
 import type { OpenIssue, Snapshot } from '../lib/data.ts';
-import { formatDate, isStarter, openIssues } from '../lib/data.ts';
+import { communityCredits, creditsSearchUrl, formatDate, isStarter, openIssues } from '../lib/data.ts';
 
 const snapshot = snapshotJson as Snapshot;
 const names = new Map<string, string>([...products, ...libraries].map((p) => [p.repo, p.name]));
@@ -23,6 +23,8 @@ const byRepo = ROSTER_REPOS.map((repo) => ({
   issues: issues.filter((i) => i.repo === repo),
   starters: issues.filter((i) => i.repo === repo && isStarter(i)).length,
 })).filter((r) => r.issues.length > 0);
+const credits = communityCredits(snapshot.community ?? []);
+const sentBy = (author: string) => creditsSearchUrl(snapshot.community ?? [], author, ownerOf);
 const discord = external.find((e) => e.label === 'Discord')?.href;
 
 const meta = (i: OpenIssue) =>
@@ -49,6 +51,7 @@ const meta = (i: OpenIssue) =>
     <p><b class="display">{issues.length}</b><span class="mono muted">open issues</span></p>
     <p><b class="display">{starters.length}</b><span class="mono muted">good first issues</span></p>
     <p><b class="display">{byRepo.length}</b><span class="mono muted">projects</span></p>
+    {credits.total > 0 && <p><b class="display">{credits.total}</b><span class="mono muted">merged from {credits.people.length} people</span></p>}
   </div>
 
   <Section num="01" title="Open issues" id="issues">
@@ -85,7 +88,29 @@ const meta = (i: OpenIssue) =>
     <p class="mono muted up-note">Open a project to see its issues.</p>
   </Section>
 
-  <Section num="02" title="How to send a change" id="how">
+  {
+    credits.total > 0 && (
+      <Section num="02" title="Thank you" id="thanks">
+        <p>
+          {credits.total} pull requests from {credits.people.length} people have been merged into our software and
+          libraries so far. The number after each name is how many; the name opens them on GitHub.
+        </p>
+        <ul class="thanks mono" role="list">
+          {credits.people.map((p) => (
+            <li>
+              <a href={sentBy(p.author)}>{p.author}</a>{' '}
+              <span class="muted">
+                {p.count}
+                <span class="sr-only">{p.count === 1 ? ' pull request' : ' pull requests'}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  <Section num={credits.total > 0 ? '03' : '02'} title="How to send a change" id="how">
     <ol class="stack">
       <li>Comment on the issue that you are taking it, so two people do not do the same work.</li>
       <li>Fork the repository, make a branch, and make the change. If the repository has a contributing guide, it says how to run its tests.</li>
@@ -133,5 +158,18 @@ const meta = (i: OpenIssue) =>
   }
   .issue-project > ul {
     margin-bottom: 1rem;
+  }
+  .thanks {
+    list-style: none;
+    padding: 0;
+    margin: 1.2rem 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+  }
+  /* About 24px tall, so each name is an easy tap on a phone. */
+  .thanks a {
+    display: inline-block;
+    padding-block: 5px;
   }
 </style>

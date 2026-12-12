@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.0 (2026-12-12)
+
+- Added: a Thank you section on Contribute that names everyone whose pull requests were merged into our software
+  and libraries, with how many each, most first (57 pull requests from 23 people at release). Each name
+  opens that person's merged pull requests on GitHub. The total also sits in the numbers at the top of the page. The
+  daily refresh keeps it current; bots and repositories off the roster are left out.
+- Changed: the Crisp Jailbreak strip on the home page says custom maps now download 3.6 times faster, since the server
+  moved to a machine of its own.
+
 ## 0.8.1 (2026-12-09)
 
 - Changed: Latheport 2.0 icons, 6 of 11 parts done and 1 being built: the Documents icon now has a dashed green

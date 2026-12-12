@@ -25,6 +25,8 @@ import {
   versionFromTag,
   isStarter,
   openIssues,
+  communityCredits,
+  creditsSearchUrl,
 } from '../src/lib/data.ts';
 import type { Release, Snapshot } from '../src/lib/data.ts';
 import { ledger, measures, productHref, products } from '../src/data/products.ts';
@@ -612,4 +614,47 @@ test('links in copied posts skip the address that died with the rename', () => {
   const links = posts.flatMap((p: { text: string }) => p.text.match(/https?:\/\/\S+/g) ?? []);
   assert.ok(links.some((l: string) => /puretechteam\.github\.io/i.test(l)), 'fixture has the old address');
   assert.ok(links.every((l: string) => !/puretechteam\.github\.io/i.test(currentAddress(l))));
+});
+
+test('communityCredits: counts merged pull requests per person, most first, then by name', () => {
+  const pr = (author: string, mergedAt: string | null = '2026-12-10T00:00:00Z') => ({
+    repo: 'Latheport', number: 1, author, url: 'https://github.com/x', mergedAt,
+  });
+  const c = communityCredits([pr('b'), pr('a'), pr('Zed'), pr('Zed'), pr('c', null)]);
+  assert.equal(c.total, 4);
+  assert.deepEqual(c.people, [
+    { author: 'Zed', count: 2 },
+    { author: 'a', count: 1 },
+    { author: 'b', count: 1 },
+  ]);
+  assert.deepEqual(communityCredits([]), { total: 0, people: [] });
+});
+
+test('creditsSearchUrl: searches only the repositories the count covers', () => {
+  const pr = (repo: string, author: string, mergedAt: string | null = '2026-12-10T00:00:00Z') => ({
+    repo, number: 1, author, url: 'https://github.com/x', mergedAt,
+  });
+  const pulls = [pr('Latheport', 'a'), pr('Latheport', 'a'), pr('pixport', 'a'), pr('meshport', 'a', null), pr('bookport', 'b')];
+  const q = new URL(creditsSearchUrl(pulls, 'a', (r) => (r === 'pixport' ? 'someone' : 'crisptech'))).searchParams.get('q');
+  assert.equal(q, 'is:pr is:merged author:a repo:crisptech/Latheport repo:someone/pixport');
+});
+
+test('snapshot: every name on the Thank you list links to a search over exactly the repositories counted', () => {
+  const community = snapshot.community ?? [];
+  for (const { author } of communityCredits(community).people) {
+    const q = new URL(creditsSearchUrl(community, author, ownerOf)).searchParams.get('q') ?? '';
+    const linked = [...q.matchAll(/repo:[^/\s]+\/(\S+)/g)].map((m) => m[1]).sort();
+    const counted = [...new Set(community.filter((p) => p.author === author && p.mergedAt).map((p) => p.repo))].sort();
+    assert.deepEqual(linked, counted, author);
+    assert.ok(q.includes(`author:${author}`));
+  }
+});
+
+test('snapshot: community pull requests come from roster repositories and never from the owner', () => {
+  const community = snapshot.community ?? [];
+  for (const p of community) {
+    assert.ok(ROSTER_REPOS.includes(p.repo), `${p.repo} is not on the roster`);
+    assert.notEqual(p.author.toLowerCase(), PERSONAL.toLowerCase());
+    assert.ok(!p.author.endsWith('[bot]'), `${p.author} is a bot`);
+  }
 });
