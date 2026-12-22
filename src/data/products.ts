@@ -71,11 +71,10 @@ export const products: Product[] = [
     tagline: 'A low-memory, zero-telemetry browser for Windows.',
     fact: 'Connections when idle: 0 in 5 minutes',
     page: false,
-    // Its own site, browser.crisptech.dev, is being built and does not resolve yet (checked 2026-12-20).
-    // Until it is live the link goes to the repository. Change this line to 'https://browser.crisptech.dev/' then.
-    site: 'https://github.com/crisptech/crisp-browser',
+    // Its own site, live since 2026-12-21. The Download button still gets the zip from GitHub.
+    site: 'https://browser.crisptech.dev/',
     status: 'Developer preview',
-    // The opening of its release notes and README (0.16.0). Keep it until they no longer say so.
+    // The opening of its release notes and README (still there in 0.18.0). Keep it until they no longer say so.
     warning: 'Do not sign in to real accounts with this release, or enter passwords, bank or card details.',
   },
   {

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.1 (2026-12-21)
+
+- Changed: Crisp browser now links to its own site, browser.crisptech.dev, instead of its source on GitHub. The
+  Download button still gets the zip from GitHub.
+- Changed: file sizes are counted the way Windows counts them (1 MB is 1,048,576 bytes), so they match File Explorer
+  and browser.crisptech.dev. The files are the same: ChildLock 0.3.0 now reads 411 KB instead of 421 KB. This covers
+  the downloads, "What's in this app?" and ChildLock's size chart.
+
 ## 0.10.0 (2026-12-21)
 
 - Added: Crisp browser to the software list, with its version, download and "Developer preview" status. It links to

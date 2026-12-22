@@ -94,12 +94,12 @@ export function creditsSearchUrl(pulls: CommunityPull[], author: string, ownerOf
   return `https://github.com/search?q=${encodeURIComponent(`is:pr is:merged author:${author} ${scope}`.trim())}&type=pullrequests`;
 }
 
-/** Decimal units, the way download pages and the READMEs state sizes. */
+/** Counted in 1024s, so a size here matches what Windows shows for the file, and browser.crisptech.dev. */
 export function formatBytes(bytes: number): string {
-  if (bytes < 1_000) return `${bytes} B`;
-  if (bytes < 1_000_000) return `${Math.round(bytes / 1_000)} KB`;
-  if (bytes < 1_000_000_000) return `${(bytes / 1_000_000).toFixed(1)} MB`;
-  return `${(bytes / 1_000_000_000).toFixed(2)} GB`;
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 ** 2) return `${Math.round(bytes / 1024)} KB`;
+  if (bytes < 1024 ** 3) return `${(bytes / 1024 ** 2).toFixed(1)} MB`;
+  return `${(bytes / 1024 ** 3).toFixed(2)} GB`;
 }
 
 const VERSION_TAG = /^(?:v|stable-)?(\d+(?:\.\d+)*)(?:-stable)?$/i;
@@ -423,7 +423,7 @@ export function isWorse(before: number, after: number, better: 'lower' | 'higher
   return better === 'lower' ? after > before : after < before;
 }
 
-/** The change from before to after as a whole percentage, signed: 392.7 to 421.4 is 7. */
+/** The change from before to after as a whole percentage, signed: 383.5 to 411.5 is 7. */
 export function changePercent(before: number, after: number): number {
   return before === 0 ? 0 : Math.round((after / before - 1) * 100);
 }

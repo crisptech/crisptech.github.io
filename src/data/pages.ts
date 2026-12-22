@@ -141,8 +141,8 @@ export const pages: Record<string, PageContent> = {
       },
       {
         label: 'Size of the exe',
-        before: { value: 392.7, text: '392.7 KB', note: 'version', ref: '0.2.0' },
-        after: { value: 421.4, text: '421.4 KB', note: 'version', ref: '0.3.0' },
+        before: { value: 383.5, text: '383.5 KB', note: 'version', ref: '0.2.0' },
+        after: { value: 411.5, text: '411.5 KB', note: 'version', ref: '0.3.0' },
         conditions:
           'This one went up: 0.3.0 is 7% larger (392,681 to 421,353 bytes on the same PC, measured back to back). Start time is unchanged, private memory went from 11.3 to 12.1 MB, and there is still no measurable CPU when idle.',
         source: { label: 'ChildLock 0.3.0 release notes', url: `${repoUrl('childlock')}/releases/tag/v0.3.0` },

@@ -53,11 +53,13 @@ const rel = (over: Partial<Release>): Release => ({
   ...over,
 });
 
-test('formatBytes uses decimal units like the READMEs do', () => {
-  assert.equal(formatBytes(78_300_000), '78.3 MB');
-  assert.equal(formatBytes(390_000), '390 KB');
-  assert.equal(formatBytes(999), '999 B');
-  assert.equal(formatBytes(1_500_000_000), '1.50 GB');
+test('formatBytes counts in 1024s, like Windows Explorer and browser.crisptech.dev', () => {
+  assert.equal(formatBytes(94_118_621), '89.8 MB'); // crisp-0.18.0-win64.zip, as its own site shows it
+  assert.equal(formatBytes(420_841), '411 KB'); // ChildLock 0.3.0
+  assert.equal(formatBytes(1_023), '1023 B');
+  assert.equal(formatBytes(1_024), '1 KB');
+  assert.equal(formatBytes(1_048_576), '1.0 MB');
+  assert.equal(formatBytes(1_610_612_736), '1.50 GB');
 });
 
 test('versionFromTag strips a leading v only before a digit', () => {
@@ -243,7 +245,7 @@ test('byLatestRelease puts the newest release first and unreleased entries last'
 
 test('barWidths scales both bars to the larger value', () => {
   assert.deepEqual(barWidths(68, 38), { before: 100, after: 56 });
-  assert.deepEqual(barWidths(392.7, 421.4), { before: 93, after: 100 });
+  assert.deepEqual(barWidths(383.5, 411.5), { before: 93, after: 100 });
   assert.deepEqual(barWidths(4, 0), { before: 100, after: 0 });
   assert.deepEqual(barWidths(1000, 1), { before: 100, after: 1 });
   assert.deepEqual(barWidths(0, 0), { before: 0, after: 0 });
@@ -594,11 +596,11 @@ test('a product whose newest release says not to sign in to real accounts carrie
 });
 
 test('a worse figure is spotted in both directions, with its change', () => {
-  assert.equal(isWorse(392.7, 421.4), true);
+  assert.equal(isWorse(383.5, 411.5), true);
   assert.equal(isWorse(68, 38), false);
   assert.equal(isWorse(27, 34, 'higher'), false);
   assert.equal(isWorse(34, 27, 'higher'), true);
-  assert.equal(changePercent(392.7, 421.4), 7);
+  assert.equal(changePercent(383.5, 411.5), 7);
   assert.equal(changePercent(0, 5), 0);
 });
 
@@ -755,4 +757,19 @@ test('snapshot: community pull requests come from roster repositories and never 
     assert.notEqual(p.author.toLowerCase(), PERSONAL.toLowerCase());
     assert.ok(!p.author.endsWith('[bot]'), `${p.author} is a bot`);
   }
+});
+
+test('Crisp browser links to its own site', () => {
+  const browser = products.find((p) => p.slug === 'crisp-browser');
+  assert.equal(browser?.site, 'https://browser.crisptech.dev/');
+});
+
+test("ChildLock's size chart counts the way its download box does", () => {
+  // Read from the text: pages.ts imports screenshots, which Node cannot load.
+  const source = readFileSync(new URL('../src/data/pages.ts', import.meta.url), 'utf8');
+  const row = source.split("label: 'Size of the exe'")[1]?.match(/before: .*?text: '([^']+)'[\s\S]*?after: .*?text: '([^']+)'/);
+  assert.ok(row);
+  // The exact sizes, 392,681 and 421,353 bytes, are in the ChildLock 0.3.0 release notes.
+  assert.equal(row[1], `${(392_681 / 1024).toFixed(1)} KB`);
+  assert.equal(row[2], `${(421_353 / 1024).toFixed(1)} KB`);
 });
