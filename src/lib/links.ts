@@ -44,6 +44,8 @@ export function markOutsideLinks(html: string, siteHost: string): string {
 // Old addresses that no longer answer, and where the same page lives now. puretechteam.github.io
 // went dead when the personal account was renamed; posts copied from X still mention it.
 const MOVED_HOSTS: Record<string, string> = { 'puretechteam.github.io': 'crisptech.dev' };
+// GitHub organisations that were renamed, old name to new.
+const MOVED_ORGS: Record<string, string> = { puretechteam: 'crisptech' };
 
 /** The address to link to today: a dead host becomes its new one, keeping path, query and #anchor. */
 export function currentAddress(href: string): string {
@@ -54,5 +56,10 @@ export function currentAddress(href: string): string {
     return href;
   }
   const host = MOVED_HOSTS[url.hostname];
-  return host ? `https://${host}${url.pathname}${url.search}${url.hash}` : href;
+  if (host) return `https://${host}${url.pathname}${url.search}${url.hash}`;
+  // GitHub still redirects the old org (github.com/puretechteam/x answers 301 to crisptech/x, checked
+  // 2026-12-20), but a copied post should show where the project lives now.
+  const org = url.hostname === 'github.com' && url.pathname.match(/^\/([^/]+)(\/.*)?$/);
+  const moved = org && MOVED_ORGS[org[1].toLowerCase()];
+  return moved ? `https://github.com/${moved}${org[2] ?? ''}${url.search}${url.hash}` : href;
 }

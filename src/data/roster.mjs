@@ -25,6 +25,8 @@ export const SOFTWARE_REPOS = [
   'bible-widget',
   'project-faraday',
   'Locast',
+  'crisp-browser',
+  'duetport',
 ];
 
 export const LIBRARY_REPOS = [
@@ -37,4 +39,8 @@ export const LIBRARY_REPOS = [
   'puretech-player',
 ];
 
-export const ROSTER_REPOS = [...SOFTWARE_REPOS, ...LIBRARY_REPOS];
+// The open source parts of the game server we run (Crisp Jailbreak, under Games). Their releases and issues
+// count on Updates and Contribute, but they are not apps, so the Software list and the home page leave them out.
+export const SERVER_REPOS = ['srcds-arm', 'crisp-jailbreak'];
+
+export const ROSTER_REPOS = [...SOFTWARE_REPOS, ...LIBRARY_REPOS, ...SERVER_REPOS];

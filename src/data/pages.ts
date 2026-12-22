@@ -8,6 +8,7 @@ import shotFramekeep from '../assets/shots/framekeep.png';
 import shotChildlock from '../assets/shots/childlock.png';
 import shotBible from '../assets/shots/bible-widget.png';
 import shotFaraday from '../assets/shots/faraday.png';
+import shotDuetport from '../assets/shots/duetport.png';
 
 export interface PageContent {
   intro: string;
@@ -233,5 +234,47 @@ export const pages: Record<string, PageContent> = {
       'Social engineering.',
     ],
     license: 'Faraday is MIT.',
+  },
+
+  duetport: {
+    intro:
+      "Your YouTube Music, Spotify and SoundCloud accounts in one Windows window. Duetport shows each service's own web player, one at a time, with a shared sidebar, one queue that mixes songs from all of them and one player dock. You sign in with your own accounts. Nothing is downloaded, unlocked or copied.",
+    install:
+      'Download the setup exe and run it. It installs for your user only, with no admin rights, and adds a Start menu entry.',
+    firstRun:
+      'The installer is not code-signed yet, so Windows SmartScreen may warn the first time. A .sha256 file next to it on the releases page lets you check the download.',
+    shot: {
+      src: shotDuetport,
+      alt: "Duetport's Home: the three services side by side, recently played and listening stats, shown with the built-in test pages",
+    },
+    does: [
+      'Switches between YouTube Music, Spotify and SoundCloud from the sidebar. They stay loaded and signed in, so switching is instant and a hidden one keeps playing.',
+      'Loads only the services you use. One you switch off in Settings takes no memory.',
+      'Searches them all at once as you type (Ctrl+K) and shows the result lists side by side.',
+      'One queue for all services, up to 200 songs, kept when you quit. Each song plays in its own service.',
+      'One player dock and one entry in Windows media controls, for whichever service is playing.',
+      'Likes a song in any service from the dock: a song you hear on YouTube Music can land in your Spotify Liked Songs, from a list of matches you pick.',
+      'Shows the lyrics of the song playing, from the service that plays it. SoundCloud has none.',
+      'A sleep timer, a tray icon and a small always-on-top mini player.',
+    ],
+    needs: [
+      { name: 'Windows', note: '10 or 11, 64-bit.' },
+      { name: 'WebView2', note: 'The Microsoft Edge WebView2 Runtime, part of Windows 11 and of up-to-date Windows 10.' },
+      { name: 'Accounts', note: 'Your own accounts with the services you use. Spotify\'s free tier plays full tracks with ads. SoundCloud plays nothing until you sign in, and some of its songs need SoundCloud Go+.' },
+    ],
+    notice: {
+      title: 'Unofficial',
+      text: 'Duetport is an independent open-source project by Crisp Tech. It is not affiliated with, endorsed by or sponsored by Spotify AB, Google LLC, YouTube or SoundCloud.',
+      source: { label: 'Duetport README', url: `${repoUrl('duetport')}#readme` },
+    },
+    limitsTitle: 'What it does not do',
+    limits: [
+      'It never blocks or skips an ad. Skip ad shows only when YouTube offers its own Skip button, and acts only when you click.',
+      'No analytics, telemetry or accounts of its own. It never sees or stores your passwords.',
+      'It makes only two kinds of requests itself: a daily update check to GitHub, which you can turn off, and, with song pop-ups on, a copy of the playing song\'s artwork.',
+      'Listening history and the queue stay on your PC and are never sent anywhere.',
+      'It never likes anything you did not pick and never removes a like.',
+    ],
+    license: 'Duetport is MIT.',
   },
 };

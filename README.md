@@ -1,6 +1,6 @@
 # Crisp Tech website
 
-The official website for Crisp Tech: independent software for Windows.
+The official website for Crisp Tech: independent software for Windows, and games.
 
 The site is static. It is built with [Astro](https://astro.build), ships no client framework, makes no
 third-party requests and sets no cookies. Every version, file size and date on it comes from a snapshot of
@@ -10,13 +10,13 @@ the public GitHub releases, and every measured figure links to the README or rel
 
 | Route | What it is |
 |---|---|
-| `/` | Home: "What's in this app?", the software list, a games teaser with a strip for the Crisp Jailbreak server (live online count), merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, outlined while it is being built, from `src/data/next.ts`), then the newest releases beside the newest posts on X. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
-| `/software/` | Every current program with its version, download size and release date |
-| `/software/<name>/` | One page per program: download, checksum, what it does, what it needs, measurements, limits |
+| `/` | Home: "What's in this app?", the software list, the games (a strip for each game that is out, such as Not a Bug on Roblox, the Farther teaser, and a strip for the Crisp Jailbreak server with its live online count and its open source parts), merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, outlined while it is being built, from `src/data/next.ts`), then the newest release of each of the four most recently updated programs beside the newest posts on X. The "Newest:" line under the heading is the newest release of all. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
+| `/software/` | Every current program with its version, download size and release date (and its status, such as "Developer preview", and any warning from its release notes, where it has one) |
+| `/software/<name>/` | One page per program that has no site of its own (FrameKeep, ChildLock, Bible Widget, Faraday, Duetport): download, checksum, what it does, what it needs, measurements, limits. Latheport links to its own site instead, and Crisp browser to its GitHub repository until browser.crisptech.dev is up |
 | `/libraries/` | The open-source libraries, with install lines |
 | `/upstream/` | Pull requests from the personal account that were merged into projects Crisp Tech does not own, credited to the person behind Crisp Tech: totals, one row per project that opens to its pull requests, and the 5 newest |
-| `/contribute/` | Every open issue on the software and libraries, grouped by project, good first issues marked; a thank-you list of everyone whose pull requests were merged into them, with how many each; and how to send a change |
-| `/updates/` | Every release, newest first, with an RSS feed at `/updates.xml` |
+| `/contribute/` | Every open issue on the software, libraries and game server parts, grouped by project, good first issues marked; a thank-you list of everyone whose pull requests were merged into them, with how many each; and how to send a change |
+| `/updates/` | Every release, one entry per project with its newest release first and the earlier ones folded under it (so a program that ships several times a day takes one line), with an RSS feed of every release at `/updates.xml` |
 | `/about/` | How Crisp Tech builds, where to find it, who to sponsor (`developers` in `src/data/nav.ts`; Crisp Tech's own Sponsors page goes there once GitHub approves it), and how this site works |
 | `/sitemap.xml`, `/robots.txt` | For search engines |
 
@@ -44,7 +44,9 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
 
 ## How content gets on the site
 
-- **What appears:** only repositories named in `src/data/roster.mjs`. Nothing else is shown. Each one is read
+- **What appears:** only repositories named in `src/data/roster.mjs`: `SOFTWARE_REPOS` (the programs),
+  `LIBRARY_REPOS` and `SERVER_REPOS` (the open source parts of the game server, srcds-arm and crisp-jailbreak, which
+  count on Updates and Contribute but are not listed as software). Nothing else is shown. Each one is read
   from the `crisptech` org, or from the personal account if it is not there, so a repository that moves needs no
   change for the snapshot. Links on the pages follow `ON_PERSONAL` in the same file: take a name off it when that
   repository moves to the org.
@@ -52,7 +54,12 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   build reads the snapshot and needs no network. A version is the newest of a repository's published
   releases and its version tags, so a library that is tagged but has no GitHub release still shows one.
 - **Words and measured figures:** `src/data/products.ts`, `src/data/pages.ts` and `src/data/libraries.ts`. Each figure
-  carries the link it came from.
+  carries the link it came from. A product with `site` links to its own website; `page: true` gives it a page here
+  from `src/data/pages.ts`.
+- **Release summaries:** the line beside each release is taken from its notes (`releaseSummary` in `src/lib/data.ts`):
+  the opening heading or sentence without the name and version. A heading that is only a version and date, or the
+  download steps, is skipped, and notes that keep their news under a "New in 0.16.0" or "What's new" heading use the
+  first point there.
 - **Merged upstream:** pull requests by the personal account (`PERSONAL` in `src/data/roster.mjs`) that were
   merged into a repository neither account owns. Open and unmerged ones never appear. They are grouped by project, so the home page and `/upstream/` grow
   by one row per project, not per pull request; `/upstream/#owner-repo` (for example `#mozilla-sccache`) opens
@@ -70,10 +77,15 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   in the site's own type. Visitors load nothing from X. Short t.co links are replaced with where they lead,
   and emoji and the hashtags a post ends on are left out. A link to an address that no longer answers
   (puretechteam.github.io) points to the same page on crisptech.dev instead (`MOVED_HOSTS` in
-  `src/lib/links.ts`). A post deleted on X drops off at the next build;
+  `src/lib/links.ts`), and a link to the renamed GitHub org (github.com/puretechteam/...) points to
+  github.com/crisptech/... (`MOVED_ORGS`). A post deleted on X drops off at the next build;
   if X does not answer, the stored copy is kept. To show a new post, add the number at the end of its link
   to `src/data/x.mjs`.
-- **Games:** `src/data/games.ts`. `game` holds what has been announced about the game (title, platform,
+- **Games:** `src/data/games.ts`. `liveGames` are the games that are out, each one strip at the top of the
+  section that links to where it is played, with words copied from the game's own public page (Not a Bug: its
+  Roblox listing), its `status` (such as "Early test") and a picture once there is a final one (`image`, null until
+  then).
+  `game` holds what has been announced about the next game (title, platform,
   price, release), word for word; a fact that has not been announced is `null` and shows as "??".
   `gamesVideo` is the video. While it is empty the Games section shows the "??" block. A video plays only
   when pressed (`preload="none"`), so the page carries just its poster image until then.
@@ -81,7 +93,8 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   "Online now · N of 32 playing" or "Offline right now" from `/jailbreak-data/stats.json` (same host, written by the
   server's job every 5 minutes; `src/lib/jailbreak.ts`). Over 30 minutes old it only says "Last update N hours ago",
   as the server's own site does; missing, nothing shows. A screen reader hears the name as the link.
-  The raw game address never goes on this site (a test checks).
+  The raw game address never goes on this site (a test checks). `serverParts` lists the open source parts the
+  server runs on; a line under the strip links to each with its newest version from the snapshot.
 
 Set `GITHUB_TOKEN` when running `npm run snapshot` if you hit the anonymous rate limit. It is optional.
 

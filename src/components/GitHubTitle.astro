@@ -1,0 +1,18 @@
+---
+// The title of an issue or pull request, with what GitHub marks as code shown as code.
+import { titleParts } from '../lib/data.ts';
+
+interface Props {
+  title: string;
+}
+---
+
+{titleParts(Astro.props.title).map((p) => (p.code ? <code>{p.text}</code> : p.text))}
+
+<style>
+  code {
+    font-family: var(--mono);
+    font-stretch: 87.5%;
+    font-size: 0.85em;
+  }
+</style>

@@ -16,8 +16,10 @@ import {
   ratioPercent,
   releaseByVersion,
   releaseFeed,
+  feedByProduct,
   releaseHeadline,
   releaseSummary,
+  titleParts,
   sha256Of,
   mergedWithin,
   upstreamProjects,
@@ -30,7 +32,7 @@ import {
 } from '../src/lib/data.ts';
 import type { Release, Snapshot } from '../src/lib/data.ts';
 import { ledger, measures, productHref, products } from '../src/data/products.ts';
-import { LIBRARY_REPOS, ON_PERSONAL, ORG, OWNERS, PERSONAL, ROSTER_REPOS, SOFTWARE_REPOS, ownerOf, repoUrl } from '../src/data/roster.mjs';
+import { LIBRARY_REPOS, ON_PERSONAL, ORG, OWNERS, PERSONAL, ROSTER_REPOS, SERVER_REPOS, SOFTWARE_REPOS, ownerOf, repoUrl } from '../src/data/roster.mjs';
 import { isThirdParty, resourcesOf } from '../scripts/measure-pages.mjs';
 import { ATTRIBUTION_LINE, cleanBody } from '../scripts/clean.mjs';
 import { decodeEntities, isOwnPost, postedAtFromId, postFromOembed, shortLinks, stripEmoji } from '../scripts/x-oembed.mjs';
@@ -183,6 +185,30 @@ test('releaseSummary drops the leading name and version', () => {
   assert.equal(releaseSummary(rel({ body: 'Licensed under GPLv3 - see LICENSE file for details' })), '');
 });
 
+test('releaseSummary skips a heading that is only a version and date, and finds the news below the download steps', () => {
+  // A changelog-style heading, then the one-line summary.
+  assert.equal(releaseSummary(rel({ body: '## 0.7.0 - 2026-12-19\n\nJump within Spotify songs.\n\n- Details.' })), 'Jump within Spotify songs.');
+  assert.equal(releaseSummary(rel({ body: '## v1.2.0: 2026-12-19\n\nFaster start.' })), 'Faster start.');
+  // The same warning and download steps every time, and what changed under "New in".
+  const body = [
+    'Developer preview. **Do not sign in to real accounts with this release.**',
+    '',
+    '## Download and run',
+    '',
+    '- `app-0.15.0-win64.zip` (89.6 MB)',
+    '',
+    '## New in 0.15.0',
+    '',
+    '- **Sites with a revoked certificate are refused.** A certificate is revoked when it should no longer be trusted.',
+    '',
+    '## Known limits',
+  ].join('\n');
+  assert.equal(releaseSummary(rel({ body, name: 'App 0.15.0' })), 'Sites with a revoked certificate are refused');
+  assert.equal(releaseSummary(rel({ body: "## Download\n\n- app.zip\n\n## What's new\n\nTabs sleep." })), 'Tabs sleep.');
+  // Without a news heading the first line that says something still wins.
+  assert.equal(releaseSummary(rel({ body: '## Download and run\n\nUnpack the zip and run it.' })), 'Unpack the zip and run it.');
+});
+
 test('notes that open with a label and a list get the label and the first point', () => {
   const body = 'New look:\n\n- Settings is rebuilt in the Windows 11 style: a header, one card per group.\n- New icon.\n\nFixed:\n\n- A thing.';
   assert.equal(releaseHeadline(rel({ body })), 'New look: Settings is rebuilt in the Windows 11 style');
@@ -240,6 +266,33 @@ test('releaseFeed is newest first and limited to the repos asked for', () => {
   assert.ok(feed.every((f) => SOFTWARE_REPOS.includes(f.repo)));
 });
 
+test('feedByProduct folds a fast product into one entry, newest product first', () => {
+  const rel = (tag: string, publishedAt: string) => ({ tag, publishedAt }) as Release;
+  const feed = [
+    { repo: 'fast', release: rel('v0.3.0', '2026-12-20T10:00:00Z') },
+    { repo: 'slow', release: rel('v2.0.0', '2026-12-19T10:00:00Z') },
+    { repo: 'fast', release: rel('v0.2.0', '2026-12-18T10:00:00Z') },
+    { repo: 'fast', release: rel('v0.1.0', '2026-12-17T10:00:00Z') },
+    { repo: 'slow', release: rel('v1.0.0', '2026-12-01T10:00:00Z') },
+  ];
+  const groups = feedByProduct(feed);
+  assert.deepEqual(groups.map((g) => g.repo), ['fast', 'slow']);
+  assert.equal(groups[0].latest.tag, 'v0.3.0');
+  assert.deepEqual(groups[0].older.map((r) => r.tag), ['v0.2.0', 'v0.1.0']);
+  assert.deepEqual(groups[1].older.map((r) => r.tag), ['v1.0.0']);
+  // Order of the input does not matter.
+  assert.deepEqual(feedByProduct([...feed].reverse()), groups);
+  assert.deepEqual(feedByProduct([]), []);
+});
+
+test('feedByProduct on the real snapshot: one entry per product, and the first holds the newest release', () => {
+  const feed = releaseFeed(snapshot, ROSTER_REPOS).filter((f) => isVersionTag(f.release.tag));
+  const groups = feedByProduct(feed);
+  assert.equal(new Set(groups.map((g) => g.repo)).size, groups.length);
+  assert.equal(groups[0].latest, feed[0].release);
+  assert.equal(groups.reduce((n, g) => n + 1 + g.older.length, 0), feed.length);
+});
+
 // ---- the real snapshot and the curated content agree with each other
 
 const INACTIVE = [
@@ -254,6 +307,22 @@ test('the roster holds none of the inactive projects', () => {
 
 test('the snapshot covers exactly the roster', () => {
   assert.deepEqual(Object.keys(snapshot.repos).sort(), [...ROSTER_REPOS].sort());
+});
+
+test('the server tools are on the roster but are not software', () => {
+  for (const repo of SERVER_REPOS) {
+    assert.ok(ROSTER_REPOS.includes(repo), `${repo} is not on the roster`);
+    assert.ok(!SOFTWARE_REPOS.includes(repo), `${repo} is listed as software`);
+  }
+});
+
+test('every product with a page here has content for it', () => {
+  // pages.ts imports screenshots, which Node cannot load, so its keys are read from the text.
+  const source = readFileSync(new URL('../src/data/pages.ts', import.meta.url), 'utf8');
+  for (const p of products.filter((p) => p.page)) {
+    const key = /^[a-z]+$/.test(p.slug) ? p.slug : `'${p.slug}'`;
+    assert.ok(source.includes(`\n  ${key}: {`), `${p.slug} has no page content`);
+  }
 });
 
 test('every product points at a roster repository', () => {
@@ -500,6 +569,30 @@ test('when the opening says nothing, the summary comes from the first line furth
   assert.equal(releaseSummary(rel({ body: 'What changed: [CHANGELOG.md](https://example.test)' })), '');
 });
 
+test('releaseSummary: a one-word label brings the sentence after it', () => {
+  const body = '## New in 0.16.0\n\n- **Downloads.** Links to files did nothing until now. The app asks where to save.\n- More.';
+  assert.equal(releaseSummary(rel({ body, name: 'App 0.16.0' })), 'Downloads. Links to files did nothing until now');
+  // Two words or more already say something, and a label with nothing after it stays as it is.
+  assert.equal(releaseSummary(rel({ body: '## New in 0.13.0\n\n- **Newer WebKit.** The engine moved on.' })), 'Newer WebKit');
+  assert.equal(releaseSummary(rel({ body: '## New in 0.2.0\n\n- Tabs.' })), 'Tabs');
+});
+
+test('titleParts: backticks in a GitHub title mark code', () => {
+  assert.deepEqual(titleParts('YAML: `country: NO` becomes false'), [
+    { text: 'YAML: ', code: false },
+    { text: 'country: NO', code: true },
+    { text: ' becomes false', code: false },
+  ]);
+  assert.deepEqual(titleParts('`--help` exits'), [{ text: '--help', code: true }, { text: ' exits', code: false }]);
+  assert.deepEqual(titleParts('No code'), [{ text: 'No code', code: false }]);
+  assert.deepEqual(titleParts('One ` alone'), [{ text: 'One ` alone', code: false }]);
+});
+
+test('a product whose newest release says not to sign in to real accounts carries a warning', () => {
+  const told = products.filter((p) => /do not sign in to real accounts/i.test(latestRelease(snapshot.repos[p.repo])?.body ?? ''));
+  assert.deepEqual(told.filter((p) => !p.warning).map((p) => p.name), []);
+});
+
 test('a worse figure is spotted in both directions, with its change', () => {
   assert.equal(isWorse(392.7, 421.4), true);
   assert.equal(isWorse(68, 38), false);
@@ -606,14 +699,19 @@ test('links in copied posts skip the address that died with the rename', () => {
   assert.equal(currentAddress('https://puretechteam.github.io/'), 'https://crisptech.dev/');
   assert.equal(currentAddress('https://puretechteam.github.io/software/latheport/?a=1#x'), 'https://crisptech.dev/software/latheport/?a=1#x');
   assert.equal(currentAddress('http://PureTechTeam.github.io'), 'https://crisptech.dev/');
-  // Addresses that still work are left as they are.
-  assert.equal(currentAddress('https://github.com/puretechteam/Latheport'), 'https://github.com/puretechteam/Latheport');
+  // The renamed GitHub org: the project's current address, path kept. Other GitHub addresses are left alone.
+  assert.equal(currentAddress('https://github.com/puretechteam/Latheport'), 'https://github.com/crisptech/Latheport');
+  assert.equal(currentAddress('https://github.com/PureTechTeam/childlock/releases?x=1#y'), 'https://github.com/crisptech/childlock/releases?x=1#y');
+  assert.equal(currentAddress('https://github.com/puretechteam'), 'https://github.com/crisptech');
+  assert.equal(currentAddress('https://github.com/erkamyaman/rustify'), 'https://github.com/erkamyaman/rustify');
+  assert.equal(currentAddress('https://gist.github.com/puretechteam/1'), 'https://gist.github.com/puretechteam/1');
   assert.equal(currentAddress('https://notpuretechteam.github.io/'), 'https://notpuretechteam.github.io/');
   // No copied post should link to the dead address once it is shown.
   const posts = JSON.parse(readFileSync(new URL('../src/data/x-posts.json', import.meta.url), 'utf8')).posts;
   const links = posts.flatMap((p: { text: string }) => p.text.match(/https?:\/\/\S+/g) ?? []);
   assert.ok(links.some((l: string) => /puretechteam\.github\.io/i.test(l)), 'fixture has the old address');
   assert.ok(links.every((l: string) => !/puretechteam\.github\.io/i.test(currentAddress(l))));
+  assert.ok(links.every((l: string) => !/puretechteam/i.test(currentAddress(l))), 'a shown link names the old org');
 });
 
 test('communityCredits: counts merged pull requests per person, most first, then by name', () => {

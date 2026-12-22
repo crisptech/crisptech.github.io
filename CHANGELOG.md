@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.10.0 (2026-12-21)
+
+- Added: Crisp browser to the software list, with its version, download and "Developer preview" status. It links to
+  its source on GitHub until its own site, browser.crisptech.dev, is up. Its row repeats the warning from its release
+  notes: do not sign in to real accounts with it yet.
+- Added: Duetport, YouTube Music, Spotify and SoundCloud in one Windows window, with its own page at /software/duetport/: what it
+  does, what it needs, what it does not do, and a share card.
+- Added: Not a Bug, our Roblox game, at the top of Games with its picture: an early test you can play now on Roblox.
+- Added: under the Crisp Jailbreak strip, its open source parts, srcds-arm and crisp-jailbreak, with their versions.
+  Both now count on Contribute too.
+- Changed: Updates shows each project once, with its newest release first and the earlier ones folded under it, so a
+  program that ships several times a day no longer fills the page (Crisp browser shipped 13 of the 23 releases since
+  Dec 12). The home page's Releases list shows the newest release of four different programs, and "Newest:" now names
+  the true newest release (Crisp browser 0.17.1, 21 Dec, instead of Latheport 1.5.3, 5 Dec).
+- Changed: the posts from X on the home page now include December's: the Crisp Jailbreak launch, the shop pictures,
+  the Crisp browser sandbox and memory posts, and the upstream count.
+- Changed: the Crisp Jailbreak strip now mentions the shop and its pictures.
+- Changed: About describes Crisp Tech as making Windows apps and games, not only small tools, and says that Duetport
+  has an installer and uses your own accounts.
+- Fixed: links in copied X posts to the old github.com/puretechteam address now point to github.com/crisptech.
+- Fixed: a release whose notes open with only a version and date, or with the download steps, now gets a real summary
+  line (Duetport's showed "0.7.0 - 2026-12-19", Crisp browser's "Download and run").
+- Fixed: the green and white buttons, every Download among them, now show where keyboard focus is. The cut corner hid
+  the focus ring.
+- Fixed: outlined buttons (Source, Go home, Follow on X, Try another) have their outline back.
+- Fixed: Escape closes the menu on phones and small windows.
+- Fixed: code in issue and pull request titles shows as code, not between backticks.
+- Fixed: screen readers now hear what each strip under Games is, its status and where its link goes.
+
 ## 0.9.0 (2026-12-12)
 
 - Added: a Thank you section on Contribute that names everyone whose pull requests were merged into our software

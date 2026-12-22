@@ -6,39 +6,63 @@ import { products } from '../data/products.ts';
 import { libraries } from '../data/libraries.ts';
 import { ROSTER_REPOS } from '../data/roster.mjs';
 import type { Snapshot } from '../lib/data.ts';
-import { formatDate, isVersionTag, releaseFeed, releaseSummary, versionFromTag } from '../lib/data.ts';
+import { feedByProduct, formatDate, isVersionTag, releaseFeed, releaseSummary, versionFromTag } from '../lib/data.ts';
 
 const snapshot = snapshotJson as Snapshot;
 // Tags like "ffmpeg-9.0.2-fk3" are build parts, not releases of the program.
 const feed = releaseFeed(snapshot, ROSTER_REPOS).filter((f) => isVersionTag(f.release.tag));
+// One entry per product, newest first, so a product that ships several times a day does not fill the page.
+const groups = feedByProduct(feed);
 const nameOf = (repo: string) =>
   products.find((p) => p.repo === repo)?.name ?? libraries.find((l) => l.repo === repo)?.name ?? repo;
 ---
 
 <Base title="Updates" description="Every release of Crisp Tech software and libraries, newest first.">
   <PageHead title="Updates">
-    Every release, newest first, taken from GitHub. There is also a <a class="link" href="/updates.xml">feed</a> for
-    your reader.
+    The newest release of each project first, with its earlier releases under it, taken from GitHub. There is also a
+    <a class="link" href="/updates.xml">feed</a> for your reader.
   </PageHead>
 
   <section class="section" aria-label="All releases">
     <div class="wrap">
       <ul class="plain-list">
         {
-          feed.map(({ repo, release }) => (
-            <li class="update">
-              <span class="mono muted">{formatDate(release.publishedAt)}</span>
-              <a href={release.url}>
-                <strong>
-                  {nameOf(repo)} {versionFromTag(release.tag)}
-                </strong>
-              </a>
-              <span class="muted line">{releaseSummary(release)}</span>
+          groups.map(({ repo, latest, older }) => (
+            <li class="group">
+              <div class="update">
+                <span class="mono muted">{formatDate(latest.publishedAt)}</span>
+                <a href={latest.url}>
+                  <strong>
+                    {nameOf(repo)} {versionFromTag(latest.tag)}
+                  </strong>
+                </a>
+                <span class="muted line">{releaseSummary(latest)}</span>
+              </div>
+              {older.length > 0 && (
+                <details class="older">
+                  <summary class="mono">
+                    {older.length} earlier {older.length === 1 ? 'release' : 'releases'} of {nameOf(repo)}
+                  </summary>
+                  <ul class="plain-list">
+                    {older.map((release) => (
+                      <li class="update">
+                        <span class="mono muted">{formatDate(release.publishedAt)}</span>
+                        <a href={release.url}>
+                          {nameOf(repo)} {versionFromTag(release.tag)}
+                        </a>
+                        <span class="muted line">{releaseSummary(release)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
             </li>
           ))
         }
       </ul>
-      <p class="mono muted checked">{feed.length} releases. Checked against GitHub on {formatDate(snapshot.fetchedAt)}.</p>
+      <p class="mono muted checked">
+        {feed.length} releases of {groups.length} projects. Checked against GitHub on {formatDate(snapshot.fetchedAt)}.
+      </p>
     </div>
   </section>
 </Base>
@@ -51,6 +75,39 @@ const nameOf = (repo: string) =>
     align-items: baseline;
     padding-block: 0.9rem;
   }
+  .group {
+    padding-block: 0.9rem;
+  }
+  .group > .update {
+    padding-block: 0;
+  }
+  .older {
+    margin-top: 0.5rem;
+  }
+  .older summary {
+    display: inline-block;
+    padding-block: 0.5rem;
+    margin-left: calc(min(7rem, 100%) + 1.5rem);
+    color: var(--mist);
+    cursor: pointer;
+    font-size: 0.875rem;
+  }
+  .older summary:hover {
+    color: var(--paper);
+  }
+  .older summary::before {
+    content: '+ ';
+  }
+  .older[open] summary::before {
+    content: '- ';
+  }
+  .older summary::-webkit-details-marker {
+    display: none;
+  }
+  .older .update {
+    padding-block: 0.5rem;
+    font-size: 0.9375rem;
+  }
   .line {
     font-size: 0.9375rem;
     line-height: 1.45;
@@ -61,6 +118,9 @@ const nameOf = (repo: string) =>
   @media (max-width: 720px) {
     .update {
       grid-template-columns: minmax(0, 1fr);
+    }
+    .older summary {
+      margin-left: 0;
     }
   }
 </style>

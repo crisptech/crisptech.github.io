@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-12T03:00:23.816Z",
+  "fetchedAt": "2026-12-21T22:39:32.129Z",
   "repos": {
     "Latheport": {
       "description": "One Windows app for your files: convert, compress, edit and extract almost anything, right on your own PC.",
       "url": "https://github.com/crisptech/Latheport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-11T20:09:57Z",
+      "pushedAt": "2026-12-14T04:11:55Z",
       "releases": [
         {
           "tag": "v1.5.3",
@@ -156,18 +156,6 @@
         "v1.1.0"
       ],
       "issues": [
-        {
-          "number": 47,
-          "title": "Comic to PDF: the comic's title, series and writer don't reach the PDF's details",
-          "url": "https://github.com/crisptech/Latheport/issues/47",
-          "labels": [
-            "enhancement",
-            "help wanted"
-          ],
-          "comments": 1,
-          "createdAt": "2026-12-07T00:45:45Z",
-          "assigned": false
-        },
         {
           "number": 46,
           "title": "A scanned PDF to text gives an empty file and no warning",
@@ -334,18 +322,6 @@
           "assigned": false
         },
         {
-          "number": 10,
-          "title": "Text from pictures (OCR): two-column pages are read straight across both columns",
-          "url": "https://github.com/crisptech/Latheport/issues/10",
-          "labels": [
-            "enhancement",
-            "help wanted"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:53Z",
-          "assigned": false
-        },
-        {
           "number": 7,
           "title": "Outlook .msg files whose formatted body is only in compressed RTF lose their formatting",
           "url": "https://github.com/crisptech/Latheport/issues/7",
@@ -355,29 +331,6 @@
           ],
           "comments": 0,
           "createdAt": "2026-11-26T19:45:39Z",
-          "assigned": false
-        },
-        {
-          "number": 6,
-          "title": "Email in other character sets: .eml and .mht stop with \"unknown encoding\", and .msg ignores its code page",
-          "url": "https://github.com/crisptech/Latheport/issues/6",
-          "labels": [
-            "bug"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:35Z",
-          "assigned": false
-        },
-        {
-          "number": 5,
-          "title": "Calendars lose excluded dates, attendee addresses and categories on the way to CSV or JSON and back",
-          "url": "https://github.com/crisptech/Latheport/issues/5",
-          "labels": [
-            "bug",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-26T19:45:31Z",
           "assigned": false
         },
         {
@@ -765,7 +718,7 @@
       "url": "https://github.com/crisptech/project-faraday",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-11-29T01:53:28Z",
+      "pushedAt": "2026-12-14T21:30:20Z",
       "releases": [
         {
           "tag": "v3.0.0",
@@ -834,30 +787,6 @@
           "comments": 0,
           "createdAt": "2026-11-25T13:45:19Z",
           "assigned": false
-        },
-        {
-          "number": 2,
-          "title": "Add every entry type from the command line",
-          "url": "https://github.com/crisptech/project-faraday/issues/2",
-          "labels": [
-            "enhancement",
-            "help wanted"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:45:15Z",
-          "assigned": false
-        },
-        {
-          "number": 1,
-          "title": "`faraday get` and `faraday list` show only crypto and credential fields",
-          "url": "https://github.com/crisptech/project-faraday/issues/1",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:45:10Z",
-          "assigned": false
         }
       ],
       "contributing": null
@@ -867,7 +796,7 @@
       "url": "https://github.com/crisptech/Locast",
       "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-12-07T23:04:15Z",
+      "pushedAt": "2026-12-21T00:41:20Z",
       "releases": [],
       "tags": [],
       "issues": [
@@ -910,12 +839,785 @@
       ],
       "contributing": null
     },
+    "crisp-browser": {
+      "description": "A Win95-style private browser for Windows on WebKit: zero Google contact, zero data collection, built-in ad blocking. Developer preview, not for real accounts yet.",
+      "url": "https://github.com/crisptech/crisp-browser",
+      "language": "Rust",
+      "license": "MIT",
+      "pushedAt": "2026-12-21T11:08:48Z",
+      "releases": [
+        {
+          "tag": "v0.17.1",
+          "name": "Crisp browser 0.17.1",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.17.1",
+          "publishedAt": "2026-12-21T11:09:39Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.17.1-win64.zip` (94.1 MB, 116 files, 211.2 MB unpacked)\n  SHA-256 `a1b391b1cfcf6672293f71ba1acf788f8c26164f6311177a65721b66288ecb8f`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, bookmarks, history, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.17.1\n\n- **Newer WebKit.** The engine that shows web pages is now from 2026-12-20, 246 changes newer than the one in 0.17.0. At least 6 of them look like security fixes by their titles, 3 of those for memory used after it was freed.\n- Nothing else changes in how you use Crisp. Bookmarks, history and settings stay as they are.\n- MB in these notes and the README now means one million bytes, as in the browser itself. The zip is the same size as 0.17.0's.\n- Tests: 182 unit tests and 26 of 26 browser checks passed. The sandbox checks give the same results as in 0.17.0. 29 of 30 test sites work.\n- Speed is the same as 0.17.0: JavaScript 64 ms (was 65), building a page 166 ms (was 166), averages of 3 rounds.\n- crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- Not yet: printing, saving a whole page, uploading a folder, and resuming a download.\n- Windows' contrast themes are supported in the code but have not been tested.\n- Bookmarks are a plain file on your PC, so other programs running as you can read them.\n- \"Show in folder\" and copying a link or picture have not been covered by a test yet.\n- The list of revoked certificates is the one from 2026-12-20. It does not cover certificates issued by Google (YouTube, Discord and Notion use them), because Crisp never contacts Google, and it misses certificates revoked since then. About 1 in 17 million good certificates would be refused by mistake.\n- excalidraw.com often does not show its drawing board: 10 of 16 tries failed with 0.17.1, 8 of 16 with 0.17.0. The cause is not known yet.\n- The network process can still read folders that every account on the PC may read, which by default includes second drives such as D:. While a tab shows a local file, it can also ask for other files on that file's drive.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.17.1/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.17.1-win64.zip",
+              "size": 94074292,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.1/crisp-0.17.1-win64.zip",
+              "digest": "sha256:a1b391b1cfcf6672293f71ba1acf788f8c26164f6311177a65721b66288ecb8f"
+            },
+            {
+              "name": "crisp-0.17.1-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.1/crisp-0.17.1-win64.zip.sha256",
+              "digest": "sha256:d99685ce5692723503fa3daf34ef1481538bbb32c31c019ea33ae6a8ec4dee97"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.1/crisp-update.sig",
+              "digest": "sha256:98adc3b28af26ee376e0d078c83b2f3d9e11e83906cd4a5399ba183c5fa7b03b"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.1/crisp-update.txt",
+              "digest": "sha256:b64aa7293a2c1241ba3a95631c903b5ce0b3f5e59495a6a9b208d1c12a1e1046"
+            }
+          ]
+        },
+        {
+          "tag": "v0.17.0",
+          "name": "Crisp browser 0.17.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.17.0",
+          "publishedAt": "2026-12-21T05:55:11Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.17.0-win64.zip` (89.8 MB, 116 files, 201.5 MB unpacked)\n  SHA-256 `e05496fa068602232094dcbc52d7de9a266c86a8b75e62ed3eaec822910bc649`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, bookmarks, history, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.17.0\n\n- **Dark theme.** Menu, then Theme: Match Windows (the default), Light or Dark. It covers every Crisp window, box and menu, and web pages that have a dark version show it.\n- **Its own title bar** in the Win95 style, with minimize, maximize and close buttons.\n- **Bookmarks.** Ctrl+D saves a page. The Bookmarks window (Ctrl+Shift+O) searches and changes them, and imports the bookmarks file Brave and other browsers export.\n- **History** (Ctrl+H) keeps 90 days, encrypted on your PC. You can clear it or turn it off.\n- **Address bar suggestions** from your own bookmarks and history. Nothing you type is sent anywhere until you press Enter.\n- **New tab page** with your bookmarks and recent pages, made on your PC.\n- **Uploads.** \"Choose file\" buttons work. The page gets only the files you pick, and the network process still cannot open your files itself.\n- **Page messages** are titled with the site they come from, and a page's text questions get a box to answer in.\n- **Keyboard:** Tab goes through a page's links and the toolbar, F10 or Alt+M opens the Menu, and Crisp's text follows Windows' \"Text size\" setting.\n- **Fix:** a page that stored a picked file in its own database kept a processor core busy for ever.\n- Tests: 182 unit tests passed. 25 of 25 checks for the themes, title bar and keyboard, 26 of 26 for uploads, 21 of 21 for bookmarks and history. JavaScript (65 ms against 64 to 67) and page layout (180 to 185 ms against 182 to 185) show no difference from 0.16.0.\n- crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- Not yet: printing, saving a whole page, uploading a folder, and resuming a download.\n- Windows' contrast themes are supported in the code but have not been tested.\n- Bookmarks are a plain file on your PC, so other programs running as you can read them.\n- \"Show in folder\" and copying a link or picture have not been covered by a test yet.\n- meta.discourse.org stopped at its \"Checking your browser...\" page in the last test, in 0.16.0 too.\n- The list of revoked certificates is the one from 2026-12-20. It does not cover certificates issued by Google (YouTube, Discord and Notion use them), because Crisp never contacts Google, and it misses certificates revoked since then. About 1 in 17 million good certificates would be refused by mistake.\n- excalidraw.com sometimes does not show its drawing board. The cause is not known yet.\n- The network process can still read folders that every account on the PC may read, which by default includes second drives such as D:. While a tab shows a local file, it can also ask for other files on that file's drive.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.17.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.17.0-win64.zip",
+              "size": 94113144,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.0/crisp-0.17.0-win64.zip",
+              "digest": "sha256:e05496fa068602232094dcbc52d7de9a266c86a8b75e62ed3eaec822910bc649"
+            },
+            {
+              "name": "crisp-0.17.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.0/crisp-0.17.0-win64.zip.sha256",
+              "digest": "sha256:cba874f428dee6168c1a70ecd8a78ebe4addf983abc5d8376329764755d5a992"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.0/crisp-update.sig",
+              "digest": "sha256:a7fe773945f1ef5c2582604e49ab34999dc408a10b85ddd99182925ad1e08cb5"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.17.0/crisp-update.txt",
+              "digest": "sha256:38eb3b12e27f1aba16476d0891f89d89b6cbfa0adeee506b03b968fb3ed595eb"
+            }
+          ]
+        },
+        {
+          "tag": "v0.16.0",
+          "name": "Crisp browser 0.16.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.16.0",
+          "publishedAt": "2026-12-20T19:17:16Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n**Please update if you use an older version.** Up to 0.15.0, the right-click menu had \"Search the Web\" on selected text, which sends that text to Google. The entry is gone in this release.\n\n## Download and run\n\n- `crisp-0.16.0-win64.zip` (89.6 MB, 116 files, 201.3 MB unpacked)\n  SHA-256 `9ff8ead1be87fbddc8a33bd5a80e0504f31d62c28797284b17c2153776db46e4`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.16.0\n\n- **Downloads.** Links to files did nothing until now. Crisp asks where to save each file, shows progress and lists downloads in their own window (Ctrl+J). It never opens a file by itself, marks each one as coming from the internet so Windows can warn before running it, and deletes incomplete files.\n- **Downloads stay inside the sandbox.** The network process still cannot open your files. The browser process creates the file and hands over permission to write to that one only.\n- **Find in page.** Ctrl+F marks and counts all matches. F3 goes to the next one, Shift+F3 to the previous one.\n- **Zoom** from 25% to 500% with Ctrl and plus, minus, 0 or the mouse wheel. Each tab keeps its own level.\n- **Crisp's own right-click menu.** Open a link or picture in a new tab, save it, copy, cut, paste, back, forward, reload and find.\n- **Privacy fix:** \"Search the Web\", which sends selected text to Google, came with WebKit's built-in menu. That menu is no longer shown.\n- **Security fix:** that menu also let you open a web page's link to a file on your PC. Crisp's menu only offers to copy such a link.\n- A Menu button lists these features with their keys.\n- Tests: 20 of 20 checks for find, zoom and the menu, 28 of 28 for downloads, 145 unit tests passed. JavaScript (75 to 81 ms against 81 to 83) and page layout (212 to 214 ms against 214 to 216) show no difference from 0.15.0.\n- crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- Not yet: file uploads, printing, saving a whole page, and resuming a download.\n- \"Show in folder\" and copying a link or picture have not been covered by a test yet.\n- PayPal showed its \"Confirm you're human\" page instead of the sign-in form in the last test.\n- The list of revoked certificates is the one from 2026-12-20. It does not cover certificates issued by Google (YouTube, Discord and Notion use them), because Crisp never contacts Google, and it misses certificates revoked since then. About 1 in 17 million good certificates would be refused by mistake.\n- excalidraw.com sometimes does not show its drawing board. The cause is not known yet.\n- The network process can still read folders that every account on the PC may read, which by default includes second drives such as D:. While a tab shows a local file, it can also ask for other files on that file's drive.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.16.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.16.0-win64.zip",
+              "size": 93984908,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.16.0/crisp-0.16.0-win64.zip",
+              "digest": "sha256:9ff8ead1be87fbddc8a33bd5a80e0504f31d62c28797284b17c2153776db46e4"
+            },
+            {
+              "name": "crisp-0.16.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.16.0/crisp-0.16.0-win64.zip.sha256",
+              "digest": "sha256:c4624e9851d5dcc55cc8e41208f3faac2dc6196f34399c61d5c204d6aaa1a0a1"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.16.0/crisp-update.sig",
+              "digest": "sha256:a3242a5cdc3c5c6c5ebd25a51e079a4f41ff559b49558541eb1bbe8e6898ed86"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.16.0/crisp-update.txt",
+              "digest": "sha256:32c5e4c0f820c26ae2f5e35281f16542a0c07ccbb095aacfb8b87063edcd7dc1"
+            }
+          ]
+        },
+        {
+          "tag": "v0.15.0",
+          "name": "Crisp browser 0.15.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.15.0",
+          "publishedAt": "2026-12-20T08:42:28Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.15.0-win64.zip` (89.6 MB, 116 files, 201.2 MB unpacked)\n  SHA-256 `4f75517b594c7993deed20c03a66902b1d72930206eb6bc73e9cb4f3be1b479d`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.15.0\n\n- **Sites with a revoked certificate are refused.** A certificate is revoked when it should no longer be trusted, for example because its key was stolen. An error page says so, and there is no way past it. revoked.badssl.com, a public test site, loaded as \"Secure (HTTPS)\" in 0.14.0 and is refused now.\n- **The check happens on your PC.** It uses a list of 7,920,324 revoked certificates (25.5 MB) that comes with Crisp, so nobody is told which sites you visit. The list is why the download grew from 65.3 to 89.6 MB.\n- The list catches 126 of 153 test sites with a revoked certificate. It flags none of 157 test sites with a good one, and none of the 28 everyday hosts Crisp is tested with.\n- \"Check for updates\" also offers a newer list when there is one, without a new version of Crisp. It is signed like an update. Crisp never fetches it by itself; after 30 days the status bar reminds you. The privacy dashboard shows the list's date.\n- JavaScript (70 to 76 ms against 72 to 73), page layout (193 to 197 ms against 191 to 196) and network process memory (254 to 256 MB on both) show no difference from 0.14.0. Page load times varied too much between runs to show one.\n- crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- The list does not cover certificates issued by Google (YouTube, Discord and Notion use them), because Crisp never contacts Google. It also misses certificates revoked after it was made on 2026-12-20.\n- About 1 in 17 million good certificates would be refused by mistake.\n- excalidraw.com sometimes does not show its drawing board. Alternating the two versions, it failed 2 of 7 times in 0.14.0 and 1 of 7 in 0.15.0. The cause is not known yet.\n- The network process can still read folders that every account on the PC may read, which by default includes second drives such as D:. While a tab shows a local file, it can also ask for other files on that file's drive.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.15.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.15.0-win64.zip",
+              "size": 93946886,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.15.0/crisp-0.15.0-win64.zip",
+              "digest": "sha256:4f75517b594c7993deed20c03a66902b1d72930206eb6bc73e9cb4f3be1b479d"
+            },
+            {
+              "name": "crisp-0.15.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.15.0/crisp-0.15.0-win64.zip.sha256",
+              "digest": "sha256:2e219765c5524a50afd7e211d0cff248b462c47bc5e5a210f49635834df2a512"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.15.0/crisp-update.sig",
+              "digest": "sha256:ded0c2fd8e66b48b3072727addc78365b5cf37709a0d81c8494121983289329f"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.15.0/crisp-update.txt",
+              "digest": "sha256:8cc98faa4630cb56d17504e3aa54b496e7ac7acfcabdcbab174ae02ab201a086"
+            }
+          ]
+        },
+        {
+          "tag": "v0.14.0",
+          "name": "Crisp browser 0.14.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.14.0",
+          "publishedAt": "2026-12-20T04:12:11Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.14.0-win64.zip` (65.3 MB, 115 files, 176.8 MB unpacked)\n  SHA-256 `c5a5cf40dd474085f788bb7e7bb0a19a1b461e6177b18510360512fde591b0d5`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.14.0\n\n- **The network process can no longer read your files.** This is the part of WebKit that fetches every page. It now runs with a restricted token, so Windows refuses it every file that only your account may open. Of 7 things a hacked process might try it is blocked from 6 (5 in 0.13.1); the seventh, connecting to the network, is its job.\n- Local files you open in Crisp are opened by the browser process, which first checks that the tab may read them. In a test build whose network process asked for files it should not get, 2 of 32 requests were granted: the two for a file the open local page may read.\n- Opening a folder address (`file:///C:/some/folder/`) shows an error page instead of a blank tab.\n- If the key that protects the cookies is lost or damaged, the cookies it can no longer open are removed and a new key is made.\n- JavaScript (63 to 65 ms) and page layout (173 ms against 172 to 176 ms) run as fast as in 0.13.1. Page load times varied too much between runs to show a difference.\n- crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- The network process can still read folders that every account on the PC may read, which by default includes second drives such as D:. While a tab shows a local file, it can also ask for other files on that file's drive.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings, and revoked certificates are not detected.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.14.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.14.0-win64.zip",
+              "size": 68429511,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.14.0/crisp-0.14.0-win64.zip",
+              "digest": "sha256:c5a5cf40dd474085f788bb7e7bb0a19a1b461e6177b18510360512fde591b0d5"
+            },
+            {
+              "name": "crisp-0.14.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.14.0/crisp-0.14.0-win64.zip.sha256",
+              "digest": "sha256:0d6c56095f36f55fed4cbc977f2aedd952e5998aa908724d0c2100fbcdc5d6f1"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.14.0/crisp-update.sig",
+              "digest": "sha256:b62a5c6b2125927b4fe3c4c119c95c89cd4561b25f87ea102f2ee2cc64f5c6d2"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.14.0/crisp-update.txt",
+              "digest": "sha256:eb5e6c72d31f5381137614cde3bbda7a3ebd3d97f5252e241ae0147c76dfab34"
+            }
+          ]
+        },
+        {
+          "tag": "revoked-list",
+          "name": "List of revoked certificates",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/revoked-list",
+          "publishedAt": "2026-12-20T08:41:21Z",
+          "prerelease": true,
+          "draft": false,
+          "body": "This is not a version of Crisp. To get the browser, use the [latest release](https://github.com/crisptech/crisp-browser/releases/latest).\n\nThese files are the list of revoked certificates that Crisp 0.15.0 and newer use to refuse sites whose certificate should no longer be trusted. You do not need to download them: in Crisp, open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n\n- Made on 2026-12-20, the same list that comes with Crisp 0.15.0\n- 7,920,324 revoked certificates, 25.5 MB\n- `crisp-revoked.bin` SHA-256 `9f403f5d071d8bfbb7fc92c640b57f61ef985ec890a87588ababf67183970abf`\n- `crisp-revoked.txt` and `crisp-revoked.sig` let Crisp check that the list is genuine before using it\n\nThe list is built from what certificate companies publish, found through the [CCADB](https://www.ccadb.org/) index (data under CDLA-Permissive-2.0). It holds shortened hashes, not site names. Certificates issued by Google are not covered, because Crisp never contacts Google.\n\nWhen a newer list is made, the files here are replaced. This release is marked as a pre-release so that it never takes the place of the latest version of Crisp.\n",
+          "assets": [
+            {
+              "name": "crisp-revoked.bin",
+              "size": 25508596,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/revoked-list/crisp-revoked.bin",
+              "digest": "sha256:9f403f5d071d8bfbb7fc92c640b57f61ef985ec890a87588ababf67183970abf"
+            },
+            {
+              "name": "crisp-revoked.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/revoked-list/crisp-revoked.sig",
+              "digest": "sha256:d7f61e9624b0fae4b26f6ed2e9544e6442cfed4b6b48440167e1a4c27dfa9002"
+            },
+            {
+              "name": "crisp-revoked.txt",
+              "size": 214,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/revoked-list/crisp-revoked.txt",
+              "digest": "sha256:07bf59cf8f1e08bdb5e2306aa801ca09da6cce27ea12fe1d3d3fbae183ed9d5a"
+            }
+          ]
+        },
+        {
+          "tag": "v0.13.1",
+          "name": "Crisp browser 0.13.1",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.13.1",
+          "publishedAt": "2026-12-19T05:28:47Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.13.1-win64.zip` (65.2 MB, 115 files, 176.8 MB unpacked)\n  SHA-256 `11a7662df478d65b95810a3f556afe06c0a562ef3de7251b14776f5704b81ecd`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.13.1\n\n- **The privacy dashboard counts only Crisp's own processes.** Windows reuses process IDs, so when Crisp got an ID that another program had used before, that program's leftover processes were counted too. The score and memory figure were then wrong, and background tabs could sleep too early. On a real case on the test PC, crisp-guard reported 270 processes before and 1 now, which is correct. The bug was present since 0.1.0.\n- Reading the process list takes about half the time (3.1 ms against 5.8 ms).\n- The browser engine is the same as in 0.13.0. crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n\n## Known limits\n\n- The network process can still read your files (5 of 7 escape attempts blocked). Stopping that needs Windows' DNS lookups and the cookie key to come from the browser process.\n- If the PC's clock is set back while Crisp is running, the dashboard can leave a new tab's process out of its count until the clock catches up or you restart Crisp.\n- No phishing or malware warnings, and revoked certificates are not detected.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.13.1/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.13.1-win64.zip",
+              "size": 68416502,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.1/crisp-0.13.1-win64.zip",
+              "digest": "sha256:11a7662df478d65b95810a3f556afe06c0a562ef3de7251b14776f5704b81ecd"
+            },
+            {
+              "name": "crisp-0.13.1-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.1/crisp-0.13.1-win64.zip.sha256",
+              "digest": "sha256:7c44ede76f7941e1fe9f2ea6024761c6c1d105158e67171446518c903334995a"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.1/crisp-update.sig",
+              "digest": "sha256:f13e7f5be651f0367766f37896830d41d6a8bd645fe87066eed606b865bcd006"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.1/crisp-update.txt",
+              "digest": "sha256:0d61987f4a5aea78ce75771cd05f29e31198bce0a41b94df31ade2a0ce0b47f2"
+            }
+          ]
+        },
+        {
+          "tag": "v0.13.0",
+          "name": "Crisp browser 0.13.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.13.0",
+          "publishedAt": "2026-12-19T04:11:42Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.13.0-win64.zip` (65.2 MB, 115 files, 176.8 MB unpacked)\n  SHA-256 `0051abbd74f8a59d3c7d1bef389fde77c153c0ad2a62ba82dd1835e4849155da`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.13.0\n\n- **Newer WebKit.** The engine moves from WebKit's 2026-12-12 code to 2026-12-18, 867 upstream changes. All 25 Crisp patches carried over.\n- Measured back to back against 0.12.0: JavaScript median 66 ms (72 ms before), DOM 180 to 194 ms (190 to 205 ms), CPU on Wikipedia 9.2 s per minute (10.3 s).\n- Unchanged, measured: the 30-site list (all pages load, YouTube plays), video and sound, HTTPS checks (11 of 12 as before), and the sandbox checks (page and GPU processes blocked from 7 of 7 escape attempts, network process 5 of 7). crisp-guard score: 96 of 100 with its 5-minute idle test, 0 servers contacted while idle.\n- Building from source: the README now fetches the exact WebKit commit the patches fit (3d47c8ac5).\n\n## Known limits\n\n- The network process can still read your files (5 of 7 escape attempts blocked). Stopping that needs Windows' DNS lookups and the cookie key to come from the browser process.\n- The privacy dashboard can sometimes count another program's processes as Crisp's, when Windows gives Crisp a process ID that program used before. The score and memory figure are then wrong, and background tabs may sleep sooner than they should. Restarting Crisp usually clears it. Present since 0.1.0.\n- No phishing or malware warnings, and revoked certificates are not detected.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay has often shown its error page instead of the site; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.13.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.13.0-win64.zip",
+              "size": 68415496,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.0/crisp-0.13.0-win64.zip",
+              "digest": "sha256:0051abbd74f8a59d3c7d1bef389fde77c153c0ad2a62ba82dd1835e4849155da"
+            },
+            {
+              "name": "crisp-0.13.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.0/crisp-0.13.0-win64.zip.sha256",
+              "digest": "sha256:2d2b76486ca12a1aa9b501bb9e98c4e4d0570082047bba2ea0f38374d5872b09"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.0/crisp-update.sig",
+              "digest": "sha256:3198b7cbb3028aa67ae08293613511d376447d9cfb87175355f7e52572fde6ed"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.13.0/crisp-update.txt",
+              "digest": "sha256:c6e1854626f4061d212022e157874ddbb45bc610ab53f53707073ba77c4a12a8"
+            }
+          ]
+        },
+        {
+          "tag": "v0.12.0",
+          "name": "Crisp browser 0.12.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.12.0",
+          "publishedAt": "2026-12-18T16:50:37Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.12.0-win64.zip` (65.6 MB, 115 files, 178.2 MB unpacked)\n  SHA-256 `4c52f8b0df56d885d4fbd834ff417b615f8ad357dd7ebb70ebc25c5dc7da58b4`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.12.0\n\n- **The GPU process runs in a sandbox.** WebKit's GPU process, which draws every page from the commands page processes send it, now runs in its own app sandbox (an AppContainer with no permissions, separate from the page process's, so neither can open the other), in a job that allows it no other processes. Of 7 things an exploited process might try, it is blocked from all 7 (0 in 0.11.0): reading or writing your files, writing your registry, changing the browser's memory, taking its handles, starting programs and connecting to the network. WebKit patch 0025.\n- **All three WebKit processes are now sandboxed.** crisp-guard score: **96 of 100** with its 5-minute idle test (86 in 0.11.0). Sandbox 30 of 30, against Brave's 20; 0 servers contacted while idle.\n- Unchanged, measured: WebGL and the 2D canvas draw and read back (4 of 4 checks, before and after), the 30-site list (all pages load, YouTube plays), page speed, video and sound, HTTPS checks (11 of 12 as before). CPU on Wikipedia, measured back to back: 8.5 s per minute against 10.1 s for 0.11.0.\n\n## Known limits\n\n- The network process can still read your files (5 of 7 escape attempts blocked). Stopping that needs Windows' DNS lookups and the cookie key to come from the browser process; that is the next step.\n- No phishing or malware warnings, and revoked certificates are not detected.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay shows its error page on most visits; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.12.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.12.0-win64.zip",
+              "size": 68763763,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.12.0/crisp-0.12.0-win64.zip",
+              "digest": "sha256:4c52f8b0df56d885d4fbd834ff417b615f8ad357dd7ebb70ebc25c5dc7da58b4"
+            },
+            {
+              "name": "crisp-0.12.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.12.0/crisp-0.12.0-win64.zip.sha256",
+              "digest": "sha256:924096995a05c5298c1072e1f8574e5f29956c1fe70da4233bccbc2e29e7797d"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.12.0/crisp-update.sig",
+              "digest": "sha256:634ff44f64f80f49f5192bde21564d832b0acf33abfc6fc5087252bd12e4858f"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.12.0/crisp-update.txt",
+              "digest": "sha256:2e6423aa280aea1b7a2484dd3c614230f1b8ac869f5f6d70bdc0a4378efd1342"
+            }
+          ]
+        },
+        {
+          "tag": "v0.11.0",
+          "name": "Crisp browser 0.11.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.11.0",
+          "publishedAt": "2026-12-18T00:10:01Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.11.0-win64.zip` (65.6 MB, 115 files, 178.2 MB unpacked)\n  SHA-256 `5b5369662a40934d14774c922fd6a462f4a7aec97a6b7771536ae85534b16fbf`\n- Already on 0.9.0 or newer? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.11.0\n\n- **The network process runs in a sandbox.** WebKit's network process, which fetches every page and keeps your cookies, now runs at Low integrity in a job that allows it no other processes. Of 7 things an exploited process might try, it is blocked from 5 (0 in 0.10.0): writing your files, writing your registry, changing the browser's memory, taking its handles and starting programs. WebKit patch 0024.\n- **crisp-guard score: 86 of 100** with its 5-minute idle test (76 before). Sandbox 20 of 30, the same as Brave; 0 servers contacted while idle.\n- Unchanged, measured: HTTPS checks (11 of 12, 8 of 8 refused pages explained), encrypted cookies, ad blocking, video and sound, YouTube, the page sandbox (7 of 7 blocked), the 30-site list (all pages load; 28 of 29 graded working, eBay still on and off). HTTPS page loads, median of 5: 450, 546 and 418 ms on example.com, Wikipedia and w3.org, against 455, 565 and 436 ms in 0.10.0.\n- Crisp labels its profile folder Low integrity so the sandboxed network process can still keep cookies, cache and site storage there. Profiles from older versions are labelled on the first start.\n\n## Known limits\n\n- The network process can still read your files. Stopping that needs Windows' DNS lookups and the cookie key to come from the browser process; that is the next step. Other programs of yours that run at Low integrity can open the network process (before, any program of yours could).\n- The GPU process is not sandboxed.\n- No phishing or malware warnings, and revoked certificates are not detected.\n- Streamed video (Media Source) is H.264 and AAC only; no DRM video.\n- eBay shows its error page on most visits; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.11.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.11.0-win64.zip",
+              "size": 68762460,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.11.0/crisp-0.11.0-win64.zip",
+              "digest": "sha256:5b5369662a40934d14774c922fd6a462f4a7aec97a6b7771536ae85534b16fbf"
+            },
+            {
+              "name": "crisp-0.11.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.11.0/crisp-0.11.0-win64.zip.sha256",
+              "digest": "sha256:02f918cb53b082cb77a3a68044d59f6ed0d1eb7faff3dfdc1c3d99d93a515c3f"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.11.0/crisp-update.sig",
+              "digest": "sha256:3e49fb7d0246c73bb7ffb3365e9e3493d48e7ccecf20e8eba3560c7030d2e523"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.11.0/crisp-update.txt",
+              "digest": "sha256:675edab81293480da55b48e59e7452db71d704bc92a68ba3056ed29f9fe39703"
+            }
+          ]
+        },
+        {
+          "tag": "v0.10.0",
+          "name": "Crisp browser 0.10.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.10.0",
+          "publishedAt": "2026-12-17T21:04:31Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.10.0-win64.zip` (65.6 MB, 115 files, 178.2 MB unpacked)\n  SHA-256 `f6cf7815554c8c76ae1889a6e9f80121dd080b00b6b6db1e76cb95ceea8f7c6c`\n- Already on 0.9.0, 0.9.1 or 0.9.2? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.10.0\n\n- **YouTube plays.** Crisp now has Media Source Extensions, the way YouTube and many other sites stream video: the page hands the browser pieces of MP4 (H.264 video, AAC sound), which Crisp decodes inside the page sandbox, with the sound played by the browser process. Both YouTube pages on the site list play; before, they said \"Your browser can't play this video\". A 60 s run played 60.7 s of video in 60.6 s at 854x480, 30 frames per second, 0 frames dropped. WebKit patch 0022.\n- **Blurred backgrounds under a playing video no longer use several processor cores.** YouTube puts its player on a blurred copy of the thumbnail, and Crisp blurred it again for every video frame: 216.4 s of CPU per minute of playback. Crisp now keeps the blurred result until the blurred element changes: 20.8 s per minute, with the same frames played. A local test page with the same layout: 88.5 s per minute in 0.9.2, 11.1 s now, with no stale colours. WebKit patch 0023.\n- **Sites that ask which formats play smoothly** (`navigator.mediaCapabilities`) get a real answer instead of \"not supported\" for everything.\n- **Measured on the 30-site list from the engine trial:** 28 of 29 work (26 in 0.9.2; Brave 29). Still failing: eBay on most visits.\n- Unchanged: page speed (JavaScript 69 ms, page building 178 ms, within 0.9.2's range), the page sandbox (7 of 7 escape attempts blocked) and process protections. Idle CPU on Wikipedia: 7.0 s per minute (8.6 in 0.9.2).\n\n## Known limits\n\n- No phishing or malware warnings, and revoked certificates are not detected.\n- The GPU and network processes are not sandboxed (the page process is, in an AppContainer).\n- Streamed video (Media Source) is H.264 and AAC only, so YouTube plays at its H.264 qualities; VP9 and AV1 streams are next. No DRM video.\n- A YouTube tab uses about 1.7 GB across Crisp's processes (976 MB in the page process); not yet compared with Brave.\n- eBay shows its error page on most visits; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.10.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.10.0-win64.zip",
+              "size": 68754789,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.10.0/crisp-0.10.0-win64.zip",
+              "digest": "sha256:f6cf7815554c8c76ae1889a6e9f80121dd080b00b6b6db1e76cb95ceea8f7c6c"
+            },
+            {
+              "name": "crisp-0.10.0-win64.zip.sha256",
+              "size": 90,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.10.0/crisp-0.10.0-win64.zip.sha256",
+              "digest": "sha256:35a017515afefcf29b190586cce314eef0725115f4024357c626ce152efe74c2"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.10.0/crisp-update.sig",
+              "digest": "sha256:e7bf2a565e584bcd450eb774ccb16b931b4cdd84537a61599b6004dc064b1f98"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 238,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.10.0/crisp-update.txt",
+              "digest": "sha256:7bf9d32ffe45b402095008cd49dac95f1184c04fe54f07f7aba11362256f1845"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9.2",
+          "name": "Crisp browser 0.9.2",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.9.2",
+          "publishedAt": "2026-12-17T04:11:14Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.9.2-win64.zip` (65.3 MB, 115 files, 177.5 MB unpacked)\n  SHA-256 `1aceb592684679c8c893fdbbce8d1afd00b70729cf304bd279d370bb602262c2`\n- Already on 0.9.0 or 0.9.1? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\".\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.9.2\n\n- **WebM video plays.** Windows installs its VP9 decoder from the Microsoft Store, and Crisp's sandboxed page process could not see Store decoders (0 found inside the sandbox, 1 outside), so every WebM failed with \"format not supported\". Crisp now loads Microsoft's Store decoders (VP9, VP8, AV1, HEVC, MPEG-2, Vorbis, Theora) into the page process itself, so decoding still happens inside the sandbox. A VP9 + Opus test clip shows the right frames and plays its sound; Wikimedia Commons' VP9 video plays. WebKit patch 0021.\n- **Truthful answers about video formats.** Sites ask the browser which formats it plays. Crisp said \"probably\" for any codec in a known container, including H.266, which no Windows decoder handles; it now checks the decoders this PC has, and says \"maybe\" when a site names no codec.\n- **Text on sites with variable fonts has the right weight.** MDN, Proton, Notion and others drew all text hairline-thin, bold included. MDN's font measured 811.2 px at every weight; now 720.0 to 857.8 px across weights 100 to 900, within 0.5% of Brave. WebKit patch 0020.\n- **Crisp tells sites it runs on Windows 10 or 11** (\"Windows NT 10.0\") instead of Windows 8 (\"6.2\"). eBay refused every visit with the old string.\n- **Measured on the 30-site list from the engine trial:** 26 of 29 work (graded by eye from screenshots), one more than the WebKit build the trial picked (25); Brave 29. Still failing: two YouTube pages and eBay on most visits.\n- Unchanged: page speed (JavaScript 72 to 74 ms, page building 191 to 192 ms, against 0.9.1's 72 to 74 and 189 to 192, runs interleaved), the page sandbox (7 of 7 escape attempts blocked) and process protections. The first format question on a page takes about 8 ms longer (it reads the codec packages once); later ones are instant, as before.\n\n## Known limits\n\n- No phishing or malware warnings, and revoked certificates are not detected.\n- The GPU and network processes are not sandboxed (the page process is, in an AppContainer).\n- No YouTube (WebKit's Windows port has no Media Source Extensions) and no DRM video.\n- eBay shows its error page on most visits; the suspected cause is how WebKit's network code connects, not yet proven.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.9.2/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.9.2-win64.zip",
+              "size": 68461218,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.2/crisp-0.9.2-win64.zip",
+              "digest": "sha256:1aceb592684679c8c893fdbbce8d1afd00b70729cf304bd279d370bb602262c2"
+            },
+            {
+              "name": "crisp-0.9.2-win64.zip.sha256",
+              "size": 89,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.2/crisp-0.9.2-win64.zip.sha256",
+              "digest": "sha256:b453e762e9496938a5d476f04268fc9570eaf8e052f26d29e3eaaf8adab2897c"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.2/crisp-update.sig",
+              "digest": "sha256:312a572eb2d5fe3930aa799df427f934907907d2ef11ca07bd0cd0b738adee29"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 234,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.2/crisp-update.txt",
+              "digest": "sha256:4054c89cdaf259a44a4fa7d0f50842be88514eaf57d9a5eca0b138ef53f1822f"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9.1",
+          "name": "Crisp browser 0.9.1",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.9.1",
+          "publishedAt": "2026-12-17T01:14:26Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.9.1-win64.zip` (65.3 MB, 115 files, 177.4 MB unpacked)\n  SHA-256 `24a18ae73d1cb7111c22c64f790eb9dd342a8baffe7a81c37d81ee3ccf1206be`\n- Already on 0.9.0? Open the privacy dashboard (Privacy button or Ctrl+Shift+D) and press \"Check for updates\". 0.9.1 is the first update a copy can receive.\n- Otherwise, unpack the zip into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.9.1\n\n- **Pages with a small animation no longer keep your processor busy.** With a Wikipedia article open (its pulsing dot under the star), Crisp used 35.8 s of CPU per minute across its processes; now 8.6 s, 76% less (window 6.0 s to 1.4 s, page process 11.9 s to 5.6 s, graphics process 18.0 s to 1.6 s; `trial\\cpu-shell.ps1`, 60 s per page).\n- The cause was a WebKit bug (patch 0019): when a box's overflow was updated without a full layout, its new repaint area got the box's own offset added twice, so it never matched the old one and the whole box was repainted, twice. A 20 px spinning square repainted the whole page body on every frame (934,920 pixels); now it repaints 784.\n- Drawing is unchanged: animations stopped part way leave 0 stale pixels in 4 test layouts (`trial\\repaint-shell.ps1`, 5 of 5 checks), and a test page matches 0.9.0 pixel for pixel. Page speed is unchanged (JavaScript 72 ms, page building 184 ms, against 75 and 187 ms).\n- The window copies only the changed rows to the screen (patch 0018): 10% to 19% fewer processor cycles when the whole window repaints on every frame.\n\n## Known limits\n\n- No phishing or malware warnings, and revoked certificates are not detected.\n- The GPU and network processes are not sandboxed (the page process is, in an AppContainer).\n- No YouTube (WebKit's Windows port has no Media Source Extensions) and no DRM video.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.9.1/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.9.1-win64.zip",
+              "size": 68438226,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.1/crisp-0.9.1-win64.zip",
+              "digest": "sha256:24a18ae73d1cb7111c22c64f790eb9dd342a8baffe7a81c37d81ee3ccf1206be"
+            },
+            {
+              "name": "crisp-0.9.1-win64.zip.sha256",
+              "size": 89,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.1/crisp-0.9.1-win64.zip.sha256",
+              "digest": "sha256:60aeb659186e764d4f05a770d4fb2a7f258d58f7507f16133ae5b02df7756e0e"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.1/crisp-update.sig",
+              "digest": "sha256:24a24142953c5d309943f96002d1ba0db6b3de11d2ca94828be7c8fac3ea351c"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 234,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.1/crisp-update.txt",
+              "digest": "sha256:61dd28e068d231e604c235b265cc966db2a90c28598045bae2ed7644e9d7146e"
+            }
+          ]
+        },
+        {
+          "tag": "v0.9.0",
+          "name": "Crisp browser 0.9.0",
+          "url": "https://github.com/crisptech/crisp-browser/releases/tag/v0.9.0",
+          "publishedAt": "2026-12-16T20:14:27Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "Developer preview. **Do not sign in to real accounts with this release.** Do not enter passwords, bank or card details. Use it for public pages and test accounts only. The [security status table](https://github.com/crisptech/crisp-browser#security-status-read-before-use) in the README lists what is measured and what is missing.\n\n## Download and run\n\n- `crisp-0.9.0-win64.zip` (65.3 MB, 115 files, 177.4 MB unpacked)\n  SHA-256 `63a8f014a02fbd6537d13c76dc0d57fd85bee944c2d58bf9065e1eb8b506ca57`\n- Unpack it into a folder you own, such as Downloads or Documents, and run `crisp.exe`. Nothing is installed: settings, cookies and site data go to `%LOCALAPPDATA%\\Crisp\\Profile`. To remove Crisp, delete the unpacked folder and that profile folder.\n- Windows 10 or 11, 64-bit. Tested on Windows 11 Pro (build 26200) only, not yet on a second PC.\n- The zip is not code-signed yet, so Windows SmartScreen may warn before the first start (\"More info\", then \"Run anyway\").\n- `crisp-update.txt` and `crisp-update.sig` are for Crisp's updater. You do not need to download them.\n\n## New in 0.9.0\n\n- **Updates, only when you ask.** The privacy dashboard shows the version and build date and a \"Check for updates\" button. Crisp then fetches a small update file from the latest release here, checks its ECDSA P-256 signature against the key built into crisp.exe, downloads the zip, checks its size and SHA-256 and refuses entries outside the release's folder. The files are swapped when you restart or close Crisp, never under the running copy, and every move is undone if one fails. \"Restart now\" reopens the page you were on, and filter lists you added stay. Nothing is requested before you press the button.\n- Checked end to end on an unpacked zip (`trial\\update-shell.ps1`, 9 of 9): the shipped crisp.exe carries the signing key and shows the button; changed update files, changed zips and zips that climb out of their folder are refused; a 72.4 MB update is downloaded and checked in 0.66 s and the restart takes 0.40 s. crisp.exe grows by 88 KB (to 557,568 bytes); start time, memory and page speed are unchanged.\n- The status bar says when your Crisp is 30 days old or more (from the build date; no network).\n- 0.9.0 is the first version with the update key built in, so it is the first that can update itself. 0.8.0 and older need the new zip downloaded by hand.\n- The zip's entries now use forward slashes, as the zip format requires.\n\n## Known limits\n\n- No phishing or malware warnings, and revoked certificates are not detected.\n- The GPU and network processes are not sandboxed (the page process is, in an AppContainer).\n- No YouTube (WebKit's Windows port has no Media Source Extensions) and no DRM video.\n- WebKit is a development snapshot.\n\nFull history: [CHANGELOG.md](https://github.com/crisptech/crisp-browser/blob/v0.9.0/CHANGELOG.md).\n",
+          "assets": [
+            {
+              "name": "crisp-0.9.0-win64.zip",
+              "size": 68435566,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.0/crisp-0.9.0-win64.zip",
+              "digest": "sha256:63a8f014a02fbd6537d13c76dc0d57fd85bee944c2d58bf9065e1eb8b506ca57"
+            },
+            {
+              "name": "crisp-0.9.0-win64.zip.sha256",
+              "size": 89,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.0/crisp-0.9.0-win64.zip.sha256",
+              "digest": "sha256:167c75776da1c867c555781d3ee09e5266ed4253542df67dae9a4451b6052366"
+            },
+            {
+              "name": "crisp-update.sig",
+              "size": 128,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.0/crisp-update.sig",
+              "digest": "sha256:23b4d8cef733512b727ec7a9bdd13931532dc05c551356d01cce636290dc7b2e"
+            },
+            {
+              "name": "crisp-update.txt",
+              "size": 234,
+              "url": "https://github.com/crisptech/crisp-browser/releases/download/v0.9.0/crisp-update.txt",
+              "digest": "sha256:82672a737fbd579e30a4f8cf95d3c7cbe7adbfbfb5385f0968de78f02c9b5805"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "v0.17.1",
+        "v0.17.0",
+        "v0.16.0",
+        "v0.15.0",
+        "v0.14.0",
+        "v0.13.1",
+        "v0.13.0",
+        "v0.12.0",
+        "v0.11.0",
+        "v0.10.0",
+        "v0.9.2",
+        "v0.9.1",
+        "v0.9.0",
+        "v0.8.0",
+        "v0.7.0",
+        "v0.6.0",
+        "v0.5.1",
+        "v0.5.0",
+        "v0.4.0",
+        "v0.3.0",
+        "v0.2.0",
+        "v0.1.0",
+        "revoked-list"
+      ],
+      "issues": [],
+      "contributing": null
+    },
+    "duetport": {
+      "description": "YouTube Music and Spotify's web players in one Windows window. Unofficial, open source.",
+      "url": "https://github.com/crisptech/duetport",
+      "language": "Rust",
+      "license": "MIT",
+      "pushedAt": "2026-12-21T05:57:17Z",
+      "releases": [
+        {
+          "tag": "v0.8.0",
+          "name": "Duetport 0.8.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.8.0",
+          "publishedAt": "2026-12-21T06:16:20Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.8.0 - 2026-12-21\n\nSoundCloud as a third service, one heart, one volume center.\n\n- SoundCloud next to YouTube Music and Spotify: in the sidebar, search (a third column), Home (its card, picks and listening stats), the mixed queue, the player dock, the mini player, the tray and Windows media controls. Sign in with your own account in its page. A free account plays full songs with ads; songs that need SoundCloud Go+ are marked in the search results. SoundCloud shows no lyrics, and the lyrics panel says so. Tried on the real site (muted): 20 of 20 songs started, after a median 2.8 s and at most 5.3 s when no ad came first; 10 of 10 paused songs asked for again played from their start; 20 of 20 jumps landed within 0.01 s of the chosen place; 20 of 20 queue hand-offs in and out of SoundCloud went through (next song after a median 1.2 s into SoundCloud, 0.4 s from it into YouTube Music, 2.6 s into Spotify); its songs were paused at most 0.22 s before their end, and no site started a song of its own. Duetport's in-page **+** showed on all 45 playable song rows sampled, over no button or link.\n- A switch per service in Settings. A service that is off is not loaded at all and is gone from the sidebar, search, Home, the hearts and the volume center; you stay signed in to it. At least one stays on.\n- One heart in the dock and the mini player, in the color of the service that is playing. Point at it (or reach it with Tab) and the other services' hearts slide out to its left, over the song's title.\n- One speaker in the dock in place of a speaker per service. It is for the service in the dock (scroll on it to change that one's volume); click it for the volume center, with every service's mute, level and \"muted during an ad\".\n- Volume up to 200% for each service. Past 100% Duetport raises the page's own sound, and a limiter holds loud songs back to keep distortion down; at 100% or less the sound is untouched. Signal level measured on the real sites at 200%: YouTube Music and Spotify 2.1 times the page's own, SoundCloud 1.6 times on a song that was already near the maximum.\n- Home's **Your listening** has **Top albums** next to top artists and songs. Click a song there to play it again, or an artist or album to look it up in every service.\n- A hidden or minimised service no longer slows down after 5 minutes: Duetport switches off the browser engine's once-a-minute limit on hidden pages, which made SoundCloud stop between parts of a song. In 11 minutes minimised: no stops, against 5 before.\n- Fixed: a heart for another service found no songs. YouTube Music moved its like into each song's menu, and Spotify shows a song's like button only on a page that is drawn, which a hidden page is not (both seen 2026-12-20). It lists 5 matches on each site again (0 before).\n- Fixed: closing the list of matches and pressing a heart again right away could search forever, because the service's page was still stepping back. In a test of quick presses 5 of 10 lists found songs before, 20 of 20 now.\n- Fixed: the sleep timer's choices could be hidden behind a service's page. They now open inside the dock.\n\n134 unit tests and 199 built-in self-test checks pass (0.7.0: 129 and 141). Against 0.7.0 (median of 5 interleaved runs on the built-in test pages): with all three services on, the window is ready in 585 ms (495) and uses 324 MB private memory (285); with SoundCloud switched off, 538 ms and 299 MB. Idle CPU 0.02% (0.03%). On the real sites, idle and hidden for over 5 minutes, all three together take 0.08% (0.02% with the browser's limit on hidden pages still on). Installer 1.98 MB (1.94).\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.8.0_x64-setup.exe",
+              "size": 1981854,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.8.0/duetport_0.8.0_x64-setup.exe",
+              "digest": "sha256:103a798aa824de31faf675bc79b00bc5aaa7a474be8dff07aac46624236b8b18"
+            },
+            {
+              "name": "duetport_0.8.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.8.0/duetport_0.8.0_x64-setup.exe.sha256",
+              "digest": "sha256:20fdd922954f036a2203a8e2ce95b0e9035951eba625700407137339902feb02"
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.0",
+          "name": "Duetport 0.7.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.7.0",
+          "publishedAt": "2026-12-19T20:34:14Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.7.0 - 2026-12-19\n\nJump within Spotify songs.\n\n- The dock's progress bar now moves Spotify songs too: drag it, click on it, or use Left and Right for 5 seconds. Before, it only worked for YouTube Music. Duetport moves Spotify's own position slider, so it works while Spotify is paused or not on screen as well. Tried on the real site (muted): 20 of 20 jumps landed within 0.2 s of the chosen place and the song went on from there (or stayed paused). Spotify takes 0.5 to 0.7 s to get there.\n- During an ad the progress bar only shows progress, in both services. For YouTube Music it could be dragged during an ad before.\n\n129 unit tests and 141 built-in self-test checks pass (0.6.0: 129 and 134). Startup, idle CPU and memory are unchanged against 0.6.0 (median of 7 interleaved runs on the built-in test pages: window ready in 440 ms against 454, 0.01% CPU with both, 283 MB private memory against 293). Installer 1.94 MB, as before.\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.7.0_x64-setup.exe",
+              "size": 1941339,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.7.0/duetport_0.7.0_x64-setup.exe",
+              "digest": "sha256:05aabf9980d8282718e7b04c05efedc42bb953d51f5d36ec4111ec10cac1122a"
+            },
+            {
+              "name": "duetport_0.7.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.7.0/duetport_0.7.0_x64-setup.exe.sha256",
+              "digest": "sha256:bd0e7a433d5ef4f37c8e87db03ee4299677f0312cc130d69742c004a411f95a4"
+            }
+          ]
+        },
+        {
+          "tag": "v0.6.0",
+          "name": "Duetport 0.6.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.6.0",
+          "publishedAt": "2026-12-19T16:23:03Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.6.0 - 2026-12-19\n\nLyrics of the song playing, next to the page.\n\n- Lyrics: the microphone in the dock opens a panel with the playing song's lyrics, in the queue's place (beside the page, or over it in a window under 900 px wide). They come only from the service that plays the song, with its credit line. For Spotify songs the line being sung lights up and stays in view; scroll yourself and it stops following until you press **Follow the song**, and clicking a line jumps there. YouTube Music gives plain text without times, so there you scroll by hand. The panel follows the song, also when the queue goes from one service to the other, and says so when a service has no lyrics for a song, wants you to sign in (Spotify), plays an ad or does not answer.\n- Duetport reads lyrics only while the panel is open, keeps them in memory for the song playing, and never saves, logs or sends them. Closing the panel closes the lyrics it opened in the service's page.\n- Tried on the real sites (muted) with 10 songs in each service, every song a switch from one service to the other: the right lyrics, or the right \"no lyrics\" message, 20 of 20 times, after a median 1.0 s and at most 2.0 s. Spotify had lyrics for 8 of the 10, YouTube Music for 3 (it has none for most videos). Lines lit within 0.06 s of their time (Spotify's own highlight: 0.2 to 1.2 s late), and 6 of 6 jumps landed on their line.\n- The dock keeps all its buttons in sight down to the smallest window, also with a volume slider open. Under 920 px the sleep timer shows its time left in the tooltip only.\n- Fixed: after starting two Spotify songs right after each other, Spotify's page stayed on a song's page instead of going back to where you were.\n\n129 unit tests and 134 built-in self-test checks pass (0.5.1: 120 and 112). Against 0.5.1 (median of 5 interleaved runs on the built-in test pages): window ready in 465 ms (469), idle 0.05% CPU (0.04%), 223 MB private memory (223). With a song playing, the lyrics following it take 0.1 to 0.3% CPU more. Installer 1.94 MB (1.92).\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.6.0_x64-setup.exe",
+              "size": 1940200,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.6.0/duetport_0.6.0_x64-setup.exe",
+              "digest": "sha256:7dfefb433c24114eeb52df4f0bbcdb9f8f25c2cd332b618f59ab2cf3326100f5"
+            },
+            {
+              "name": "duetport_0.6.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.6.0/duetport_0.6.0_x64-setup.exe.sha256",
+              "digest": "sha256:50c346aa14c0cc5d44a1da1ba0fcc1c4f1735f44b98c52d358580c989b001d2f"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.1",
+          "name": "Duetport 0.5.1",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.5.1",
+          "publishedAt": "2026-12-19T08:21:52Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.5.1 - 2026-12-19\n\nSpotify songs start again. Spotify changed its web player on 2026-12-19, which broke parts of 0.5.0.\n\n- Fixed: Spotify songs started from Duetport (the queue, \"Jump back in\", search results) often did not play, or stopped after a second. Spotify now starts a song by itself when its page opens, so Duetport's own press on Play came on top of it. Duetport now presses Play only when Spotify has not started the song after 4 seconds, and never a button that would pause. Tried on the real site (muted) with 20 queued songs each: 20 of 20 played on, against 10 of 20 with 0.5.0 (first song after launch 5 of 5 against 0 of 5, after a YouTube Music song 10 of 10 against 5 of 10, after another Spotify song 5 of 5 with both). Songs began after a median 1.9 s, at most 5.1 s.\n- Fixed: for the song playing in Spotify, the green heart and the **+** in the dock and the mini player did nothing, and new Spotify songs were missing from \"Jump back in\". Spotify had renamed that part of its page and taken the song's link out of it.\n- A queued song that stops by itself in its first 5 seconds gets Play pressed again, at most twice, and never after you paused it. A Spotify song that has not started after 9 seconds, for example because Spotify was still loading, is asked for once more.\n\n120 unit tests and 112 built-in self-test checks pass (0.5.0: 119 and 105). Installer 1.92 MB, as before.\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.5.1_x64-setup.exe",
+              "size": 1923206,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.5.1/duetport_0.5.1_x64-setup.exe",
+              "digest": "sha256:03fa024dc7e503f10c6c288e458f5d4bd2f8eeb0d706df8f2886598bf0785c5d"
+            },
+            {
+              "name": "duetport_0.5.1_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.5.1/duetport_0.5.1_x64-setup.exe.sha256",
+              "digest": "sha256:f51b0fdbf5dad560c8a69b91f6d3edf2aa2c3aec1a7e9b14a91704f3426cbd12"
+            }
+          ]
+        },
+        {
+          "tag": "v0.5.0",
+          "name": "Duetport 0.5.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.5.0",
+          "publishedAt": "2026-12-19T04:17:08Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.5.0 - 2026-12-18\n\nOne queue for both services, a sleep timer and song pop-ups.\n\n- Queue songs from YouTube Music and Spotify in any mix and they play one after another, each in its own service. Near the end of a song Duetport pauses it (about 0.1 s early, so the service does not start a song of its own) and starts the next queued song in whichever service it is from. The window stays where you are; only the dock changes. Add songs with the **+** next to a song in the search results (or Shift+Enter), the **+** in the dock or the mini player for the song playing, or the round **+** Duetport shows on a song row when you point at it inside YouTube Music or Spotify (search, album and playlist pages). The queue button in the dock opens the queue beside the page (or over it in a window under 900 px wide): drag or Alt+Up/Down to reorder, remove, shuffle, clear, or click a song to play it now. A song you start yourself plays at once and the queue goes on after it; Next goes to the queue while songs wait. When the queue runs out, the service playing carries on with its own picks. Ads are never cut: a queued song waits until the ad is over. The queue (up to 200 songs) is kept when you quit. Tried on the real sites (muted): 13 song ends were paused 0.09 to 0.12 s early (mean 0.105 s) and no site started a song of its own after one; from that pause to the next song playing took a median 0.33 s (at most 0.47 s) into YouTube Music and 1.54 s (at most 1.93 s) into Spotify, 6 hand-offs each way; a 16 s YouTube Music ad met on the way played in full. One Spotify track of 7 never played in Spotify's web player (its page showed Pause but made no sound, also when retried); the queue skips such a song after 20 s and says so. Duetport's in-page **+** showed inside the row, over no button or link, and added the right song on 145 of 145 song rows (YouTube Music 111, Spotify 34).\n- Sleep timer: the moon in the dock pauses playback in 15, 30, 45 or 60 minutes, or at the end of the song playing. The dock shows the time left.\n- Song pop-ups (Settings, off by default): when the song changes while Duetport is minimised, in the tray or behind other windows, Windows shows a small silent notice with the song, its artist and artwork. Clicking it brings Duetport back. Never for ads, and none while the mini player is open. For the artwork Duetport copies the song's picture from the service's own image server into a small cache (the last 8), because Windows only shows local pictures in notifications.\n- Fixed: starting a Spotify song from Duetport less than a moment after another one could play the earlier song again, because Duetport pressed the previous track's Play button before Spotify drew the new one.\n\nMeasured on Windows 11, WebView2 159, against 0.4.1 (median of 5 interleaved runs on the built-in test pages): startup unchanged (window ready 481 ms vs 482 ms), idle 0.06% CPU vs 0.07% and 218.7 MB private memory vs 218.8 MB. Installer 1.92 MB (0.4.1: 1.88 MB). 119 unit tests and 105 built-in self-test checks pass (0.4.1: 96 and 84).\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.5.0_x64-setup.exe",
+              "size": 1920531,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.5.0/duetport_0.5.0_x64-setup.exe",
+              "digest": "sha256:dfd09a57fb8a044e53b7da9adfa007c618ee3634dac5e59d9e8e45f41c764f87"
+            },
+            {
+              "name": "duetport_0.5.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.5.0/duetport_0.5.0_x64-setup.exe.sha256",
+              "digest": "sha256:7a616f51669562b8810ce878999eb5aebbbe4732e70a71472e214931a598d881"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4.1",
+          "name": "Duetport 0.4.1",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.4.1",
+          "publishedAt": "2026-12-18T17:05:48Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.4.1 - 2026-12-18\n\nLiking a song on Spotify from the list works again.\n\n- Fixed: the green heart's list often said \"No songs found on Spotify\" for songs Spotify has. Spotify now shows a song's like button only while the pointer is over its row, and Duetport waited for buttons that never appeared. Duetport now has each row draw its button (nothing is pressed) and waits up to 2.5 s for them. On the real site, 27 of 27 song rows for a search showed their like button (0 before); in the built-in checks the list shows 3 of 3 matches in 2.2 s (0 before) and a picked match is liked in 1.2 s.\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.4.1_x64-setup.exe",
+              "size": 1882513,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.4.1/duetport_0.4.1_x64-setup.exe",
+              "digest": "sha256:9d91a56814406d6a4fd61ec22a7e01df10645a6ee12ba273fe820dff4d20d76c"
+            },
+            {
+              "name": "duetport_0.4.1_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.4.1/duetport_0.4.1_x64-setup.exe.sha256",
+              "digest": "sha256:38902652a733d6daf8e89a6820c9f559b28679c1c2298c012e6a117b07278825"
+            }
+          ]
+        },
+        {
+          "tag": "v0.4.0",
+          "name": "Duetport 0.4.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.4.0",
+          "publishedAt": "2026-12-18T04:38:14Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.4.0 - 2026-12-17\n\nLike songs in either service from the player.\n\n- Like songs from the player dock and the mini player: a red heart for YouTube Music and a green one for Spotify. The heart of the service that is playing likes the song there with the site's own like button. The other heart searches the other service for the song (without \"Official Video\", \"ft. ...\" and the like) and lists its top 5 song matches, already-liked ones marked; you pick one and it is added to your liked songs there, or edit the search words. A filled heart means the song is liked in that service. Nothing is liked without your pick, and Duetport never removes a like. Tried on the real sites: YouTube Music showed the like 0.17 s after the press, Spotify listed 5 matches in 2.0 s and showed the picked like 0.25 s after the press, and both likes were still there after a reload.\n- The player dock is evenly spaced: 12 px between the dock and the window edges, the page above it, the artwork and the play button on every side (the play button was 4 px from the dock's edge). The play button is a little smaller (42 px, was 46).\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.4.0_x64-setup.exe",
+              "size": 1881863,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.4.0/duetport_0.4.0_x64-setup.exe",
+              "digest": "sha256:e62ea45f0317b666736b4e3a28046a7751c404b88e8e7b71ce3989919ba22caa"
+            },
+            {
+              "name": "duetport_0.4.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.4.0/duetport_0.4.0_x64-setup.exe.sha256",
+              "digest": "sha256:bbc363e8f337aac558a48208b14753a37b020f7fbb511fb7a44ce3445cddf049"
+            }
+          ]
+        },
+        {
+          "tag": "v0.3.0",
+          "name": "Duetport 0.3.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.3.0",
+          "publishedAt": "2026-12-17T10:53:05Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.3.0 - 2026-12-17\n\nA new look, a Home page and Skip ad.\n\n- New look: YouTube Music is red and white and Spotify is green and black throughout, each shown as a small record that spins while it plays. The app icon is a red and a green disc that overlap in yellow. The player became a floating dock with more room (96 px instead of 72, bigger artwork, a soft glow from the artwork) tinted in the playing service's color. The mini player and settings match.\n- Home: Duetport now opens on Home, with one card per service (what it is playing and its own play button), Jump back in (songs you played lately in either service; one click plays them again and Home stays up), Your listening (time this week or all time, split by service, top 5 artists and songs) and picks read from each service's own home page.\n- Search lives at the top of Home (Ctrl+K as before) and was reworked: both result lists scroll as one page with a single slim scrollbar instead of one per list, the first result of each service is shown larger, chips filter by songs, albums, artists, playlists or podcasts, and the arrow keys move through results. Home fills the space when the box is empty.\n- Skip ad: when a YouTube Music ad shows its own Skip button, the dock and the mini player show Skip ad, so you notice it while looking at Spotify or Home. Clicking it tries YouTube's Skip button; YouTube ignores presses that do not come from you (3 of 3 real ads), so Duetport then brings up the YouTube Music page with the ad (1.25 s after the click) for you to press Skip there, and returns you to where you were when the ad ends. Duetport never skips or blocks an ad by itself, and the button only shows when YouTube offers Skip.\n- Volume for each service: hover over a service's speaker in the dock for its own volume slider (the mouse wheel works too); clicking the speaker still mutes. Duetport's level scales the site's own volume, so the site's slider keeps working, and each level is remembered. Turning up a muted service unmutes it.\n- Listening history (on by default) feeds Jump back in and Your listening. It is kept only on this PC in `history.json` (at most 5000 plays), never sent anywhere, and can be turned off or cleared in Settings.\n- Jump within a song: the dock's progress bar can be dragged (or moved with the arrow keys) for YouTube Music. Spotify's web player does not take jumps from outside, so its bar only shows progress.\n- When a service's page can't be reached, Duetport says \"Couldn't load YouTube Music. Check your connection.\" with a Try again button (in the main area and on Home) instead of showing \"Loading\" forever; the dock stops showing the song from the page that is gone.\n- Easier to use: the smallest window (720 x 460) now keeps the whole dock on screen (it was cut off by 38 px), with the sidebar showing icons only; fainter text is easier to read (contrast 5.0:1, was 3.6:1); the filter chips and This week / All time move with the arrow keys; song titles, artists and stats can be selected and copied from a small right-click menu; on a touch screen the first tap on a speaker opens its volume slider; under a minute of listening shows seconds (\"5 s\"), with a note on when a song counts as a play. The \"Good evening\" greeting is gone.\n- Fixed: on a fresh start, playing a service from Home (without opening it first) could show \"playing\" while the song sat at 0:00, because the web engine holds back loading sound in a page that was never on screen. Duetport now lets the page load its player (the song moves 1 s per second from the first second; it stayed at 0:00 for 7 s and more before).\n\nMeasured on Windows 11, WebView2 159, against 0.2.0 (median of 3 interleaved runs on the built-in test pages): startup unchanged (window ready 504 ms vs 495 ms); idle on Home 0.07% CPU vs 1.5% and 221 MB private memory vs 276 MB, because Home keeps both service pages off screen (with a service on screen, expect 0.2.0's numbers). On the real sites, search from Home shows first results in 0.8 to 1.4 s, and both services' home picks arrive within 4 to 9 s of launch. Installer 1.86 MB (0.2.0: 1.80 MB). 88 unit tests and 74 built-in self-test checks pass.\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.3.0_x64-setup.exe",
+              "size": 1862505,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.3.0/duetport_0.3.0_x64-setup.exe",
+              "digest": "sha256:b768f7dd47107fdfff2d0e5731b9f029bad53f3c9f95f23cedcb64f90971f78e"
+            },
+            {
+              "name": "duetport_0.3.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.3.0/duetport_0.3.0_x64-setup.exe.sha256",
+              "digest": "sha256:b831bd77eb9fbf20e9d2bca03402dcf1b7f27343ead6e7f42dc2c029102f013a"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "Duetport 0.2.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.2.0",
+          "publishedAt": "2026-12-17T01:44:02Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.2.0 - 2026-12-16\n\nSearch both services from one box.\n\n- Search both services at once, as you type: one search box (sidebar or Ctrl+K) shows YouTube Music's and Spotify's own results side by side and keeps them updated while you type; no Enter needed. On the real sites, results for what is typed so far appear about 1 to 1.5 s after the first key, and the final list 1.1 to 1.5 s after the last. Explicit songs show the services' E mark. Picking a song plays it in its service; albums, artists and playlists open there. Playback keeps going while you search.\n- Searches go to each service's own search page, the same as typing there. Duetport does not store or log what you search for (its log records only how many characters a query had).\n\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.2.0_x64-setup.exe",
+              "size": 1800599,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.2.0/duetport_0.2.0_x64-setup.exe",
+              "digest": "sha256:fc98ed7d465a836279dc4e736907afc458de0b8709a1144b90f0f43645b52d37"
+            },
+            {
+              "name": "duetport_0.2.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.2.0/duetport_0.2.0_x64-setup.exe.sha256",
+              "digest": "sha256:4bf274fd0e8345eaa7a58c83dc66308be184964ef2c8b1f87ff7c8b5358ed874"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "Duetport 0.1.0",
+          "url": "https://github.com/crisptech/duetport/releases/tag/v0.1.0",
+          "publishedAt": "2026-12-16T20:01:37Z",
+          "prerelease": false,
+          "draft": false,
+          "body": "## 0.1.0 - 2026-12-16\n\nFirst release: the shell.\n\n- YouTube Music and Spotify's web player in one window, switched from a sidebar. Both stay loaded and signed in; the hidden one keeps playing.\n- One now-playing bar for whichever service is playing, with artwork, progress, play/pause, next and previous.\n- Starting playback in one service pauses the other.\n- One Windows media-controls entry and media-key support that follow the playing service.\n- Mute either service from the bar without touching the other.\n- Optional \"Mute ads\" setting (off by default): mutes a service while it plays an ad. Ads are never blocked or skipped.\n- Tray icon with play/pause, next, previous, mini player and quit; optional \"close button hides to tray\".\n- Always-on-top mini player.\n- Light restyle of each service's page, with an off switch.\n- Daily update check against GitHub releases (only tells you; can be turned off).\n- Per-user installer; sign-ins and settings stay in `%LOCALAPPDATA%\\Duetport` and survive uninstalling.\n- `--selftest` runs the built-in checks against local stand-in pages; `--fixture` opens those pages; `--profile` picks another data folder.\n\nMeasured on Windows 11, WebView2 159: both services' pages running 0.72 s after launch (median of 5 runs); 823 MB private memory for both sites vs 913 MB in Edge with the same two sites (about 10% less, median of 3, 30 s after launch); installer 1.7 MB, 1.5 MB installed; 52 unit tests and 33 built-in self-test checks pass.\n\n",
+          "assets": [
+            {
+              "name": "duetport_0.1.0_x64-setup.exe",
+              "size": 1779738,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.1.0/duetport_0.1.0_x64-setup.exe",
+              "digest": "sha256:8f9f1ddb74380c0ce47ad0d4c090a9eacfd3704f99bb409991a93aeff8ffb842"
+            },
+            {
+              "name": "duetport_0.1.0_x64-setup.exe.sha256",
+              "size": 96,
+              "url": "https://github.com/crisptech/duetport/releases/download/v0.1.0/duetport_0.1.0_x64-setup.exe.sha256",
+              "digest": "sha256:0ae7c6f514b452bca582921046e7323492c917e05721a9db984ab1bcd8140d57"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "v0.8.0",
+        "v0.7.0",
+        "v0.6.0",
+        "v0.5.1",
+        "v0.5.0",
+        "v0.4.1",
+        "v0.4.0",
+        "v0.3.0",
+        "v0.2.0",
+        "v0.1.0"
+      ],
+      "issues": [],
+      "contributing": null
+    },
     "packport": {
       "description": "Read RAR, 7z, ZIP, CAB, WIM, ISO, UDF, disk images and more, and write RAR, WIM, .Z and CPIO, in pure Python. No 7-Zip, no dependencies.",
       "url": "https://github.com/crisptech/packport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-11T20:36:40Z",
+      "pushedAt": "2026-12-12T22:19:08Z",
       "releases": [
         {
           "tag": "v0.4.0",
@@ -1033,18 +1735,6 @@
       ],
       "issues": [
         {
-          "number": 8,
-          "title": "packport writes `.Z` and `.tar.Z` but can't open them",
-          "url": "https://github.com/crisptech/packport/issues/8",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-12-07T00:49:31Z",
-          "assigned": false
-        },
-        {
           "number": 7,
           "title": "`packport --list` stops with a traceback on a file name the console's code page can't show",
           "url": "https://github.com/crisptech/packport/issues/7",
@@ -1081,18 +1771,6 @@
           "assigned": false
         },
         {
-          "number": 4,
-          "title": "Read ZIP's Reduce and PKWARE DCL Implode methods",
-          "url": "https://github.com/crisptech/packport/issues/4",
-          "labels": [
-            "enhancement",
-            "help wanted"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:43:06Z",
-          "assigned": false
-        },
-        {
           "number": 3,
           "title": "Read LZFSE and LZVN compression (ULFO DMGs and macOS-compressed files)",
           "url": "https://github.com/crisptech/packport/issues/3",
@@ -1115,18 +1793,6 @@
           "comments": 0,
           "createdAt": "2026-11-25T13:42:57Z",
           "assigned": false
-        },
-        {
-          "number": 1,
-          "title": "Read LZO-compressed squashfs images",
-          "url": "https://github.com/crisptech/packport/issues/1",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:42:52Z",
-          "assigned": false
         }
       ],
       "contributing": "https://github.com/crisptech/packport/blob/main/CONTRIBUTING.md"
@@ -1136,7 +1802,7 @@
       "url": "https://github.com/crisptech/bookport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-11T19:30:19Z",
+      "pushedAt": "2026-12-14T22:00:14Z",
       "releases": [
         {
           "tag": "v0.4.0",
@@ -1217,42 +1883,6 @@
       ],
       "issues": [
         {
-          "number": 16,
-          "title": "RTF: Word's lists are read as plain paragraphs, and lists are written as plain paragraphs",
-          "url": "https://github.com/crisptech/bookport/issues/16",
-          "labels": [
-            "enhancement",
-            "help wanted"
-          ],
-          "comments": 0,
-          "createdAt": "2026-12-07T00:49:20Z",
-          "assigned": false
-        },
-        {
-          "number": 13,
-          "title": "Text files in other code pages turn to mojibake, and neither convert() nor the command line can name the encoding",
-          "url": "https://github.com/crisptech/bookport/issues/13",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-12-07T00:49:03Z",
-          "assigned": false
-        },
-        {
-          "number": 12,
-          "title": "Text formats link to pictures that were never written, and the command line can't turn them on",
-          "url": "https://github.com/crisptech/bookport/issues/12",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-12-07T00:48:58Z",
-          "assigned": false
-        },
-        {
           "number": 7,
           "title": "Right-to-left paragraphs lose their direction in DOCX, ODT and RTF, both ways",
           "url": "https://github.com/crisptech/bookport/issues/7",
@@ -1289,18 +1919,6 @@
           "assigned": false
         },
         {
-          "number": 2,
-          "title": "Read JPEG 2000 pictures in PDFs when Pillow is installed",
-          "url": "https://github.com/crisptech/bookport/issues/2",
-          "labels": [
-            "enhancement",
-            "good first issue"
-          ],
-          "comments": 0,
-          "createdAt": "2026-11-25T13:42:24Z",
-          "assigned": false
-        },
-        {
           "number": 1,
           "title": "Read JBIG2 pictures in PDFs",
           "url": "https://github.com/crisptech/bookport/issues/1",
@@ -1320,7 +1938,7 @@
       "url": "https://github.com/crisptech/pixport",
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-09T22:17:56Z",
+      "pushedAt": "2026-12-14T22:00:17Z",
       "releases": [
         {
           "tag": "v0.2.0",
@@ -1676,9 +2294,725 @@
         }
       ],
       "contributing": null
+    },
+    "srcds-arm": {
+      "description": "Run a Counter-Strike: Source dedicated server on ARM64 Linux or a Windows PC, with an admin panel, FastDL and health checks",
+      "url": "https://github.com/crisptech/srcds-arm",
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-13T18:03:11Z",
+      "releases": [],
+      "tags": [
+        "v0.4.0",
+        "v0.3.0",
+        "v0.2.0"
+      ],
+      "issues": [],
+      "contributing": null
+    },
+    "crisp-jailbreak": {
+      "description": "Jailbreak add-on for CS:S servers: warden laser, map vote and rock the vote, Discord reports, CT bans, last guard adrenaline and website stats",
+      "url": "https://github.com/crisptech/crisp-jailbreak",
+      "language": "SourcePawn",
+      "license": "MIT",
+      "pushedAt": "2026-12-13T18:03:16Z",
+      "releases": [],
+      "tags": [
+        "v0.3.0",
+        "v0.2.0",
+        "v0.1.1"
+      ],
+      "issues": [],
+      "contributing": null
     }
   },
   "pulls": [
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 186,
+      "title": "Sign, notarize and check the macOS build in Desktop builds",
+      "url": "https://github.com/erkamyaman/rustify/pull/186",
+      "mergedAt": "2026-12-21T07:18:27Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 185,
+      "title": "Add a Java example that replays Math.round with a local adapter",
+      "url": "https://github.com/erkamyaman/rustify/pull/185",
+      "mergedAt": "2026-12-21T07:18:27Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 603,
+      "title": "fix(ideas): hide the password given to curl with -u or --user",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/603",
+      "mergedAt": "2026-12-21T07:15:32Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 602,
+      "title": "fix(ideas): read password: or token: followed by a sentence as text, not a secret",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/602",
+      "mergedAt": "2026-12-21T07:15:32Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 601,
+      "title": "fix(ideas): keep a link or path with a number in it instead of redacting it",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/601",
+      "mergedAt": "2026-12-21T07:15:32Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 184,
+      "title": "Check free space before copying a project, without a new dependency",
+      "url": "https://github.com/erkamyaman/rustify/pull/184",
+      "mergedAt": "2026-12-21T07:18:27Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 692,
+      "title": "Report crypto-js progressive MD5 and SHA-1 hashers in code.weak-hash",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/692",
+      "mergedAt": "2026-12-21T07:20:11Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 147,
+      "title": "Check the packaged app includes all runtime assets",
+      "url": "https://github.com/erkamyaman/rustify/pull/147",
+      "mergedAt": "2026-12-20T10:30:05Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 145,
+      "title": "Exercise the Python replay fixture in CI",
+      "url": "https://github.com/erkamyaman/rustify/pull/145",
+      "mergedAt": "2026-12-20T10:30:05Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 144,
+      "title": "Run the TypeScript example as a CI smoke test",
+      "url": "https://github.com/erkamyaman/rustify/pull/144",
+      "mergedAt": "2026-12-20T10:30:06Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 590,
+      "title": "feat(agents): run a second account of claude or codex with like and config_dir (#470)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/590",
+      "mergedAt": "2026-12-20T09:24:15Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 143,
+      "title": "Let users set a workload timeout for whole-app ports",
+      "url": "https://github.com/erkamyaman/rustify/pull/143",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 142,
+      "title": "Show which executable a coding tool name resolves to",
+      "url": "https://github.com/erkamyaman/rustify/pull/142",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 141,
+      "title": "Warn about an unsupported Rust Anything version on the Tools page",
+      "url": "https://github.com/erkamyaman/rustify/pull/141",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 140,
+      "title": "Check for a working Rust toolchain before a build",
+      "url": "https://github.com/erkamyaman/rustify/pull/140",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 139,
+      "title": "Show the recorded HTTP method and route coverage",
+      "url": "https://github.com/erkamyaman/rustify/pull/139",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 138,
+      "title": "Keep the selected coding tool between sessions by opt-in",
+      "url": "https://github.com/erkamyaman/rustify/pull/138",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 137,
+      "title": "Preview TASK.md before manual handoff",
+      "url": "https://github.com/erkamyaman/rustify/pull/137",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 130,
+      "title": "Stop the running step on Linux by sending kill -s TERM to the process group",
+      "url": "https://github.com/erkamyaman/rustify/pull/130",
+      "mergedAt": "2026-12-18T19:24:42Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 129,
+      "title": "Show a concise compiler diagnostic when a Rust build fails",
+      "url": "https://github.com/erkamyaman/rustify/pull/129",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 128,
+      "title": "Distinguish manual handoff from automated adapters in the tool picker",
+      "url": "https://github.com/erkamyaman/rustify/pull/128",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 127,
+      "title": "Check contrast for muted text and disabled controls",
+      "url": "https://github.com/erkamyaman/rustify/pull/127",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 126,
+      "title": "Respect reduced motion in the running indicator",
+      "url": "https://github.com/erkamyaman/rustify/pull/126",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 125,
+      "title": "Add a Show whitespace toggle to replay mismatch reports",
+      "url": "https://github.com/erkamyaman/rustify/pull/125",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 124,
+      "title": "Flag cases files written for the other migration mode",
+      "url": "https://github.com/erkamyaman/rustify/pull/124",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 123,
+      "title": "Explain an HTTP server that exits early or ignores PORT",
+      "url": "https://github.com/erkamyaman/rustify/pull/123",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 122,
+      "title": "Show exit status and output differences separately in replay mismatches",
+      "url": "https://github.com/erkamyaman/rustify/pull/122",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 121,
+      "title": "Validate JSONL cases file syntax before recording",
+      "url": "https://github.com/erkamyaman/rustify/pull/121",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 120,
+      "title": "Publish SHA256SUMS for the desktop build archives",
+      "url": "https://github.com/erkamyaman/rustify/pull/120",
+      "mergedAt": "2026-12-20T10:30:05Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 119,
+      "title": "Add a first-contribution walkthrough for desktop UI changes",
+      "url": "https://github.com/erkamyaman/rustify/pull/119",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 118,
+      "title": "Test HTTP server replay for a match, a changed status and server teardown",
+      "url": "https://github.com/erkamyaman/rustify/pull/118",
+      "mergedAt": "2026-12-20T11:35:02Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 117,
+      "title": "Check relative links and heading anchors in tracked Markdown",
+      "url": "https://github.com/erkamyaman/rustify/pull/117",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 116,
+      "title": "Check that the bundled Rust Anything version is pinned the same everywhere",
+      "url": "https://github.com/erkamyaman/rustify/pull/116",
+      "mergedAt": "2026-12-20T11:50:37Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 114,
+      "title": "Explain a Git LFS pointer used as the cases file",
+      "url": "https://github.com/erkamyaman/rustify/pull/114",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 113,
+      "title": "Name Git submodules that are empty in the project copy",
+      "url": "https://github.com/erkamyaman/rustify/pull/113",
+      "mergedAt": "2026-12-18T21:24:08Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 112,
+      "title": "Recheck the approved commit before copying",
+      "url": "https://github.com/erkamyaman/rustify/pull/112",
+      "mergedAt": "2026-12-20T09:43:44Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 111,
+      "title": "Cover linked Git worktrees in the project copy",
+      "url": "https://github.com/erkamyaman/rustify/pull/111",
+      "mergedAt": "2026-12-18T20:57:59Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 110,
+      "title": "Clone the project from a plain Windows path so runs start on Windows",
+      "url": "https://github.com/erkamyaman/rustify/pull/110",
+      "mergedAt": "2026-12-18T21:23:52Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 49,
+      "title": "Add text marks to the workflow stage strip so status reads without color",
+      "url": "https://github.com/erkamyaman/rustify/pull/49",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 48,
+      "title": "Add a Copy summary action that shares only stage, counts and speed",
+      "url": "https://github.com/erkamyaman/rustify/pull/48",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 47,
+      "title": "Read run.log progress incrementally instead of re-reading its tail on every poll",
+      "url": "https://github.com/erkamyaman/rustify/pull/47",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 46,
+      "title": "Name missing, malformed and incomplete report.json files instead of hiding them",
+      "url": "https://github.com/erkamyaman/rustify/pull/46",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 45,
+      "title": "Show when performance was never measured",
+      "url": "https://github.com/erkamyaman/rustify/pull/45",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 44,
+      "title": "Show generated and observed call counts with a warning when none were captured",
+      "url": "https://github.com/erkamyaman/rustify/pull/44",
+      "mergedAt": "2026-12-18T06:47:35Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 43,
+      "title": "Show the first replay mismatch with expected and actual values",
+      "url": "https://github.com/erkamyaman/rustify/pull/43",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 42,
+      "title": "Open the run folder from the result on every platform",
+      "url": "https://github.com/erkamyaman/rustify/pull/42",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 41,
+      "title": "Preview the parsed workload command before approval",
+      "url": "https://github.com/erkamyaman/rustify/pull/41",
+      "mergedAt": "2026-12-18T06:47:35Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 40,
+      "title": "Explain why a newly initialized repository cannot run",
+      "url": "https://github.com/erkamyaman/rustify/pull/40",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 39,
+      "title": "Show the tested commit and warn about uncommitted changes",
+      "url": "https://github.com/erkamyaman/rustify/pull/39",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 38,
+      "title": "Check the selected language runtime before starting a run",
+      "url": "https://github.com/erkamyaman/rustify/pull/38",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/rustify",
+      "number": 37,
+      "title": "Run formatting, Clippy and tests on pull requests",
+      "url": "https://github.com/erkamyaman/rustify/pull/37",
+      "mergedAt": "2026-12-18T06:47:34Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 469,
+      "title": "fix(markdown): skip archive folders below a notes folder",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/469",
+      "mergedAt": "2026-12-16T14:23:53Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 468,
+      "title": "fix(markdown): read a heading without its emphasis marks and wiki link brackets",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/468",
+      "mergedAt": "2026-12-16T14:22:38Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 467,
+      "title": "fix(notes): leave Bear out when sqlite3 fails",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/467",
+      "mergedAt": "2026-12-16T14:21:38Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 466,
+      "title": "fix(trackers): drop HTML comments from issue idea text",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/466",
+      "mergedAt": "2026-12-16T14:20:40Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 465,
+      "title": "fix(night): leave the empty brackets out of the mining line",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/465",
+      "mergedAt": "2026-12-16T14:19:40Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 464,
+      "title": "fix(night): end a night with nothing to work on without good morning",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/464",
+      "mergedAt": "2026-12-16T14:18:35Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 463,
+      "title": "fix(night): list the prompt and pinned tasks in a dry run",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/463",
+      "mergedAt": "2026-12-16T14:17:29Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 462,
+      "title": "fix(run): name a relative --out folder by its full path",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/462",
+      "mergedAt": "2026-12-16T14:16:23Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 461,
+      "title": "fix(usage): draw the usage bar from the weekly number when it is the only one",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/461",
+      "mergedAt": "2026-12-16T14:15:23Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 460,
+      "title": "fix(agents): require a reached limit after \"quota limit\" for gemini, qwen and agy",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/460",
+      "mergedAt": "2026-12-16T14:14:25Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 459,
+      "title": "fix(night): pick the work without tools that write, run commands or reach the web",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/459",
+      "mergedAt": "2026-12-16T14:13:27Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 458,
+      "title": "docs(readme): say which agents are blocked or sandboxed and that Codex has network",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/458",
+      "mergedAt": "2026-12-16T14:12:23Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 457,
+      "title": "fix(agents): keep a built-in agent's own session folders on `sessions = []`",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/457",
+      "mergedAt": "2026-12-16T14:11:15Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 456,
+      "title": "fix(config): mark a missing agent sessions folder as not found",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/456",
+      "mergedAt": "2026-12-16T14:10:07Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 455,
+      "title": "fix(sources): read plain list items in an Obsidian [!todo] callout",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/455",
+      "mergedAt": "2026-12-16T14:09:12Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 454,
+      "title": "fix(config): refuse first_pick = 0 in run and config",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/454",
+      "mergedAt": "2026-12-16T14:08:15Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 453,
+      "title": "fix(org): drop footnote references from idea text",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/453",
+      "mergedAt": "2026-12-16T14:07:14Z"
+    },
+    {
+      "repo": "jeessy2/ddns-go",
+      "number": 1793,
+      "title": "fix: pick the bound interface address by the destination's IP family",
+      "url": "https://github.com/jeessy2/ddns-go/pull/1793",
+      "mergedAt": "2026-12-19T13:09:37Z"
+    },
+    {
+      "repo": "PrismJS/prism",
+      "number": 4263,
+      "title": "Wiki: Highlight templates that contain other templates, such as {{a|{{b}}}}",
+      "url": "https://github.com/PrismJS/prism/pull/4263",
+      "mergedAt": "2026-12-18T11:34:52Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 403,
+      "title": "fix(sessions): skip the AGENTS.md message Codex writes into a session",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/403",
+      "mergedAt": "2026-12-16T13:58:25Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 402,
+      "title": "fix(report): say why a night with no tasks has an empty Work section",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/402",
+      "mergedAt": "2026-12-16T13:57:22Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 401,
+      "title": "fix(pin): ignore a trailing separator on a continue folder",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/401",
+      "mergedAt": "2026-12-16T13:56:12Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 400,
+      "title": "fix(report): count a task that gave up in the header and the summary",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/400",
+      "mergedAt": "2026-12-16T13:55:03Z"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "number": 469,
+      "title": "fix(record): reject a case name the Snake and Rocks recorders do not have",
+      "url": "https://github.com/erkamyaman/rea-games/pull/469",
+      "mergedAt": "2026-12-16T13:07:21Z"
+    },
+    {
+      "repo": "erkamyaman/angular-anything",
+      "number": 100,
+      "title": "Tape EventSource streams like fetch, so gate needs no live backend",
+      "url": "https://github.com/erkamyaman/angular-anything/pull/100",
+      "mergedAt": "2026-12-14T10:03:32Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 551,
+      "title": "fix(agent): report ~/.gnupg and ~/.azure token caches in sensitive-file-access",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/551",
+      "mergedAt": "2026-12-14T10:12:07Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 550,
+      "title": "fix(config): read nginx image templates in nginx-autoindex and weak-tls-version",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/550",
+      "mergedAt": "2026-12-14T10:09:38Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 549,
+      "title": "fix(config): report SSLProxyProtocol in weak-tls-version",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/549",
+      "mergedAt": "2026-12-14T10:07:19Z"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "number": 2355,
+      "title": "fix(bench): reject oversized batch sweeps before loading the original or addon",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2355",
+      "mergedAt": "2026-12-14T17:19:00Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 548,
+      "title": "fix(config): report eval \"$(curl ...)\" in remote-script",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/548",
+      "mergedAt": "2026-12-14T10:05:07Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 547,
+      "title": "fix(mobile): read Expo app.json and app.config in ios-ats-disabled",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/547",
+      "mergedAt": "2026-12-14T10:02:45Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 546,
+      "title": "fix(code): report PostgreSQL SUPERUSER roles in sql-grant-all",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/546",
+      "mergedAt": "2026-12-14T10:00:23Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 544,
+      "title": "fix(code): report PostgreSQL ALTER USER PASSWORD and MySQL SET PASSWORD in sql-plaintext-password",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/544",
+      "mergedAt": "2026-12-14T09:55:39Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 255,
+      "title": "fix(notes): stop gluing Logseq SCHEDULED, DEADLINE and drawer lines onto the task",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/255",
+      "mergedAt": "2026-12-14T09:20:57Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 254,
+      "title": "fix(notes): stop gluing Logseq block properties onto the task",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/254",
+      "mergedAt": "2026-12-14T09:19:52Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 253,
+      "title": "fix(notes): drop a Logseq priority from the task text",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/253",
+      "mergedAt": "2026-12-14T09:18:42Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 252,
+      "title": "fix(notes): drop Obsidian Tasks dates and priority from the idea text",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/252",
+      "mergedAt": "2026-12-14T09:17:46Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 251,
+      "title": "docs(readme): list run --at, run --out, --config and the night folder of report and replay",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/251",
+      "mergedAt": "2026-12-14T09:16:43Z"
+    },
+    {
+      "repo": "erkamyaman/angular-anything",
+      "number": 95,
+      "title": "Add a Solid fixture and recording",
+      "url": "https://github.com/erkamyaman/angular-anything/pull/95",
+      "mergedAt": "2026-12-13T19:35:10Z"
+    },
+    {
+      "repo": "erkamyaman/angular-anything",
+      "number": 94,
+      "title": "Run typecheck and tests in CI on macOS and Linux",
+      "url": "https://github.com/erkamyaman/angular-anything/pull/94",
+      "mergedAt": "2026-12-13T19:21:21Z"
+    },
+    {
+      "repo": "erkamyaman/angular-anything",
+      "number": 93,
+      "title": "Add a gate workflow example for CI",
+      "url": "https://github.com/erkamyaman/angular-anything/pull/93",
+      "mergedAt": "2026-12-13T19:12:57Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 164,
+      "title": "fix(agents): drop Claude's bare N-hour limit pattern (#106)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/164",
+      "mergedAt": "2026-12-12T18:57:10Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 163,
+      "title": "fix(agents): narrow the Gemini and Qwen quota limit patterns (#105)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/163",
+      "mergedAt": "2026-12-12T18:56:46Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 162,
+      "title": "fix(limits): count 429 as a limit only when it is an HTTP status (#104)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/162",
+      "mergedAt": "2026-12-12T18:56:19Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 161,
+      "title": "fix(pin): refuse \"continue <folder>\" when the folder has no TASK.md (#150)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/161",
+      "mergedAt": "2026-12-12T18:55:52Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 160,
+      "title": "fix(tasks): read a pick's kind without regard to case or spaces (#149)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/160",
+      "mergedAt": "2026-12-12T18:55:24Z"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "number": 159,
+      "title": "fix(run): refuse max_tasks 0 before the night starts (#147)",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/159",
+      "mergedAt": "2026-12-12T18:54:51Z"
+    },
     {
       "repo": "erkamyaman/sleepytoken",
       "number": 56,
@@ -1699,6 +3033,34 @@
       "title": "fix(go): keep a function in Go when its struct has a field JSON cannot carry",
       "url": "https://github.com/erkamyaman/rust-anything/pull/2083",
       "mergedAt": "2026-12-10T07:13:24Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 382,
+      "title": "feat(config): report the Docker socket mounted into a container",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/382",
+      "mergedAt": "2026-12-12T13:41:10Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 381,
+      "title": "fix(code): catch concatenated Flask templates and add JavaScript and Ruby to template-injection",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/381",
+      "mergedAt": "2026-12-12T13:26:07Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 380,
+      "title": "fix(code): report Express res.send with request input in code.xss-reflected",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/380",
+      "mergedAt": "2026-12-12T13:33:21Z"
+    },
+    {
+      "repo": "erkamyaman/safe-anything",
+      "number": 379,
+      "title": "fix(code): report CORS middleware that allows every origin",
+      "url": "https://github.com/erkamyaman/safe-anything/pull/379",
+      "mergedAt": "2026-12-12T13:24:27Z"
     },
     {
       "repo": "erkamyaman/safe-anything",
@@ -2529,6 +3891,69 @@
   ],
   "community": [
     {
+      "repo": "bookport",
+      "number": 30,
+      "author": "Alind1007",
+      "url": "https://github.com/crisptech/bookport/pull/30",
+      "mergedAt": "2026-12-14T21:59:45Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 91,
+      "author": "minlee95333",
+      "url": "https://github.com/crisptech/Latheport/pull/91",
+      "mergedAt": "2026-12-14T03:42:31Z"
+    },
+    {
+      "repo": "project-faraday",
+      "number": 6,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/project-faraday/pull/6",
+      "mergedAt": "2026-12-14T21:30:07Z"
+    },
+    {
+      "repo": "packport",
+      "number": 17,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/packport/pull/17",
+      "mergedAt": "2026-12-12T22:01:17Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 89,
+      "author": "cangen185-sudo",
+      "url": "https://github.com/crisptech/Latheport/pull/89",
+      "mergedAt": "2026-12-14T04:11:30Z"
+    },
+    {
+      "repo": "project-faraday",
+      "number": 5,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/project-faraday/pull/5",
+      "mergedAt": "2026-12-12T22:00:55Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 86,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/Latheport/pull/86",
+      "mergedAt": "2026-12-12T18:02:37Z"
+    },
+    {
+      "repo": "packport",
+      "number": 16,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/packport/pull/16",
+      "mergedAt": "2026-12-12T18:09:09Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 29,
+      "author": "bugs0000",
+      "url": "https://github.com/crisptech/bookport/pull/29",
+      "mergedAt": "2026-12-12T18:36:07Z"
+    },
+    {
       "repo": "packport",
       "number": 15,
       "author": "dongheun89",
@@ -2537,10 +3962,24 @@
     },
     {
       "repo": "packport",
+      "number": 14,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/packport/pull/14",
+      "mergedAt": "2026-12-12T17:29:50Z"
+    },
+    {
+      "repo": "packport",
       "number": 13,
       "author": "dongheun89",
       "url": "https://github.com/crisptech/packport/pull/13",
       "mergedAt": "2026-12-11T20:00:18Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 85,
+      "author": "mikeyerke",
+      "url": "https://github.com/crisptech/Latheport/pull/85",
+      "mergedAt": "2026-12-12T18:52:17Z"
     },
     {
       "repo": "Latheport",
@@ -2572,6 +4011,13 @@
     },
     {
       "repo": "bookport",
+      "number": 28,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/28",
+      "mergedAt": "2026-12-12T18:26:58Z"
+    },
+    {
+      "repo": "bookport",
       "number": 27,
       "author": "dongheun89",
       "url": "https://github.com/crisptech/bookport/pull/27",
@@ -2583,6 +4029,27 @@
       "author": "dongheun89",
       "url": "https://github.com/crisptech/bookport/pull/26",
       "mergedAt": "2026-12-11T00:35:07Z"
+    },
+    {
+      "repo": "Latheport",
+      "number": 78,
+      "author": "cangen185-sudo",
+      "url": "https://github.com/crisptech/Latheport/pull/78",
+      "mergedAt": "2026-12-12T18:40:13Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 25,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/25",
+      "mergedAt": "2026-12-12T22:10:30Z"
+    },
+    {
+      "repo": "bookport",
+      "number": 24,
+      "author": "dongheun89",
+      "url": "https://github.com/crisptech/bookport/pull/24",
+      "mergedAt": "2026-12-12T22:18:18Z"
     },
     {
       "repo": "bookport",
@@ -2632,6 +4099,13 @@
       "author": "friedman-max",
       "url": "https://github.com/crisptech/meshport/pull/15",
       "mergedAt": "2026-12-09T21:45:05Z"
+    },
+    {
+      "repo": "pixport",
+      "number": 28,
+      "author": "friedman-max",
+      "url": "https://github.com/crisptech/pixport/pull/28",
+      "mergedAt": "2026-12-14T21:59:49Z"
     },
     {
       "repo": "pixport",

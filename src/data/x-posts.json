@@ -1,6 +1,46 @@
 {
-  "fetchedAt": "2026-12-06T20:05:35.219Z",
+  "fetchedAt": "2026-12-20T21:32:08.624Z",
   "posts": [
+    {
+      "id": "2134196123266941225",
+      "url": "https://x.com/crisptechdev/status/2134196123266941225",
+      "postedAt": "2026-12-19T07:56:21.890Z",
+      "text": "If a web page broke into Crisp browser, what could it do to your PC?\n\nWe test 7 things: reading your files, changing them, starting programs and so on. Before the sandbox, it could do all 7. Now a page is blocked from every one. https://github.com/crisptech/crisp-browser",
+      "media": true,
+      "lang": "en"
+    },
+    {
+      "id": "2134195764066656268",
+      "url": "https://x.com/crisptechdev/status/2134195764066656268",
+      "postedAt": "2026-12-19T07:54:56.250Z",
+      "text": "20 tabs open in Crisp browser: 687 MB. The same 20 sites in Brave: 2,647 MB.\n\nHow: tabs you haven't used go to sleep, and reload where you left off. With every tab awake, we use more than Brave: 3,019 MB. https://github.com/crisptech/crisp-browser",
+      "media": true,
+      "lang": "en"
+    },
+    {
+      "id": "2134195315905274073",
+      "url": "https://x.com/crisptechdev/status/2134195315905274073",
+      "postedAt": "2026-12-19T07:53:09.400Z",
+      "text": "54 more of our fixes merged upstream since Dec 13: 53 in erkamyaman's projects, one in Prism.\n\nOne got rustify working on Windows, where it couldn't start a run before.\n\nThat's 186 across 14 projects: https://crisptech.dev/upstream/",
+      "media": true,
+      "lang": "en"
+    },
+    {
+      "id": "2134195041572913658",
+      "url": "https://x.com/crisptechdev/status/2134195041572913658",
+      "postedAt": "2026-12-19T07:52:03.994Z",
+      "text": "You can now see what you're buying in the Crisp Jailbreak shop.\n\nKnives, skins, hats and grenades have pictures. Trails, tracers and other effects have little drawings. Yes, that includes the toilet grenade. https://jailbreak.crisptech.dev/#shop",
+      "media": true,
+      "lang": "en"
+    },
+    {
+      "id": "2129777751972593761",
+      "url": "https://x.com/crisptechdev/status/2129777751972593761",
+      "postedAt": "2026-12-07T03:19:20.084Z",
+      "text": "Crisp Jailbreak is live: a free Counter-Strike: Source jailbreak server. 32 slots, 18 maps, and Play now on the site puts you in-game in about 2 seconds.\n\nThe plugins and the server toolkit behind it are now open source (MIT). More below. https://jailbreak.crisptech.dev/",
+      "media": true,
+      "lang": "en"
+    },
     {
       "id": "2124826384996659655",
       "url": "https://x.com/crisptechdev/status/2124826384996659655",

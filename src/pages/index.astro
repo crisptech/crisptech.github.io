@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
 import Section from '../components/Section.astro';
 import ProductRows from '../components/ProductRows.astro';
+import LiveGames from '../components/LiveGames.astro';
 import GamesTeaser from '../components/GamesTeaser.astro';
 import AlsoRunning from '../components/AlsoRunning.astro';
 import NextUp from '../components/NextUp.astro';
@@ -16,6 +17,7 @@ import { productHref, products } from '../data/products.ts';
 import { OWNERS, PERSONAL, SOFTWARE_REPOS } from '../data/roster.mjs';
 import type { Snapshot } from '../lib/data.ts';
 import {
+  feedByProduct,
   formatBytes,
   formatDate,
   isVersionTag,
@@ -32,9 +34,10 @@ import UpstreamProjects from '../components/UpstreamProjects.astro';
 
 const snapshot = snapshotJson as Snapshot;
 const pulls = upstreamPulls(snapshot.pulls, OWNERS);
-const updates = releaseFeed(snapshot, SOFTWARE_REPOS)
-  .filter((f) => isVersionTag(f.release.tag))
-  .slice(0, 4);
+// The newest release of each program, so one that ships several times a day takes one line, not all four.
+const updates = feedByProduct(releaseFeed(snapshot, SOFTWARE_REPOS).filter((f) => isVersionTag(f.release.tag)))
+  .slice(0, 4)
+  .map(({ repo, latest }) => ({ repo, release: latest }));
 const nameOf = (repo: string) => products.find((p) => p.repo === repo)?.name ?? repo;
 const xLink = external.find((e) => e.label === 'X')!.href;
 // The newest release, so the first screen has something current to click.
@@ -99,6 +102,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
   </Section>
 
   <Section num="02" title="Games" id="games">
+    <LiveGames />
     <GamesTeaser />
     <AlsoRunning />
   </Section>

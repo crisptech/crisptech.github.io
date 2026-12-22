@@ -36,6 +36,11 @@ const rows = byLatestRelease(products, snapshot).map((p) => {
         <p class="row-desc">
           {r.tagline}
           {r.fact && <span class="mono">{r.fact}</span>}
+          {r.warning && (
+            <strong class="row-warning" id={`warning-${r.slug}`}>
+              {r.warning}
+            </strong>
+          )}
         </p>
         <p class="row-meta mono">
           {r.version ? (
@@ -44,6 +49,12 @@ const rows = byLatestRelease(products, snapshot).map((p) => {
               {r.size && ` · ${r.size}`}
               <br />
               {r.date}
+              {r.status && (
+                <>
+                  <br />
+                  {r.status}
+                </>
+              )}
             </>
           ) : (
             (r.status ?? 'No release yet')
@@ -58,6 +69,7 @@ const rows = byLatestRelease(products, snapshot).map((p) => {
               data-page={r.href}
               data-title={r.name}
               aria-label={`Download ${r.name} ${r.version}, ${r.size}`}
+              aria-describedby={r.warning ? `warning-${r.slug}` : undefined}
             >
               Download
             </a>

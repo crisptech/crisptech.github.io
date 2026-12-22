@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import GitHubTitle from '../components/GitHubTitle.astro';
 import PageHead from '../components/PageHead.astro';
 import Section from '../components/Section.astro';
 import snapshotJson from '../data/snapshot.json';
@@ -68,7 +69,7 @@ const meta = (i: OpenIssue) =>
             {r.issues.map((i) => (
               <li class="pull">
                 <span class="mono muted">#{i.number}</span>
-                <a href={i.url}>{i.title}</a>
+                <a href={i.url}><GitHubTitle title={i.title} /></a>
                 <span class="mono muted">{meta(i)}</span>
               </li>
             ))}

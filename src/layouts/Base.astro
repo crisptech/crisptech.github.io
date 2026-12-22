@@ -106,6 +106,8 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
           alt.href = direct;
           alt.className = 'dl-alt mono';
           alt.textContent = 'Download anyway';
+          const warning = a.getAttribute('aria-describedby');
+          if (warning) alt.setAttribute('aria-describedby', warning);
           a.after(alt);
         });
       })();

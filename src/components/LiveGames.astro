@@ -1,0 +1,139 @@
+---
+// Games that are out now, first in the games section: one strip per game, the whole of it a link to where it is
+// played. A screen reader hears the name and where it is played as the link, then the rest of the words. Words come from the game's own page (src/data/games.ts). A picture shows only once there is a final one.
+import { liveGames } from '../data/games.ts';
+---
+
+<ul class="live plain-list">
+  {
+    liveGames.map((g, i) => (
+      <li>
+        <a
+          class:list={['live-game cut-outline', { 'has-image': g.image }]}
+          href={g.href}
+          aria-labelledby={`live-name-${i} live-go-${i}`}
+          aria-describedby={`live-top-${i} live-about-${i}`}
+        >
+          {g.image && (
+            <img
+              class="live-image"
+              src={g.image.src}
+              alt={g.image.alt}
+              width={g.image.width}
+              height={g.image.height}
+              loading="lazy"
+              decoding="async"
+            />
+          )}
+          <span class="live-body">
+            <span class="live-top mono" id={`live-top-${i}`}>
+              <span>{g.platform} game</span>{' '}
+              <span class="live-out">{g.status}</span>
+            </span>
+            <span class="live-name display" id={`live-name-${i}`}>
+              {g.name}
+            </span>
+            <span class="live-about" id={`live-about-${i}`}>
+              {g.about} <span class="mono live-fact">{g.fact}</span>
+            </span>
+          </span>
+          <span class="live-go mono" id={`live-go-${i}`}>
+            Play on {g.host} <span aria-hidden="true">&rarr;</span>
+          </span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .live {
+    margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  }
+  .live > li {
+    padding: 0;
+    border: 0;
+  }
+  .live > li + li {
+    margin-top: 1rem;
+  }
+  .live-game {
+    --cut: 14px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.75rem 2rem;
+    padding: 1.1rem 1.25rem 1.2rem;
+    color: var(--paper);
+    text-decoration: none;
+  }
+  .live-game.has-image {
+    grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
+    grid-template-rows: 1fr auto;
+    column-gap: clamp(1.25rem, 3vw, 2rem);
+  }
+  .live-game:hover {
+    background: var(--mist);
+  }
+  .live-game:hover .live-go {
+    text-decoration: underline;
+  }
+  .live-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    grid-row: 1 / -1;
+  }
+  .has-image .live-body {
+    align-self: end;
+  }
+  .live-body {
+    display: grid;
+    gap: 0.3rem;
+  }
+  .live-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    color: var(--mist);
+  }
+  .live-out::before {
+    content: '';
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.45rem;
+    background: var(--green);
+  }
+  .live-out {
+    color: var(--paper);
+  }
+  .live-name {
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.05;
+  }
+  .live-about {
+    color: var(--mist);
+  }
+  .live-fact {
+    display: block;
+    margin-top: 0.3rem;
+    color: var(--green);
+    font-size: 0.875rem;
+  }
+  .live-go {
+    color: var(--blue);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  @media (max-width: 560px) {
+    .live-game,
+    .live-game.has-image {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto;
+    }
+    .live-image {
+      grid-row: auto;
+    }
+  }
+</style>

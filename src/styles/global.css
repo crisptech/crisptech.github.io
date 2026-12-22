@@ -246,6 +246,10 @@ img {
   border: 0;
   background: transparent;
 }
+/* An outlined button's own background is its cut border (see .cut-outline), so it keeps it. */
+.btn.cut-outline {
+  background: var(--line-strong);
+}
 .btn-primary {
   background: var(--green);
   color: var(--on-green);
@@ -258,6 +262,11 @@ img {
 }
 .btn-quiet:hover {
   background: var(--mist);
+}
+/* The cut clips anything drawn outside a filled button, so its focus ring goes inside, in the colour of its text. */
+.btn.cut:focus-visible {
+  outline-color: currentColor;
+  outline-offset: -6px;
 }
 /* The cut clips an outline, and the inner fill covers one drawn inside, so keyboard focus thickens the cut
    border in the focus colour instead. */
@@ -340,6 +349,12 @@ img {
   display: block;
   margin-top: 0.3rem;
   color: var(--paper);
+}
+.row-warning {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--paper);
+  font-weight: 600;
 }
 .row-meta {
   color: var(--mist);

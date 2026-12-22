@@ -285,6 +285,14 @@ function plainText(markdown: string): string {
     .trim();
 }
 
+/** A GitHub title split where it marks code with backticks, so the marks can be shown as code instead. */
+export function titleParts(title: string): { text: string; code: boolean }[] {
+  return title
+    .split(/(`[^`]+`)/)
+    .filter((part) => part !== '')
+    .map((part) => (/^`[^`]+`$/.test(part) ? { text: part.slice(1, -1), code: true } : { text: part, code: false }));
+}
+
 /** Cuts at a word boundary and marks the cut, when the text is longer than the limit. */
 function clip(text: string, limit: number): string {
   if (text.length <= limit) return text;
@@ -307,10 +315,27 @@ export function releaseSummary(release: Release): string {
   const rest = releaseHeadline(release)
     .replace(/^[^,.]*?\d+\.\d+(?:\.\d+)?(?:\s*\([^)]*\))?\s*(?:[,:]\s*|$)/, '')
     .trim();
-  // A bare "V2.1.0 Changelog" or a license line says nothing about the release.
-  const said = /^(?:v?\d[\d.]*\s+)?changelog\b/i.test(rest) || /^licensed under\b/i.test(rest) ? '' : rest;
-  const line = said || firstRealLine(release.body);
+  // A bare "V2.1.0 Changelog", a license line, a heading that is only a version and date ("0.7.0 - 2026-12-19")
+  // or one that opens the download steps says nothing about the release.
+  const said =
+    /^(?:v?\d[\d.]*\s+)?changelog\b/i.test(rest) ||
+    /^licensed under\b/i.test(rest) ||
+    /^(?:v?\d+(?:\.\d+)*\s*[-\u2013\u2014:]?\s*)?\d{4}-\d{2}-\d{2}$/.test(rest) ||
+    /^download(?:s|\b)/i.test(rest)
+      ? ''
+      : rest;
+  const line = said || firstRealLine(newsSection(release.body)) || firstRealLine(release.body);
   return line ? line[0].toUpperCase() + line.slice(1) : '';
+}
+
+/**
+ * The notes under a "New in 0.16.0" or "What's new" heading. Some release notes open with a warning and the
+ * download steps that are the same every time, and keep what changed further down.
+ */
+function newsSection(body: string): string {
+  const lines = body.split('\n');
+  const at = lines.findIndex((l) => /^#{1,6}\s+(?:new in\b|what'?s new\b)/i.test(l.trim()));
+  return at < 0 ? '' : lines.slice(at + 1).join('\n');
 }
 
 /** Lines that open release notes without saying anything about the release itself. */
@@ -336,7 +361,8 @@ function firstRealLine(body: string): string {
     if (!line || isPreamble(line)) continue;
     const point = line.match(/^(?:[-*]|\d+\.)\s+(.*)$/);
     const text = plainText(point ? point[1] : line);
-    const sentence = text.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? text;
+    // A first sentence of one word is only a label ("Downloads."), so the sentence after it comes along.
+    const sentence = text.match(/^(?:\S+[.!?]\s+)?.+?[.!?](?=\s|$)/)?.[0] ?? text;
     // A list point reads as a label, so it loses its full stop; a sentence keeps it.
     return clip(point ? sentence.replace(/[.!?]$/, '') : sentence, 120);
   }
@@ -353,6 +379,26 @@ export function releaseFeed(snapshot: Snapshot, repos: string[]): FeedItem[] {
   return repos
     .flatMap((repo) => published(snapshot.repos[repo]?.releases ?? []).map((release) => ({ repo, release })))
     .sort((a, b) => b.release.publishedAt.localeCompare(a.release.publishedAt));
+}
+
+export interface FeedGroup {
+  repo: string;
+  /** The product's newest release. */
+  latest: Release;
+  /** Its earlier releases, newest first. */
+  older: Release[];
+}
+
+/**
+ * A feed folded by product: one entry per repository, newest release first, its earlier releases
+ * under it. A product that ships several times a day then takes one line, not the whole list.
+ * The first group always holds the newest release of all.
+ */
+export function feedByProduct(feed: FeedItem[]): FeedGroup[] {
+  const groups = new Map<string, Release[]>();
+  const sorted = [...feed].sort((a, b) => b.release.publishedAt.localeCompare(a.release.publishedAt));
+  for (const { repo, release } of sorted) groups.set(repo, [...(groups.get(repo) ?? []), release]);
+  return [...groups].map(([repo, [latest, ...older]]) => ({ repo, latest, older }));
 }
 
 /**

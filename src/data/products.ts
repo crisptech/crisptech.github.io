@@ -15,8 +15,10 @@ export interface Product {
   page: boolean;
   /** Its own website. Links to the product go there instead of a page here. */
   site?: string;
-  /** Shown in place of a version when nothing has been released. */
+  /** Shown in place of a version when nothing has been released, and beside the version when there is one. */
   status?: string;
+  /** What its own release notes tell people not to do yet. Shown above the download, and read out with it. */
+  warning?: string;
 }
 
 export const products: Product[] = [
@@ -59,6 +61,30 @@ export const products: Product[] = [
     name: 'Faraday',
     tagline: 'An offline-first password vault.',
     fact: 'Argon2id and AES-256-GCM, no network calls',
+    page: true,
+  },
+  {
+    // Tagline and fact: https://github.com/crisptech/crisp-browser#readme (opening line and the security table).
+    slug: 'crisp-browser',
+    repo: 'crisp-browser',
+    name: 'Crisp browser',
+    tagline: 'A low-memory, zero-telemetry browser for Windows.',
+    fact: 'Connections when idle: 0 in 5 minutes',
+    page: false,
+    // Its own site, browser.crisptech.dev, is being built and does not resolve yet (checked 2026-12-20).
+    // Until it is live the link goes to the repository. Change this line to 'https://browser.crisptech.dev/' then.
+    site: 'https://github.com/crisptech/crisp-browser',
+    status: 'Developer preview',
+    // The opening of its release notes and README (0.16.0). Keep it until they no longer say so.
+    warning: 'Do not sign in to real accounts with this release, or enter passwords, bank or card details.',
+  },
+  {
+    // Tagline and fact: https://github.com/crisptech/duetport#readme (opening line and the Privacy section).
+    slug: 'duetport',
+    repo: 'duetport',
+    name: 'Duetport',
+    tagline: 'Your YouTube Music, Spotify and SoundCloud accounts in one Windows window.',
+    fact: 'Duetport itself makes only two kinds of requests',
     page: true,
   },
   {

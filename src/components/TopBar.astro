@@ -52,6 +52,16 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
   </details>
 </header>
 
+<script>
+  // Escape closes the phone menu, and focus goes back to the button that opened it.
+  const sheet = document.querySelector<HTMLDetailsElement>('.nav-sheet');
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !sheet?.open) return;
+    sheet.open = false;
+    sheet.querySelector('summary')?.focus();
+  });
+</script>
+
 <style>
   .topbar {
     display: flex;

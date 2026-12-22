@@ -5,6 +5,7 @@
 // page's own styles stay under the inline limit.
 import type { UpstreamProject } from '../lib/data.ts';
 import { formatDate } from '../lib/data.ts';
+import GitHubTitle from './GitHubTitle.astro';
 
 interface Props {
   projects: UpstreamProject[];
@@ -36,7 +37,7 @@ const merged = (p: UpstreamProject) => `${p.pulls.length} merged`;
               {p.pulls.map((pr) => (
                 <li>
                   <span class="mono muted">#{pr.number}</span>
-                  <a href={pr.url}>{pr.title}</a>
+                  <a href={pr.url}><GitHubTitle title={pr.title} /></a>
                   <span class="mono muted">{formatDate(pr.mergedAt as string)}</span>
                 </li>
               ))}
