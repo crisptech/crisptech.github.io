@@ -39,7 +39,7 @@ export const LIBRARY_REPOS = [
   'puretech-player',
 ];
 
-// The open source parts of the game server we run (Crisp Jailbreak, under Games). Their releases and issues
+// The open source parts of the game server we run (Crisp Jailbreak, on games.crisptech.dev). Their releases and issues
 // count on Updates and Contribute, but they are not apps, so the Software list and the home page leave them out.
 export const SERVER_REPOS = ['srcds-arm', 'crisp-jailbreak'];
 

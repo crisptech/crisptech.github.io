@@ -170,19 +170,30 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
     padding-block: 0.85rem;
     text-decoration: none;
   }
-  /* Below 1100 px the menu closes up so it still fits on 1024-wide screens with Sponsor in it; the Index sheet takes
-     over only where even that does not fit (it ran past the edge from 861 to about 914 before Sponsor joined). */
-  @media (max-width: 1100px) {
+  /* Below 1180 px the menu closes up so it still fits on 1024-wide screens with Games and Sponsor in it; the Index
+     sheet takes over only where even that does not fit. Measured at every width from 700 to 1400 px (2026-12-23).
+     In em (73.75 = 1180 px, 63 = 1008 px), so the same happens when the reader's own text size is large. */
+  @media (max-width: 73.75em) {
     .nav-inline {
       gap: 0.75rem;
     }
   }
-  @media (max-width: 920px) {
+  @media (max-width: 63em) {
     .nav-inline {
       display: none;
     }
     .nav-sheet {
       display: block;
+    }
+  }
+  /* A phone with large text: the button goes under the name instead of off the screen. */
+  @media (max-width: 18em) {
+    .topbar {
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .brand-word {
+      letter-spacing: 0.04em;
     }
   }
 </style>

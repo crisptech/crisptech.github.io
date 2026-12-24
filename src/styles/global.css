@@ -56,13 +56,13 @@
     --on-green: #ffffff;
   }
 }
-@media (max-width: 720px) {
+@media (max-width: 45em) {
   :root {
     --display-width: 108%;
     --cut: 8px;
   }
 }
-@media (max-width: 440px) {
+@media (max-width: 27.5em) {
   :root {
     --display-width: 96%;
   }
@@ -188,7 +188,7 @@ img {
 .section-head .mono {
   color: var(--mist);
 }
-@media (max-width: 860px) {
+@media (max-width: 53.75em) {
   .section-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -240,7 +240,7 @@ img {
   font-size: 0.75rem;
   font-weight: 600;
   text-decoration: none;
-  white-space: nowrap;
+  text-align: center;
   cursor: pointer;
   /* A <button> brings the browser's own border and fill; a link does not. */
   border: 0;
@@ -366,7 +366,7 @@ img {
 .row-action .btn {
   width: 100%;
 }
-@media (max-width: 960px) {
+@media (max-width: 60em) {
   .rows > li {
     grid-template-columns: minmax(0, 1fr) 7.5rem;
   }
@@ -375,7 +375,7 @@ img {
     grid-column: 1 / -1;
   }
 }
-@media (max-width: 520px) {
+@media (max-width: 32.5em) {
   .rows > li {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -492,7 +492,7 @@ img {
 .table td:first-child {
   font-weight: 650;
 }
-@media (max-width: 620px) {
+@media (max-width: 38.75em) {
   .table thead {
     display: none;
   }
@@ -529,6 +529,7 @@ img {
 }
 .pull-repo,
 .up-repo {
+  overflow-wrap: anywhere;
   color: var(--blue);
 }
 .up-repo b {
@@ -620,7 +621,7 @@ a.up-row:hover .up-bar,
 .up-stats b {
   font-size: clamp(2.5rem, 6vw, 4rem);
 }
-@media (max-width: 720px) {
+@media (max-width: 45em) {
   .pull {
     grid-template-columns: minmax(0, 1fr);
   }

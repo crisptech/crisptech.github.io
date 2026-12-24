@@ -1,6 +1,7 @@
 # Crisp Tech website
 
-The official website for Crisp Tech: independent software for Windows, and games.
+The official website for Crisp Tech: independent software for Windows. The games have their own site,
+[games.crisptech.dev](https://games.crisptech.dev); this one only links to it.
 
 The site is static. It is built with [Astro](https://astro.build), ships no client framework, makes no
 third-party requests and sets no cookies. Every version, file size and date on it comes from a snapshot of
@@ -10,7 +11,7 @@ the public GitHub releases, and every measured figure links to the README or rel
 
 | Route | What it is |
 |---|---|
-| `/` | Home: "What's in this app?", the software list, the games (a strip for each game that is out, such as Not a Bug on Roblox, the Farther teaser, and a strip for the Crisp Jailbreak server with its live online count and its open source parts), merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, outlined while it is being built, from `src/data/next.ts`), then the newest release of each of the four most recently updated programs beside the newest posts on X. The "Newest:" line under the heading is the newest release of all. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
+| `/` | Home: "What's in this app?", the software list, merged upstream pull requests counted by project, and "Lately": a row of icons for Latheport 2.0 (filled in when a part is done, outlined while it is being built, from `src/data/next.ts`), then the newest release of each of the four most recently updated programs beside the newest posts on X. The "Newest:" line under the heading is the newest release of all. Measured figures live on each product's page. Every page opens with a slim banner pointing to Latheport's own site, latheport.crisptech.dev |
 | `/software/` | Every current program with its version, download size (counted in 1024s, as Windows shows it) and release date (and its status, such as "Developer preview", and any warning from its release notes, where it has one) |
 | `/software/<name>/` | One page per program that has no site of its own (FrameKeep, ChildLock, Bible Widget, Faraday, Duetport): download, checksum, what it does, what it needs, measurements, limits. Latheport and Crisp browser link to their own sites instead, latheport.crisptech.dev and browser.crisptech.dev |
 | `/libraries/` | The open-source libraries, with install lines |
@@ -37,7 +38,6 @@ the public GitHub releases, and every measured figure links to the README or rel
 | `npm run snapshot` | Refresh `src/data/snapshot.json` from the GitHub API |
 | `npm run posts` | Refresh `src/data/x-posts.json`, the text of the posts listed in `src/data/x.mjs` |
 | `node scripts/make-cards.mjs` | Make the preview cards in `public/cards/` that show when a page is shared. Needs Edge or Chrome. Run it when a program's name, tagline or fact changes, or a program is added |
-| `node scripts/encode-video.mjs <file> [name]` | Encode a video for the site (H.264 MP4 and a WebP poster in `public/media/`) and print the entry for `src/data/games.ts`. Needs ffmpeg |
 | `npm run check-links` | Check every internal link in the built site (add `-- --external` to request outside links too) |
 
 Astro's usage telemetry is switched off for every command (see `scripts/astro.mjs`).
@@ -81,20 +81,7 @@ Astro's usage telemetry is switched off for every command (see `scripts/astro.mj
   github.com/crisptech/... (`MOVED_ORGS`). A post deleted on X drops off at the next build;
   if X does not answer, the stored copy is kept. To show a new post, add the number at the end of its link
   to `src/data/x.mjs`.
-- **Games:** `src/data/games.ts`. `liveGames` are the games that are out, each one strip at the top of the
-  section that links to where it is played, with words copied from the game's own public page (Not a Bug: its
-  Roblox listing), its `status` (such as "Early test") and a picture once there is a final one (`image`, null until
-  then).
-  `game` holds what has been announced about the next game (title, platform,
-  price, release), word for word; a fact that has not been announced is `null` and shows as "??".
-  `gamesVideo` is the video. While it is empty the Games section shows the "??" block. A video plays only
-  when pressed (`preload="none"`), so the page carries just its poster image until then.
-  `server` is the game server we run (Crisp Jailbreak): one strip under the teaser links to its own site and shows
-  "Online now · N of 32 playing" or "Offline right now" from `/jailbreak-data/stats.json` (same host, written by the
-  server's job every 5 minutes; `src/lib/jailbreak.ts`). Over 30 minutes old it only says "Last update N hours ago",
-  as the server's own site does; missing, nothing shows. A screen reader hears the name as the link.
-  The raw game address never goes on this site (a test checks). `serverParts` lists the open source parts the
-  server runs on; a line under the strip links to each with its newest version from the snapshot.
+- **Games:** not here. They are on games.crisptech.dev (`crisptech/games-site`); `external` in `src/data/nav.ts` has the link.
 
 Set `GITHUB_TOKEN` when running `npm run snapshot` if you hit the anonymous rate limit. It is optional.
 

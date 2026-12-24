@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.11.0 (2026-12-24)
+
+- Changed: the games have their own site, games.crisptech.dev: Not a Bug, Farther and the Crisp Jailbreak server. The
+  Games section is gone from the home page, and a Games link in the menu and the footer goes there.
+- Changed: the home page is lighter: 143.9 KB to load instead of 182.9 KB, in 6 requests instead of 8.
+- Fixed: with a large text size set in the browser, the menu ran off the right edge of the window, and on a phone the
+  Index button was off the screen. The menu now folds into Index when the text no longer fits.
+
 ## 0.10.1 (2026-12-21)
 
 - Changed: Crisp browser now links to its own site, browser.crisptech.dev, instead of its source on GitHub. The

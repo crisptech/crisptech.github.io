@@ -11,7 +11,9 @@ export const nav = [
   { label: 'About', href: '/about/' },
 ];
 
+// Games have their own site, so the link sits with the outside ones: the sitemap reads only the list above.
 export const external = [
+  { label: 'Games', href: 'https://games.crisptech.dev/' },
   { label: 'GitHub', href: `https://github.com/${ORG}` },
   { label: 'Discord', href: 'https://discord.gg/dRMRGCG9Fk' },
   { label: 'X', href: 'https://x.com/crisptechdev' },

@@ -3,9 +3,6 @@ import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
 import Section from '../components/Section.astro';
 import ProductRows from '../components/ProductRows.astro';
-import LiveGames from '../components/LiveGames.astro';
-import GamesTeaser from '../components/GamesTeaser.astro';
-import AlsoRunning from '../components/AlsoRunning.astro';
 import NextUp from '../components/NextUp.astro';
 import XPosts from '../components/XPosts.astro';
 import AppScan from '../components/AppScan.astro';
@@ -101,13 +98,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
     <ProductRows products={products} snapshot={snapshot} />
   </Section>
 
-  <Section num="02" title="Games" id="games">
-    <LiveGames />
-    <GamesTeaser />
-    <AlsoRunning />
-  </Section>
-
-  <Section num="03" title="Merged upstream" id="upstream">
+  <Section num="02" title="Merged upstream" id="upstream">
     <p class="up-lede">
       The person behind Crisp Tech also sends fixes to other people's projects: <b>{pulls.length}</b> pull requests
       merged into <b>{projects.length}</b> of them{
@@ -121,7 +112,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
     </p>
   </Section>
 
-  <Section num="04" title="Lately" id="updates">
+  <Section num="03" title="Lately" id="updates">
     <NextUp />
     <div class="lately">
       <div>
@@ -239,7 +230,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
     padding-bottom: 0.6rem;
     border-bottom: 1px solid var(--line-strong);
   }
-  @media (max-width: 960px) {
+  @media (max-width: 60em) {
     .lately {
       grid-template-columns: minmax(0, 1fr);
     }
@@ -251,7 +242,7 @@ const scale = smallest ? `${smallest.name} ${smallest.version} is a ${formatByte
   .list-note {
     margin-top: 1.25rem;
   }
-  @media (max-width: 720px) {
+  @media (max-width: 45em) {
     .update {
       grid-template-columns: minmax(0, 1fr);
     }

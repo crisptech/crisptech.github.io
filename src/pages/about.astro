@@ -41,6 +41,7 @@ const principles = [
 ];
 
 const contact: Record<string, string> = {
+  Games: 'Our games and our game servers, on a site of their own.',
   GitHub: 'Source code, releases and issue trackers for every project.',
   Discord: 'Help, questions, a file that will not convert, or an idea.',
   X: 'Release announcements and what we are working on.',
@@ -53,8 +54,7 @@ const contact: Record<string, string> = {
 >
   <PageHead title="About">
     Crisp Tech is an independent software brand. We make Windows apps, from a web browser and a music app to file and
-    privacy tools, and games: a Counter-Strike: Source server and a Roblox game. We publish the source of the apps and
-    measure what we claim.
+    privacy tools, and games, which have their own site. We publish the source of the apps and measure what we claim.
   </PageHead>
 
   <Section num="01" title="How we build" id="principles">
@@ -184,7 +184,7 @@ const contact: Record<string, string> = {
   .site-note p + p {
     margin-top: 1rem;
   }
-  @media (max-width: 520px) {
+  @media (max-width: 32.5em) {
     .contact li,
     .contact.people li {
       grid-template-columns: minmax(0, 1fr);
