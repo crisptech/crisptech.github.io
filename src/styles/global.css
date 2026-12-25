@@ -81,6 +81,22 @@ html {
   text-size-adjust: 100%;
   scroll-padding-top: 2rem;
 }
+/* The banner and menu stay on screen (Base.astro), so a jump to a section, or tabbing back up, stops below them. */
+@media (min-width: 18.01em) and (min-height: 30em) {
+  html {
+    --head: 7.65rem;
+    scroll-padding-top: calc(var(--head) + 2rem);
+  }
+  /* Links in the header itself are always in view, so focusing one must not move the page. */
+  .site-head :is(a, summary) {
+    scroll-margin-top: calc(var(--head) * -1 - 2rem);
+  }
+}
+@media (min-width: 18.01em) and (max-width: 35em) and (min-height: 30em) {
+  html {
+    --head: 6.4rem;
+  }
+}
 body {
   margin: 0;
   background: var(--ink);

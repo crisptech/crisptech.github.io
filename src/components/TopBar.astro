@@ -58,7 +58,7 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || !sheet?.open) return;
     sheet.open = false;
-    sheet.querySelector('summary')?.focus();
+    sheet.querySelector('summary')?.focus({ preventScroll: true });
   });
 </script>
 
@@ -169,6 +169,27 @@ const isCurrent = (href: string) => (href === '/' ? here === '/' : here.startsWi
     display: block;
     padding-block: 0.85rem;
     text-decoration: none;
+  }
+  /* While the header stays on screen (Base.astro) the open menu fills the rest of it and scrolls by itself, and the page
+     behind it keeps still. --head is the header's height, in global.css. */
+  @media (min-width: 18.01em) and (min-height: 30em) {
+    .sheet {
+      height: calc(100dvh - var(--head));
+      min-height: 0;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+  }
+  @media (min-width: 18.01em) and (max-width: 63em) and (min-height: 30em) {
+    :global(html:has(.nav-sheet[open])) {
+      overflow-y: hidden;
+    }
+  }
+  /* A slimmer bar on a phone, since it is always there. */
+  @media (min-width: 18.01em) and (max-width: 35em) and (min-height: 30em) {
+    .topbar {
+      padding-block: 0.625rem;
+    }
   }
   /* Below 1180 px the menu closes up so it still fits on 1024-wide screens with Games and Sponsor in it; the Index
      sheet takes over only where even that does not fit. Measured at every width from 700 to 1400 px (2026-12-23).

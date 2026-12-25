@@ -70,8 +70,10 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
     <Intro />
     <a class="skip mono" href="#main">Skip to content</a>
     <MarkDefs />
-    <LatheportBanner />
-    <TopBar />
+    <div class="site-head">
+      <LatheportBanner />
+      <TopBar />
+    </div>
     <main id="main">
       <slot />
     </main>
@@ -120,12 +122,47 @@ const cardUrl = Astro.site ? new URL(card, Astro.site).href : card;
     position: absolute;
     left: var(--gutter);
     top: -4rem;
-    z-index: 10;
+    z-index: 30;
     background: var(--paper);
     color: var(--ink);
     padding: 0.75rem 1rem;
   }
   .skip:focus {
     top: 0.5rem;
+  }
+  /* The banner and the menu stay at the top while the page scrolls. Not on a window under 480 px tall (a phone on its
+     side, or heavy zoom) or with very large text, where they would take too much of the screen. In em, so the reader's
+     text size counts. global.css and TopBar.astro use the same condition. */
+  .site-head {
+    position: relative;
+    z-index: 20;
+  }
+  @media (min-width: 18.01em) and (min-height: 30em) {
+    .site-head {
+      position: sticky;
+      top: 0;
+      background: var(--ink);
+      box-shadow: 0 1px 0 var(--line);
+    }
+    /* At the very top the page's artwork still shows behind the menu; the background fills in over the first 24 px of
+       scrolling. A browser without scroll timelines, or with reduced motion, has the solid background all the time. */
+    @supports (animation-timeline: scroll()) {
+      @media (prefers-reduced-motion: no-preference) {
+        .site-head {
+          animation: head-fill linear both;
+        }
+        /* A rule of its own: in one rule the build folds the timeline into the shorthand, which browsers reject. */
+        div.site-head {
+          animation-timeline: scroll(root);
+          animation-range: 0 1.5rem;
+        }
+      }
+    }
+  }
+  @keyframes head-fill {
+    from {
+      background: transparent;
+      box-shadow: 0 1px 0 transparent;
+    }
   }
 </style>

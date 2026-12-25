@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.0 (2026-12-25)
+
+- New: the Latheport banner and the menu stay at the top of the window while you scroll, on every page. They take 122 px
+  on a computer and 102 px on a phone. In a window less than 480 px tall (a phone on its side, or heavy zoom) and with
+  very large text they scroll away as before, so the page keeps its room.
+- Changed: links to a section, such as "See the software", stop just below the menu instead of under it.
+- Changed: on a phone the open Index fills the rest of the screen, and the page behind it keeps its place.
+
 ## 0.11.0 (2026-12-24)
 
 - Changed: the games have their own site, games.crisptech.dev: Not a Bug, Farther and the Crisp Jailbreak server. The
